@@ -1,0 +1,5 @@
+PDF 49 [F46]  top: cream (blue 6, red 6, cream 626 per mille) | middle: cream (blue 25, red 204, cream 292 per mille) | bottom: cream (blue 9, red 140, cream 296 per mille)
+PDF 50 [F47]  top: red (blue 65, red 295, cream 264 per mille) | middle: cream (blue 39, red 90, cream 307 per mille) | bottom: blue (blue 360, red 133, cream 59 per mille)
+PDF 51 [F48]  top: blue (blue 307, red 39, cream 215 per mille) | middle: cream (blue 27, red 31, cream 284 per mille) | bottom: red (blue 19, red 237, cream 58 per mille)
+PDF 52 [F49]  top: cream (blue 74, red 54, cream 244 per mille) | middle: red (blue 16, red 385, cream 53 per mille) | bottom: blue (blue 223, red 40, cream 59 per mille)
+PDF 53 [F50]  top: blue (blue 204, red 63, cream 94 per mille) | middle: cream (blue 60, red 60, cream 164 per mille) | bottom: cream (blue 12, red 26, cream 111 per mille)

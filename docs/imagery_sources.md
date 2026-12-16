@@ -1,5 +1,7 @@
 # DCCMS Imagery Sources — Dresden Codex Digital Editions
 
+> **Status, 16 December 2026:** Survey of digital editions, 18 May 2026. The SLUB and FAMSI source details still apply. The F16–F24 "Moon Goddess / Ix Chel almanac" focus and the damage wording are May framing: interior pale zones are intended and recorded by place under his 16 December reading. Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Node:** NODE-SEG01 (executioner_dag.md)
 **Date:** 2026-05-18
 **Audience:** segmenter author (NODE-SEG02) and the upstream H4 visual transducer.

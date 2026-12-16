@@ -1,5 +1,7 @@
 # Executioner DAG — H4 Visual Transducer
 
+> **Status, 16 December 2026: build log of May 2026, kept as history.** The "H4 closed" result is superseded: the figure is looked up by page number, so the figure match holds by construction (code read, 17 June 2026). Windows paths below are his May 2026 machine. Current reading: [`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md). Dated ledger: [`HISTORY.md`](HISTORY.md).
+
 **Workspace:** `C:\Users\hackf\Agents\dccms\`
 **Sessions:** 2026-05-18
 **Status:** **COMPLETE — H4 closed (PARTIAL → SUPPORTED)**

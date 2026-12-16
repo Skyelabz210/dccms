@@ -1,5 +1,7 @@
 # HackFate Vault — Dresden Codex / Maya CRT Synthesis
 
+> **Status, 16 December 2026:** Survey of his vault by a synthesis agent, 18 May 2026. Superseded as a statement of findings: its Proven / Measured / Open tags belong to that date. "RNS" means his CRAM; Garner steps are retired by A2. Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Agent:** synthesis agent (Opus 4.7 1M)
 **Date:** 2026-05-18
 **Inputs surveyed:** `C:\Users\hackf\Agents\imports\github\HackFate\` Priority 1 (6 files, ~190 KB), Priority 2 (skimmed structure + sampled bodies, ~360 KB), Priority 3 (ASTRO21, mostly duplicates of Maya Science sr-0001 with one practical-implementation track).

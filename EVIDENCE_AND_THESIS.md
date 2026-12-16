@@ -1,5 +1,16 @@
 # Dresden Codex Project — Thesis and Evidence Register
 
+> **Status, 16 December 2026: superseded by the current reading for every item since measured.**
+> Written 17 June 2026 by an earlier Claude session (commit trailer); the "honest caveat" below is that session's framing.
+> Current reading: [`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md). Dated ledger: [`HISTORY.md`](HISTORY.md).
+> - Class A arithmetic: checked.
+> - B1 numerals: transcribed in part (Tests A–I, 16 Dec, 3,259 dot/bar groups; reading §4.2 on F12, F13, F24, F43–F44, F46–F50, F51–F58).
+> - B2 red and black: red holds states, black holds steps (reading §4.1–4.2; Tests A–I: red = previous red + black mod 13 in 93 of 152 triples).
+> - B4 registers: measured (Tests A, 16 Dec). B5: the stations total 11,959 against 11,960, open (reading O2). B6 figures from pixels: open.
+> - B7 damage: superseded by his reading (real loss at page edges; interior pale zones are intended and recorded by place).
+> - B8: under his framing, scholarly matches are recorded as matches, not as what a page is. B9: Tests A–I set the mod-13 rule against moduli 4, 5, 7, 9, 11 and 20.
+> - "Residue Number System" below means his CRAM. Page numbers below are Förstemann pages.
+
 **Status:** working hypothesis under test. Nothing here is established fact about
 the manuscript yet. This document separates what we *claim*, what is merely
 *internally consistent*, and what would count as *real evidence* gathered from the

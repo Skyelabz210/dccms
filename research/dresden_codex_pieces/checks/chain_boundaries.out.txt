@@ -1,0 +1,183 @@
+== 1. Coefficient-lane checks of the almanac registers that hold chain items ==
+  PDF 15 [F15] reg 3                                             start  3 steps [12, 14]                 reds [2, 3]                 total  26  all steps agree [testsAI 3-01..3-06][pixel]
+  PDF 10 [F10] reg 3 + PDF 11 [F11] reg 3 (as written)           start 13 steps [1, 5, 10, 13, 15, 9]    reds [1, 6, 3, 3, 5, 13]    total  53  disagree at step 9 -> red 13 (lane gives 1) [testsAI][pixel: second step one bar = 5]
+  PDF 10 + PDF 11 with the last step 8                           start 13 steps [1, 5, 10, 13, 15, 8]    reds [1, 6, 3, 3, 5, 13]    total  52  all steps agree [derived]
+  PDF 5 [F5] reg 3 + PDF 6 reg 3, second almanac (as written)    start 12 steps [9, 11, 18, 7]           reds [2, 13, 5, 12]         total  45  disagree at step 9 -> red 2 (lane gives 8), step 11 -> red 13 (lane gives 6), step 18 -> red 5 (lane gives 11), step 7 -> red 12 (lane gives 5) [testsAI 5/3-05..3-08, 6/3-04..3-07]
+  PDF 5 + PDF 6 with the first step 16                           start 12 steps [16, 11, 18, 7]          reds [2, 13, 5, 12]         total  52  all steps agree [derived: 5 signs -> total 52]
+  PDF 12 [F12] reg 3 (20-glyph + 6 = 26)                         start 13 steps [26, 26, 13]             reds [13, 13, 13]           total  65  all steps agree [reading 4.2][testsAI][pixel]
+  PDF 42 [F39] reg 2 (start back-solved)                         start  2 steps [10, 1, 12]              reds [12, 13, 12]           total  23  all steps agree [testsAI 2-02..2-07]
+  PDF 4 reg 3 -> PDF 5 reg 3, first almanac end (as written, start 3) start  3 steps [10]                     reds [12]                   total  10  disagree at step 10 -> red 12 (lane gives 13) [testsAI 4/3-08, 5/3-03..3-04]
+  PDF 5 second almanac: first step forced by the lane and the 5-sign column = [16] (written: 9)
+
+== 2. Each item at its boundary ==
+
+  D1  PDF 5 [F5] reg 3
+    form: hanging strand ending in a ring, from the upper end of the left figure's staff; count 11 (possible [10, 12, 13]); held: yes
+    place: x 484-528, the right edge of picture 1; to its right the next register starts (red 12 over a 5-sign column)
+    step on the boundary: d=10: r=10 s=10 K=0
+    step on the boundary: d=16: r=16 s=3 K=0
+    register total T = 52: 260/T = 5, 20/gcd(20,T) = 5, T/gcd(20,T) = 13
+    states (coefficient, sign offset from the register start) picture 1 under 10 -> red 12; across the junction red 12 -> red 12 (coefficient lane held); next step 16 (written 9) -> red 2
+    candidate values in 1..20: [3, 5, 10, 13, 16]  -> count 11 matches none  (chance of a hit for a count in 1..20: 1/4)
+    alternative counts that match: [10, 13]
+    note: the end of the earlier register is off by one on the coefficient lane (red 3 on PDF 4 + 10 = 13, written 12)
+
+  D2  PDF 10 [F10] reg 3
+    form: strand of small links from the right end of the left figure's staff to a knot by the bottom rule; count 18 (possible [17, 19]); held: yes
+    place: x 720-745, the right edge of picture 1, the boundary with picture 2
+    step on the boundary: d=1: r=1 s=1 K=0
+    step on the boundary: d=5: r=5 s=5 K=0
+    register total T = 52: 260/T = 5, 20/gcd(20,T) = 5, T/gcd(20,T) = 13
+    states (coefficient, sign offset from the register start) (13, 0) -> step 1 -> (1, 1) | boundary | step 5 -> (6, 6)
+    candidate values in 1..20: [1, 5, 13]  -> count 18 matches none  (chance of a hit for a count in 1..20: 3/20)
+    note: 18 = 5 + 13: the next step plus one lap of the coefficient lane (18 mod 13 = 5); not in the fixed candidate set
+
+  D3  PDF 12 [F12] reg 3
+    form: band of 7 filled discs worn across the middle figure's torso; count 7 (possible [6]); held: no (worn)
+    place: middle of picture 2, not at an edge
+    step on the boundary: d=26: r=6 s=0 K=1
+    step on the boundary: d=26: r=6 s=0 K=1
+    step on the boundary: d=13: r=13 s=0 K=0
+    register total T = 65: 260/T = 4, 20/gcd(20,T) = 4, T/gcd(20,T) = 13
+    states (coefficient, sign offset from the register start) (13, 0) -> 26 -> (13, 6) -> 26 -> (13, 12) -> 13 -> (13, 5)
+    candidate values in 1..20: [1, 4, 6, 13]  -> count 7 matches none  (chance of a hit for a count in 1..20: 1/5)
+    alternative counts that match: [6]
+    note: 26 is written as a 20-glyph plus 6: the lap (K = 1) is written as its own sign
+
+  D4  PDF 15 [F15] reg 3
+    form: chain of linked ovals from under the left figure's arm to a dark block on the ground; count 14 (possible [13, 15, 16]); held: yes
+    place: ends at the block at x 925-965, the right edge of picture 1, the boundary with picture 2
+    step on the boundary: d=12: r=12 s=12 K=0
+    step on the boundary: d=14: r=14 s=1 K=0
+    register total T = 26: 260/T = 10, 20/gcd(20,T) = 10, T/gcd(20,T) = 13
+    states (coefficient, sign offset from the register start) (3, 0) -> step 12 -> (2, 12) | boundary | step 14 -> (3, 6)
+    candidate values in 1..20: [1, 10, 12, 13, 14]  -> count 14 MATCHES  (chance of a hit for a count in 1..20: 1/4)
+    alternative counts that match: [13]
+
+  D5-F25  PDF 25 [F25] upper scene
+    form: staff of slotted bulges held by the lifter, who carries a second figure; count 2 (possible [3]); held: yes
+    place: one lift per page: carrier class k = 0 (sign gap 0 from F25)
+    step on the boundary: d=65: r=5 s=0 K=3
+    step on the boundary: d=365: r=5 s=1 K=5
+    states (coefficient, sign offset from the register start) page step 65 (his DresdenLifts) or 365 (same on the sign lane, +1 on the coefficient lane)
+    candidate values in 1..20: [1, 3, 4, 5, 13]  -> count 2 matches none  (chance of a hit for a count in 1..20: 1/4)
+    alternative counts that match: [3]
+    note: bulges plus the joints between them = 3
+
+  D5-F26  PDF 26 [F26] upper scene
+    form: staff of slotted bulges held by the lifter, who carries a second figure; count 3 (possible [4]); held: yes
+    place: one lift per page: carrier class k = 1 (sign gap 5 from F25)
+    step on the boundary: d=65: r=5 s=0 K=3
+    step on the boundary: d=365: r=5 s=1 K=5
+    states (coefficient, sign offset from the register start) page step 65 (his DresdenLifts) or 365 (same on the sign lane, +1 on the coefficient lane)
+    candidate values in 1..20: [1, 3, 4, 5, 13]  -> count 3 MATCHES  (chance of a hit for a count in 1..20: 1/4)
+    alternative counts that match: [4]
+    note: bulges plus the joints between them = 5
+
+  D5-F27  PDF 27 [F27] upper scene
+    form: staff of slotted bulges held by the lifter, who carries a second figure; count 3 (possible [4]); held: yes
+    place: one lift per page: carrier class k = 2 (sign gap 10 from F25)
+    step on the boundary: d=65: r=5 s=0 K=3
+    step on the boundary: d=365: r=5 s=1 K=5
+    states (coefficient, sign offset from the register start) page step 65 (his DresdenLifts) or 365 (same on the sign lane, +1 on the coefficient lane)
+    candidate values in 1..20: [1, 3, 4, 5, 13]  -> count 3 MATCHES  (chance of a hit for a count in 1..20: 1/4)
+    alternative counts that match: [4]
+    note: bulges plus the joints between them = 5
+
+  D5-F28  PDF 28 [F28] upper scene
+    form: staff of slotted bulges held by the lifter, who carries a second figure; count 3 (possible [4]); held: yes
+    place: one lift per page: carrier class k = 3 (sign gap 15 from F25)
+    step on the boundary: d=65: r=5 s=0 K=3
+    step on the boundary: d=365: r=5 s=1 K=5
+    states (coefficient, sign offset from the register start) page step 65 (his DresdenLifts) or 365 (same on the sign lane, +1 on the coefficient lane)
+    candidate values in 1..20: [1, 3, 4, 5, 13]  -> count 3 MATCHES  (chance of a hit for a count in 1..20: 1/4)
+    alternative counts that match: [4]
+    note: bulges plus the joints between them = 5
+
+  D6  PDF 42 [F39] reg 2
+    form: three overlapping elongated loops twisted around a staff-like element at the waist; count 3 (possible [4]); held: attached, not gripped
+    place: x 400-440, middle of picture 1
+    step on the boundary: d=10: r=10 s=10 K=0
+    step on the boundary: d=1: r=1 s=1 K=0
+    states (coefficient, sign offset from the register start) (2, 0) -> 10 -> (12, 10) | 1 -> (13, 11)
+    candidate values in 1..20: [1, 10]  -> count 3 matches none  (chance of a hit for a count in 1..20: 1/10)
+
+  D7  PDF 50 [F47] middle picture
+    form: arc of 10 discs, head ornament to a masked head; count 10 (possible [8, 12]); held: no (worn or ornament)
+    place: a picture register beside the Venus grid; not on a numeral boundary
+    step on the boundary: d=236: r=16 s=2 K=11
+    step on the boundary: d=90: r=10 s=12 K=4
+    step on the boundary: d=250: r=10 s=3 K=12
+    step on the boundary: d=8: r=8 s=8 K=0
+    step on the boundary: d=584: r=4 s=12 K=3
+    states (coefficient, sign offset from the register start) Venus cycle steps 236, 90, 250, 8; page step 584
+    candidate values in 1..20: [2, 3, 4, 5, 8, 10, 11, 12, 16]  -> count 10 MATCHES  (chance of a hit for a count in 1..20: 9/20)
+    alternative counts that match: [8, 12]
+
+  D8  PDF 52 [F49] bottom picture
+    form: bead string; count 5 (possible [4, 6]); held: no (worn or ornament)
+    place: a picture register beside the Venus grid; not on a numeral boundary
+    step on the boundary: d=236: r=16 s=2 K=11
+    step on the boundary: d=90: r=10 s=12 K=4
+    step on the boundary: d=250: r=10 s=3 K=12
+    step on the boundary: d=8: r=8 s=8 K=0
+    step on the boundary: d=584: r=4 s=12 K=3
+    states (coefficient, sign offset from the register start) Venus cycle steps 236, 90, 250, 8; page step 584
+    candidate values in 1..20: [2, 3, 4, 5, 8, 10, 11, 12, 16]  -> count 5 MATCHES  (chance of a hit for a count in 1..20: 9/20)
+    alternative counts that match: [4]
+
+  D9  PDF 53 [F50] middle picture
+    form: bead pendant; count 4 (possible [3, 5]); held: no (worn or ornament)
+    place: a picture register beside the Venus grid; not on a numeral boundary
+    step on the boundary: d=236: r=16 s=2 K=11
+    step on the boundary: d=90: r=10 s=12 K=4
+    step on the boundary: d=250: r=10 s=3 K=12
+    step on the boundary: d=8: r=8 s=8 K=0
+    step on the boundary: d=584: r=4 s=12 K=3
+    states (coefficient, sign offset from the register start) Venus cycle steps 236, 90, 250, 8; page step 584
+    candidate values in 1..20: [2, 3, 4, 5, 8, 10, 11, 12, 16]  -> count 4 MATCHES  (chance of a hit for a count in 1..20: 9/20)
+    alternative counts that match: [3, 5]
+
+  S-F27  PDF 27 [F27] upper scene
+    form: U-shaped frame with two curled ends and 4 round discs, under the lifter's feet; count 4 (possible []); held: the lifter stands on it
+    place: the lower edge of the upper scene, where it meets the middle glyph band; carrier k = 2
+    step on the boundary: d=65: r=5 s=0 K=3
+    step on the boundary: d=365: r=5 s=1 K=5
+    states (coefficient, sign offset from the register start) cumulative stride from F25: 130 (K = 6)
+    candidate values in 1..20: [1, 3, 4, 5, 13]  -> count 4 MATCHES  (chance of a hit for a count in 1..20: 1/4)
+
+  S-F28  PDF 28 [F28] upper scene
+    form: U-shaped frame with two curled ends and 4 round discs, under the lifter's feet; count 4 (possible []); held: the lifter stands on it
+    place: the lower edge of the upper scene, where it meets the middle glyph band; carrier k = 3
+    step on the boundary: d=65: r=5 s=0 K=3
+    step on the boundary: d=365: r=5 s=1 K=5
+    states (coefficient, sign offset from the register start) cumulative stride from F25: 195 (K = 9)
+    candidate values in 1..20: [1, 3, 4, 5, 13]  -> count 4 MATCHES  (chance of a hit for a count in 1..20: 1/4)
+
+== 3. Tally against chance (candidate sets fixed above, counts uniform in 1..20) ==
+  all 14 entries                                   hits 9 of 14; expected by chance 19/5; P(at least 9 by chance) = 100989299/32768000000, about 3 in 1,000
+  held chains and staffs (D1, D2, D4, D5 x 4)      hits 4 of 7; expected by chance 33/20; P(at least 4 by chance) = 235/4096, about 57 in 1,000
+  held chains in almanac registers (D1, D2, D4)    hits 1 of 3; expected by chance 13/20; P(at least 1 by chance) = 167/320, about 521 in 1,000
+  worn beads and ornaments (D3, D6, D7, D8, D9)    hits 3 of 5; expected by chance 33/20; P(at least 3 by chance) = 77139/400000, about 192 in 1,000
+  The three F26-F28 staffs repeat one construction (Test D), so they are one match, not three independent ones:
+  held chains with F26-F28 as one entry (D1, D2, D4, D5-F25, D5-F26..28): hits 2 of 5; P(at least 2 by chance) = 13/40, about 325 in 1,000
+
+== 4. The F25-F28 staffs against the page step ==
+   65 = 5 + 20 x 3  (r = 5, s = 0, K = 3)
+  105 = 5 + 20 x 5  (r = 5, s = 1, K = 5)
+  365 mod 260 = 105; 4 x 65 = 260; 20/gcd(20,65) = 4 carriers; 65/gcd(20,65) = 13 rows
+  slotted bulges 2, 3, 3, 3: F26-F28 equal K(65) = 3; F25 is one short
+  bulges plus joints 3, 5, 5, 5: F26-F28 equal r = 5 (the sign-lane residue of 65 and of 365) and K(365 mod 260) = 5; F25 equals K(65) = 3
+  cumulative strides 0, 65, 130, 195 from F25 have K = [0, 3, 6, 9]; the staffs do not count the cumulative lap
+
+== 5. The dotted-cartouche dates above the lifters (open item O8), read from his photos of PDF 25-28 ==
+  F25: 9 [dotted cartouche] 7
+  F26: 7 [dotted cartouche] 16
+  F27: 11 [dotted cartouche] (page edge)
+  F28: 6 [dotted cartouche] 6
+  The cartouche is the same sign on all four pages, so a page-to-page step between these dates is 0 mod 20:
+    F25 -> F26: coefficient 9 -> 7 (difference 11 mod 13), sign held: step = 20 x 9 = 180 mod 260
+    F26 -> F27: coefficient 7 -> 11 (difference 4 mod 13), sign held: step = 20 x 8 = 160 mod 260
+    F27 -> F28: coefficient 11 -> 6 (difference 8 mod 13), sign held: step = 20 x 3 = 60 mod 260
+  65 and 365 both move the sign by 5, so these dates are not the lifted state; they are a held-sign register.
+  F25's trailing 7 equals F26's leading 7.
