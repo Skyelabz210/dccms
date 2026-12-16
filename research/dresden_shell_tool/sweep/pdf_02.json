@@ -1,0 +1,118 @@
+{
+ "pdf": 2,
+ "f_key": "F2",
+ "shell": [
+  {
+   "id": "pdf02_shell_1",
+   "crop": "crops/pdf02_shell_1.png",
+   "register": 2,
+   "bbox": [
+    384,
+    558,
+    447,
+    682
+   ],
+   "form": "tall upright capsule (rounded rectangle) with a doubled contour on its left and top; inside, one pointed blade-like stroke and one short stroke; a hand of the seated figure to its right overlaps its right edge; a long-snouted head on a curving neck rises from its top-left corner",
+   "divisions": {
+    "contour lines": 2,
+    "inner marks": 2,
+    "plates or bands": 0
+   },
+   "colours": [
+    "black line",
+    "no paint fill (paper)"
+   ],
+   "touching": "seated figure at right (inside the dotted outline, ring item pdf02_ring_1) touches it with a hand; snouted head and ribbed fan (shell_2) at top",
+   "confidence": "low",
+   "why": "outline could be a bag, shield or vessel; no plates, rim or scutes; included only as the rounded object a figure handles"
+  },
+  {
+   "id": "pdf02_shell_2",
+   "crop": "crops/pdf02_shell_1.png",
+   "register": 2,
+   "bbox": [
+    418,
+    524,
+    448,
+    560
+   ],
+   "form": "fan-shaped piece with a wavy (scalloped) outer edge and radial ribs, sitting at the base of the long-snouted head above the capsule, like a collar or ear",
+   "divisions": {
+    "radial ribs": "4-5",
+    "scalloped edge lobes": "3-4 (uncertain)"
+   },
+   "colours": [
+    "black line"
+   ],
+   "touching": "long-snouted head on a curved neck; top of the capsule (shell_1)",
+   "confidence": "low",
+   "why": "outline resembles a ribbed bivalve shell, but it is attached to a creature head and may be an ear, gill or feather collar"
+  },
+  {
+   "id": "pdf02_shell_3",
+   "crop": "crops/pdf02_shell_2.png",
+   "register": 2,
+   "bbox": [
+    222,
+    538,
+    272,
+    600
+   ],
+   "form": "upright rectangle filled with diagonal cross-hatching (diamond net) standing behind a seated figure, like a backrest or a carried bundle",
+   "divisions": {
+    "diagonal lines each way": "6-8",
+    "diamond cells": "about 25-40, not countable"
+   },
+   "colours": [
+    "black line"
+   ],
+   "touching": "seated figure in front of it; second figure at right",
+   "confidence": "low",
+   "why": "net or woven pattern, could be a seat back or bundle; not shell-shaped, included as a doubtful plated surface"
+  }
+ ],
+ "ring": [
+  {
+   "id": "pdf02_ring_1",
+   "crop": "crops/pdf02_ring_1.png",
+   "register": 2,
+   "bbox": [
+    488,
+    496,
+    574,
+    696
+   ],
+   "ring_shape": "other (tall rounded arc hugging the right side of a seated figure, head to feet)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "segment": "over the head, left of the head ornament",
+     "count": 3,
+     "uncertain": 0
+    },
+    {
+     "segment": "over the head, right of the head ornament, curving down",
+     "count": 6,
+     "uncertain": 1
+    },
+    {
+     "segment": "right side, through abraded patch",
+     "count": 9,
+     "uncertain": 4
+    },
+    {
+     "segment": "around the feet (two short rows and a short vertical run)",
+     "count": 14,
+     "uncertain": 5
+    }
+   ],
+   "gaps": "broken by the head ornament at top (about 25 px); lost in an abraded white patch on the right (about y 540-590); no dots on the left side, where the figure's arm and the capsule are",
+   "centre": "a seated figure with large ear-flare and hands forward (not empty)",
+   "numeral_adjacent": "black bar-dot numeral above-left of the enclosure: 3 dots over 3 bars (x 367-440, y 465-495), part of the glyph text above the picture",
+   "closed": false,
+   "note": "dotted aura around a whole figure rather than around a glyph; segments total about 32 dots visible, about 10 uncertain"
+  }
+ ],
+ "zero": [],
+ "notes": "Registers by faint red rules at y about 368, 694 and 980 (four registers). Not recorded as items: small round glyph divided by a cross into four parts (x 130-167, y 947-977, reg 3/4 boundary, a column sign next to an empty round cartouche); glyph with net-hatched top (x 367-431, y 1020-1057); oval glyph with X (x 434-487, y 700-733). Bottom-right figure sits in a rectangular framed box with a long animal on its back whose spine is a dotted line (x 417-560, y 1150-1290): dotted body outline, not a ring. Left strip x<70 and right strip x>620 are neighbouring leaves."
+}

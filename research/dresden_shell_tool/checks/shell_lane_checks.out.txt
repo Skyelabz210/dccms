@@ -1,0 +1,72 @@
+== 1. F24 (PDF 24): the twelve multiples, read by eye from the native page ==
+       8.2.0 =   2920 = 2920 x  1 | r=0 s= 8 K= 3 | both lanes closed: False | bottom 4
+      16.4.0 =   5840 = 2920 x  2 | r=0 s= 3 K= 6 | both lanes closed: False | bottom 3
+     1.4.6.0 =   8760 = 2920 x  3 | r=0 s=11 K= 9 | both lanes closed: False | bottom 2
+    1.12.8.0 =  11680 = 2920 x  4 | r=0 s= 6 K=12 | both lanes closed: False | bottom 1
+    2.0.10.0 =  14600 = 2920 x  5 | r=0 s= 1 K= 2 | both lanes closed: False | middle 4 (red curl in the 360-place)
+    2.8.12.0 =  17520 = 2920 x  6 | r=0 s= 9 K= 5 | both lanes closed: False | middle 3
+   2.16.14.0 =  20440 = 2920 x  7 | r=0 s= 4 K= 8 | both lanes closed: False | middle 2
+    3.4.16.0 =  23360 = 2920 x  8 | r=0 s=12 K=11 | both lanes closed: False | middle 1
+    3.13.0.0 =  26280 = 2920 x  9 | r=0 s= 7 K= 1 | both lanes closed: False | top block, col 4
+     4.1.2.0 =  29200 = 2920 x 10 | r=0 s= 2 K= 4 | both lanes closed: False | top 3
+     4.9.4.0 =  32120 = 2920 x 11 | r=0 s=10 K= 7 | both lanes closed: False | top 2
+    4.17.6.0 =  35040 = 2920 x 12 | r=0 s= 5 K=10 | both lanes closed: False | top 1
+  every units place is a shell (r = 0); s = 8k mod 13 is never 0 for k = 1..12; both close first at 2920 x 13 = 37960
+== 2. Eclipse totals (his stations.csv): the stations whose total has a zero place ==
+  station 25 57a col 2:  4340 = 12.1.0 zero place(s) [0] | r=0 s=11 | date 10 Lamat
+  station 29 58a col 2:  5020 = 13.17.0 zero place(s) [0] | r=0 s=2 | date 1 Lamat
+  station 42 53b col 1:  7264 = 1.0.3.4 zero place(s) [2] | r=4 s=10 | date 9 Eb
+  station 43 53b col 2:  7441 = 1.0.12.1 zero place(s) [2] | r=1 s=5 | date 4 Muluc
+  station 50 54b col 4:  8651 = 1.4.0.11 zero place(s) [1] | r=11 s=6 | date 5 Cauac
+  station 52 55b col 1:  9006 = 1.5.0.6 zero place(s) [1] | r=6 s=10 | date 9 Ix
+  station 54 55b col 3:  9360 = 1.6.0.0 zero place(s) [0, 1] | r=0 s=0 | date 12 Lamat
+  stations dated Lamat: ['25', '29', '54'] ; totals = 0 mod 20: ['25', '29', '54']
+  -> a units shell and a return to the base day sign are the same event (sign lane r = 0)
+== 3. F63-F64 (PDF 67-68): multiples of 91 with a red curl as the empty 20s place ==
+   1.13.17 =  637 = 91 x 7 (rem 0) | s = 0 (coefficient lane closed) r = 17
+     1.9.6 =  546 = 91 x 6 (rem 0) | s = 0 (coefficient lane closed) r = 6
+    1.4.15 =  455 = 91 x 5 (rem 0) | s = 0 (coefficient lane closed) r = 15
+     1.0.4 =  364 = 91 x 4 (rem 0) | s = 0 (coefficient lane closed) r = 4
+     13.13 =  273 = 91 x 3 (rem 0) | s = 0 (coefficient lane closed) r = 13
+       9.2 =  182 = 91 x 2 (rem 0) | s = 0 (coefficient lane closed) r = 2
+      4.11 =   91 = 91 x 1 (rem 0) | s = 0 (coefficient lane closed) r = 11
+  PDF 67 col x570: 2.[curl].8 = 728 = 91 x 8 rem 0
+  under these columns one red coefficient repeats across the row (3 on PDF 68), as s = 0 requires
+== 4. F59 (PDF 62): three shell rows, each above one repeated red coefficient (13) and one repeated day sign ==
+  same coefficient and same sign across a row means every pair of entries differs by 0 mod 260 = lcm(13, 20)
+  so in these rows the shell (r = 0) and the repeated red 13 (s fixed) together mark both lanes closed
+== 5. Where the 75 recorded shell signs sit (Tests A-I dotbar_groups.csv) ==
+  count 75 by position: {'table': 70, 'top_band': 2, 'in_scene': 2, 'bottom_band': 1}
+  shell signs on the picture-and-number pages 2-48 (where the red/black mod-13 chains run): 0
+== 6. Dotted cartouches F25-F28: numerals and dot counts ==
+  PDF 25: numeral  9; dots 30-35; box 57x53, w+h = 110; dots per 10 px of w+h: 2-3; capacities A/gcd(30030,A) over the range: [1, 16, 17, 31]
+  PDF 26: numeral  7; dots 40-44; box 73x49, w+h = 122; dots per 10 px of w+h: 3-3; capacities A/gcd(30030,A) over the range: [1, 2, 4, 41, 43]
+  PDF 27: numeral 11; dots 31-35; box 64x53, w+h = 117; dots per 10 px of w+h: 2-2; capacities A/gcd(30030,A) over the range: [1, 16, 17, 31]
+  PDF 28: numeral  6; dots 37-42; box 67x52, w+h = 119; dots per 10 px of w+h: 3-3; capacities A/gcd(30030,A) over the range: [1, 4, 19, 37, 41]
+  numeral steps page to page mod 13: [11, 4, 8] (365-day year = +1, 65-day stride = 0)
+  4-tuples inside the count ranges: 900; pairwise coprime: 103
+  order by numeral: [28, 26, 25, 27] | order by dot count: [25, 27, 28, 26] | page order: [25, 26, 27, 28] | mount: 25-27 on strip P2, 28 on strip P3
+== 7. Shell objects: division counts as a fixture ==
+  F39 R3 banded oval (PDF 42): {'discs': 3, 'upper crescent bands': 2, 'lower bands': 3} | distinct [2, 3] pairwise coprime True | lcm 6 | capacity {2: 1, 3: 1}
+  F69 R2 scalloped seat (PDF 73): {'top hooks': 4, 'under-strokes': 6} | distinct [4, 6] pairwise coprime False | lcm 12 | capacity {4: 2, 6: 1}
+  F4 R2 plated body (PDF 4): {'compartments': 4, 'neck discs': 6} | distinct [4, 6] pairwise coprime False | lcm 12 | capacity {4: 2, 6: 1}
+  F27 waist disc, visible half (PDF 27): {'rim knobs': 6, 'ring marks': 7} | distinct [6, 7] pairwise coprime True | lcm 42 | capacity {6: 1, 7: 1}
+  F52/F54 rimmed disc (PDF 55, 57): {'sides with paired marks': 4, 'rims': 2, 'centre rings': 1} | distinct [1, 2, 4] pairwise coprime False | lcm 4 | capacity {1: 1, 2: 1, 4: 2}
+  F69 R1 banded legs (PDF 73): {'turquoise bands': 5, 'red bands': 7, 'edge spikes per side': 5} | distinct [5, 7] pairwise coprime True | lcm 35 | capacity {5: 1, 7: 1}
+  every count seen: [1, 2, 3, 4, 5, 6, 7] | in the poster's moduli: [2, 3, 5, 7]
+  seam F39 R3 banded oval (PDF 42) | F69 R2 scalloped seat (PDF 73): spans 6, 12; gcd 6; joint span 12
+  seam F39 R3 banded oval (PDF 42) | F4 R2 plated body (PDF 4): spans 6, 12; gcd 6; joint span 12
+  seam F39 R3 banded oval (PDF 42) | F27 waist disc, visible half (PDF 27): spans 6, 42; gcd 6; joint span 42
+  seam F39 R3 banded oval (PDF 42) | F52/F54 rimmed disc (PDF 55, 57): spans 6, 4; gcd 2; joint span 12
+  seam F39 R3 banded oval (PDF 42) | F69 R1 banded legs (PDF 73): spans 6, 35; gcd 1; joint span 210
+  seam F69 R2 scalloped seat (PDF 73) | F4 R2 plated body (PDF 4): spans 12, 12; gcd 12; joint span 12
+  seam F69 R2 scalloped seat (PDF 73) | F27 waist disc, visible half (PDF 27): spans 12, 42; gcd 6; joint span 84
+  seam F69 R2 scalloped seat (PDF 73) | F52/F54 rimmed disc (PDF 55, 57): spans 12, 4; gcd 4; joint span 12
+  seam F69 R2 scalloped seat (PDF 73) | F69 R1 banded legs (PDF 73): spans 12, 35; gcd 1; joint span 420
+  seam F4 R2 plated body (PDF 4) | F27 waist disc, visible half (PDF 27): spans 12, 42; gcd 6; joint span 84
+  seam F4 R2 plated body (PDF 4) | F52/F54 rimmed disc (PDF 55, 57): spans 12, 4; gcd 4; joint span 12
+  seam F4 R2 plated body (PDF 4) | F69 R1 banded legs (PDF 73): spans 12, 35; gcd 1; joint span 420
+  seam F27 waist disc, visible half (PDF 27) | F52/F54 rimmed disc (PDF 55, 57): spans 42, 4; gcd 2; joint span 84
+  seam F27 waist disc, visible half (PDF 27) | F69 R1 banded legs (PDF 73): spans 42, 35; gcd 7; joint span 210
+  seam F52/F54 rimmed disc (PDF 55, 57) | F69 R1 banded legs (PDF 73): spans 4, 35; gcd 1; joint span 140
+  his workbench: 30030 and 7106 share gcd 22 ; joint 9699690

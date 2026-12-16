@@ -1,0 +1,38 @@
+# First visual survey, native WDL images (684x1350), PDF 1-34 (Claude, 16 Dec 2026)
+- PDF 1 (F1): pale leaf face; faint figures at foot only.
+- PDF 2 (F2): middle register: tall upright rounded-capsule object beside figures (x 390-460, y 545-675) -> cand vessel/shield; bottom right figure on framed seat (x 425-560, y 1135-1265).
+- PDF 3 (F3): pale centre; faint upper scene.
+- PDF 4 (F4): middle register: long creature with turquoise scaled band body, segmented into rectangular plates, head at left (x 175-600, y 625-855) -> STRONG cand segmented/plated body (continues at left edge of PDF 5?).
+- PDF 5 (F5): middle register left: creature with turquoise net/scale-pattern body (x 55-215, y 645-865) -> STRONG cand scaled body; bottom-left figure with hanging strand.
+- PDF 6 (F6): none.
+- PDF 7 (F7): bottom right: figure with round dotted object (x 415-470, y 1125-1175) -> cand; bottom-left figure with jar.
+- PDF 8 (F8): top: spotted jaguar seated; bottom: figure in framed structure, round net-patterned object on a stick (x 325-370, y 1115-1160) -> cand (net = plates?).
+- PDF 9 (F9): bottom right: figure with black body cover with white dots (x 450-535, y 1185-1280) -> weak cand (dotted cape); no shell.
+- PDF 10 (F10): figures with dotted cloaks; no shell.
+- PDF 11 (F11): top right figure in turquoise with banded back (x 430-575, y 225-450) -> weak cand; no shell.
+- PDF 12 (F12): middle-left figure with large dots on body (x 155-310, y 615-845); bottom centre long dotted strand (x 350-410, y 1125-1180); no shell.
+- PDF 13 (F13): bottom deer-like animal; no shell.
+- PDF 14 (F14): bottom deer-like; no shell.
+- PDF 15 (F15): middle register right, at the figure's feet: domed object with a cross-hatched grid (x 530-600, y 800-860) -> cand dome with plates (basket or shell).
+- PDF 16 (F16): top centre figure holds round object (x 360-400, y 315-375); no shell.
+- PDF 17 (F17): no shell.
+- PDF 18 (F18): bottom right small hollow dotted outline near number (x 440-490, y 960-990) -> dot-ring cand; no shell.
+- PDF 19 (F19): middle register right column: glyph with a DOTTED hollow rounded-rectangle outline (x 505-580, y 580-625) -> dot-ring cand.
+- PDF 20 (F20): middle figure on woven mat (x 295-440, y 820-850); no shell.
+- PDF 21 (F21): spotted jaguar seated middle; no shell.
+- PDF 22 (F22): no shell.
+- PDF 23 (F23): no shell.
+- PDF 24 (F24): number table with MANY red lens shell signs (rows near y 500, 750, 990, 1045, 1115, 1205; x 300-600) -> shell zeros NOT in the 75 list; red curled glyph (x 535-575, y 860-910); red ringed cartouche with curl on top (x 300-370, y 1070-1140) = the F24 ring number.
+- PDF 25 (F25): chain staff of linked ovals (x 185-265, y 355-580); middle: spiked tripod brazier (x 255-310, y 665-775), pillar; bottom: pedestal/drum (x 295-365, y 1135-1275).
+- PDF 26 (F26): chain staff (x 210-250, y 275-585); figure holds ROUND DISC with inner ring and dots (x 240-295, y 455-515) -> dot-ring cand; dotted round mass on the figure's back (x 485-560, y 305-375) -> cand; bottom-left banded drum/vessel (x 145-210, y 1245-1290) -> cand rimmed vessel.
+- PDF 25-28 (F25-F28) top glyph text: a DOTTED-BORDER cartouche with two facing arcs inside follows a numeral: PDF 25 (x 325-375, y 180-225, round with dots?), PDF 26 (x 395-445, y 245-290), PDF 27 (x 550-600, y 185-235), PDF 28 (x 440-495, y 245-295) -> PRIME dot-ring cands (his "stitching" icons; reading O8).
+- PDF 27 (F27): chain staff (x 175-265, y 300-610); figure stands on a curved bracketed platform/sled frame (x 250-550, y 545-615); left long column has dotted rounded glyphs; bottom centre seated small figure on a pot/drum (x 265-330, y 1060-1150) -> cand; bottom figure with dotted serpent? 
+- PDF 28 (F28): same platform frame (x 965-1255 pair-coords -> native x 270-560, y 580-650); bottom: vessel with figure (x 990-1050 pair -> native x 295-355, y 1110-1180); drum.
+- PDF 29, 30, 31: pale leaves, nothing drawn visible.
+- PDF 32 (F29): middle row: two framed cartouches with curl (x 115-185 and 465-530, y 570-610); bottom centre: black figure seated in a framed round seat (x 285-370, y 1140-1290) -> cand rounded seat.
+- PDF 33 (F30): top-right stepped platform with turquoise and red disc (x 395-560, y 330-445); bottom: day-sign grid 4x5 (x 215-415, y 1010-1240).
+- PDF 34 (F31): top-right table with red lens shells (x 380-430, y ~270; x 365-420, y ~340) -> shell zeros not in 75 list; red-ringed glyphs.
+- PDF 39 (F36): middle right: ROUND BODY with an outer ring of small dots around an inner circle, curl/head at top, small star below (x 465-545, y 785-915) -> STRONG cand (dot ring + shell?). Bottom centre: big rounded seat/vessel with dotted rim and eye/discs (x 285-410, y 1270-1330) -> cand.
+- PDF 40 (F37): bottom: small turquoise; nothing shell-like at survey scale.
+- PDF 41 (F38): bottom-left turquoise basin (x 115-215, y 1245-1295); bottom-right coiled rounded body (x 465-545, y 1225-1300) -> cand.
+- PDF 42 (F39): bottom right oval body with banded rim, turquoise centre, discs (x 455-550, y 1240-1300) -> STRONG cand.

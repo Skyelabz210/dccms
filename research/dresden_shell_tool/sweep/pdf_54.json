@@ -1,0 +1,87 @@
+{
+ "pdf": 54,
+ "f_key": "F51",
+ "shell": [],
+ "ring": [
+  {
+   "id": "pdf54_ring_1",
+   "crop": "crops/pdf54_ring_1.png",
+   "register": 1,
+   "bbox": [
+    195,
+    138,
+    231,
+    193
+   ],
+   "ring_shape": "other (C-shape, open to the right)",
+   "rings": 2,
+   "dots_per_ring": [
+    {
+     "ring": "outer",
+     "count": 20,
+     "uncertain": 3,
+     "gaps": "open on the right where both dotted arcs end against the solid outline of the glyph; on the left side several dots touch and merge into a dark band"
+    },
+    {
+     "ring": "inner",
+     "count": 14,
+     "uncertain": 3,
+     "gaps": "same opening on the right; top two dots merge into a short dash"
+    }
+   ],
+   "centre": "empty pale space between the inner C and the solid-outlined glyph to its right (head-like glyph with eye, lower element with vertical strokes)",
+   "numeral_adjacent": "above: faint, worn black numeral strokes (vertical bar and dots); below: the number column starts with one black dot",
+   "closed": false,
+   "note": "strongest dot-ring on this page: two concentric dotted arcs wrapping the left half of the second glyph of the top heading row"
+  },
+  {
+   "id": "pdf54_ring_2",
+   "crop": "crops/pdf54_ring_2.png",
+   "register": 2,
+   "bbox": [
+    406,
+    703,
+    431,
+    755
+   ],
+   "ring_shape": "other (tall C-shape, open to the right)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 15,
+     "uncertain": 3,
+     "gaps": "open on the right, ends against the next solid-outlined glyph; several dots on the left side touch"
+    }
+   ],
+   "centre": "faint narrow grey element like a comb or E-shape",
+   "numeral_adjacent": "none adjacent; bar-dot numerals start two rows below",
+   "closed": false
+  },
+  {
+   "id": "pdf54_ring_3",
+   "crop": "crops/pdf54_ring_3.png",
+   "register": 2,
+   "bbox": [
+    88,
+    692,
+    112,
+    704
+   ],
+   "ring_shape": "other (arc over a small dark cap)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 10,
+     "uncertain": 4,
+     "gaps": "only the upper half is dotted; open below where it meets a small solid-outlined element"
+    }
+   ],
+   "centre": "small solid black cap on top of a small rounded element (first glyph of the lower heading row)",
+   "numeral_adjacent": "none",
+   "closed": false,
+   "note": "faint, very small dots; doubtful"
+  }
+ ],
+ "zero": [],
+ "notes": "No pictures on this page: number tables and two heading rows of glyphs. One red rule at y~685 (register 1 above, 2 below). Red shell-shaped signs in the upper tables are zeros on an already-counted page, not listed. Excluded: an open diagonal dotted strand at (482-508,703-747) beside the glyph after pdf54_ring_2."
+}
