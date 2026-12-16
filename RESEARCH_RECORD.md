@@ -1,5 +1,13 @@
 # DCCMS Research Record — Independent Session Scrape
 
+> **Status, 16 December 2026: session record of 17 June 2026 (earlier Claude session), superseded by the current reading.**
+> Current reading: [`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md). Dated ledger: [`HISTORY.md`](HISTORY.md).
+> - Page references in Part 0 are WDL PDF pages. "PDF page 46 (Venus table area)" is F43; PDF 74 is F70; "pages 46–52" are F43–F49. The Venus pages are PDF 49–53 (F46–F50); the eclipse station pages are PDF 54–61 (F51–F58).
+> - "78 pages, one per surviving leaf, plus covers": the 78 are the 74 Förstemann pages plus the four pale leaves PDF 29, 30, 31 and 64.
+> - Pale areas (PDF 1–3, F24) are described by place under his reading; real loss is at page edges.
+> - The "Unverified" list in Part 0 is now partly settled: red holds states and black holds steps (reading §4); the eclipse intervals read 148 / 177 / 178 and total 11,959 against 11,960 (reading §4.4, O2); the codex performs the K-Elimination step itself (reading §12).
+> - Part 4d item 3 (Garner reconstruction) is retired by A2. Part 3 test counts: 676 pass on 16 Dec 2026.
+
 **Source:** Direct read of conversation transcript
 `/root/.claude/projects/-home-user-dccms/50581049-8798-55ef-96bf-56182d658d4a.jsonl`
 (532 lines; all user messages and all assistant text blocks extracted verbatim)

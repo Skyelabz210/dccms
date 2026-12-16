@@ -1,5 +1,7 @@
 # Tier 3 — Complete Execution Plan
 
+> **Status, 16 December 2026:** Build plan, 18 May 2026; executed. Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Status:** PROPOSAL → EXECUTING
 **Source:** synthesis report §3.2, §3.5, §3.6, §3.9, §3.13, §3.14, §10
 **Prior state:** B-7 entirely complete, 555 tests, HEAD 139c518

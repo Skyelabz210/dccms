@@ -1,4 +1,13 @@
 # FINAL CONCLUSION: The Dresden Codex as a Residue Sieve and Astronomical Anchor
+
+> **Status, 16 December 2026: superseded as the reading of the codex; its numbers check.** Written 29 June 2026.
+> Current reading: [`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md). Dated ledger: [`HISTORY.md`](HISTORY.md).
+> - Checked: 29, 177, 399 and 584 are all ≡ 29 (mod 37); 378 ≡ 8; 36² ≡ 1 (mod 37); 8 + 29 = 37.
+> - Name clash: "Safe Basis" below means the 12 units mod 36. In this repository the Safe Basis is {2, 3, 5, 7, 11, 13}, M = 30,030.
+> - Red and black as prime classes (Gate G1): superseded. Red holds states and black holds steps, read on F12, F13 and F43–F44 (reading §4.2).
+> - Page numbers are WDL PDF pages. P29–31 and P64 are the four pale leaves with no Förstemann number (consistent with the page key). P54/P55 = F51/F52. P13 = F13. P34–35 = F31–F32. P46 = F43. P74 = F70. P78 = F74, the flood page, which he reads (16 Dec) as a sampling page and colour key (colour task, in progress).
+> - "B = 10 bands per page" and "1 + 4 columns": open; Tests A (16 Dec) counts three red-rule registers on 40 pages. Substrate claims: open. The PROVEN / GATED tags below are that date's.
+
 **Project:** dccms · Tomb Raider Analysis · kelim K-Elimination Synthesis  
 **Status:** **A1 Certified** (Exact Integer Arithmetic) · **A2 Verified** (No Floating-Point)  
 

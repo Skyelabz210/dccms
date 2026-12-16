@@ -1,471 +1,261 @@
-# DCCMS — Dresden Codex Configuration Manifold Study
+# DCCMS: Dresden Codex
 
-**Version:** 0.9.2-dev — customize-fully calibration
-**Tests:** 648 passing, 0 failing (532 `dccms_atlas` + 94 `dresden_codex` + 22 `prime_hunt`)
-**Author:** Anthony Diaz (Acid) — [HackFate.us](https://hackfate.us) / [Skyelabz210](https://github.com/Skyelabz210)
+**Author:** Anthony Diaz (Acid), [HackFate.us](https://hackfate.us) / [Skyelabz210](https://github.com/Skyelabz210)
 **Computational collaborator:** Claude (Anthropic)
+**Updated:** 16 December 2026
 
-A computational decoder for the **Moon Goddess section** of the Dresden
-Codex (Förstemann pages 16–23), built as an exact-integer Rust library on
-top of the QMNF / CRAM Safe Basis substrate. **Zero floating-point
-arithmetic anywhere on the verification path** — every claim is certified
-by integer congruence.
+This is the Dresden Codex repository of the research program. It holds the
+primary source (the World Digital Library facsimile, WDL 11621), the current
+page-by-page reading of the codex, the exact-integer Rust workspace built as the
+earlier testing apparatus, the K-Elimination formalization, and the dated record
+of every earlier attempt.
 
-> **Methodological stance:** rigor here is the enabler of ambition, not a limit
-> on it. The project pursues large, unconventional conclusions and admits each
-> one to the record only once it is grounded in verifiable, falsification-tested
-> evidence. See [`METHODOLOGY.md`](METHODOLOGY.md). The K-Elimination identity
-> the CRAM substrate relies on is machine-checked (27 Lean 4 theorems, 0 `sorry`,
-> 0 axioms; Coq cross-validated) under [`formal/`](formal/).
+Theory of the One is a separate, private repository. Nothing from this
+repository is added there.
 
-The Goddess section is the *target*. The rest of the workspace is the
-apparatus required to read it without leaving exact arithmetic.
-
----
-
-## What the program does
-
-Given the nine-interval almanac on Förstemann pages 16–23:
-
-```
-[148, 177, 148, 177, 148, 177, 148, 177, 148]    total = 1448 days = 49 synodic months
-```
-
-DCCMS computes:
-
-- The **CRAM (Configurable Residue Arithmetic Machine) address** of every
-  page boundary in the Safe Basis `{2, 3, 5, 7, 11, 13}` modulo
-  `M_SAFE = 30,030`.
-- The **carry-signature** of the 1448-day total and each interval.
-- The **K-Elimination level** at prime `p = 11` (the navigation lane).
-- The **carry-class disjointness** of the Goddess section against the
-  three Tzolk'in-aligned sections of the codex (Tzolk'in proper, the
-  Venus Table, the Eclipse Table).
-- The **mutual information** between candidate "head" hypotheses
-  (Saturn-11², 4-fold temperaments, 12-fold zodiac, Venus phase, …)
-  and the event sequence.
-- The **iconographic verification** of each Goddess page against the
-  vault-known sequence (MoonSign, RabbitSign, …, BlankBridge).
-- The **cross-source corroboration** of post-WWII SLUB photographs
-  against the pre-1880 Förstemann / Schele FAMSI chromolithograph —
-  damaged pages lose their red barriers, intact pages keep them.
-
-### The headline structural result
-
-| Section | Carry class (active lanes) | Tzolk'in aligned? |
+| What | Where | Status |
 |---|---|---|
-| Tzolk'in / Venus Table / Eclipse Table | `{3, 7, 11}` | yes |
-| **Moon Goddess (1448 days)** | **`{2, 5, 7, 11, 13}`** | **no — remainder 148** |
-| Haab (365) | `{2, 3, 7, 11, 13}` | no |
+| Primary source | [`docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf`](docs/facsimile/) (78 pages) | in use |
+| Current reading | [`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md) | current, 16 Dec 2026 |
+| Earlier attempts, dated, with status | [`HISTORY.md`](HISTORY.md) | record |
+| Rust workspace (three crates) | `dresden_codex/`, `prime_hunt/`, `dccms_atlas/` | builds; 676 tests pass (16 Dec 2026) |
+| K-Elimination proof | [`formal/`](formal/) | Lean 4 and Coq sources |
+| Owner rule | [`RESEARCH_CONTINUITY.md`](RESEARCH_CONTINUITY.md) | in force |
 
-The Goddess section activates lanes **2 and 5** — exactly the lanes the
-Tzolk'in nullifies. It carries information the rest of the codex is
-arithmetically blind to. And `1448 mod 260 = 148`: the remainder after
-stripping full Tzolk'ins is itself the first interval of the almanac.
-Not a coincidence — an arithmetic seal.
-
-Prime **11** is active in every section: the H5 result. Prime 11 is the
-universal navigation coordinate across the entire codex.
-
----
-
-## Architecture
-
-A three-crate Rust workspace, layered:
-
-```text
-┌─────────────────────────────────────────────────────────────┐
-│  dccms_atlas (query layer — ~62 modules, 532 tests)         │
-│  ┌──────────┬──────────┬──────────┬──────────┬──────────┐   │
-│  │ heads    │ atlas    │ events   │ h*_*     │ engines  │   │
-│  │ moon_    │ codex_   │ venus_   │ dpm_     │ segmenter│   │
-│  │ goddess  │ decoder  │ kernel   │ prime    │          │   │
-│  └──────────┴──────────┴──────────┴──────────┴──────────┘   │
-└─────────────────────────────────────────────────────────────┘
-                              │
-                              ▼
-┌─────────────────────────────────────────────────────────────┐
-│  L1 substrate (verified, exact-integer)                     │
-│  ┌──────────────────────┐    ┌──────────────────────────┐   │
-│  │ dresden_codex        │    │ prime_hunt               │   │
-│  │ — Safe Basis ops     │    │ — sieves, gap analysis,  │   │
-│  │ — CRAM address       │    │   Ramanujan partition    │   │
-│  │ — K-Elim divide      │    │ (22 tests)               │   │
-│  │ — shadow_bond        │    │                          │   │
-│  │ — S_R distribution   │    │                          │   │
-│  │ (94 tests)           │    │                          │   │
-│  └──────────────────────┘    └──────────────────────────┘   │
-└─────────────────────────────────────────────────────────────┘
-```
-
-### Mathematical foundations
-
-| Concept | Source crate | Use |
-|---|---|---|
-| Safe Basis `S₆ = {2, 3, 5, 7, 11, 13}`, `M_SAFE = 30030` | `dresden_codex` | residue arithmetic for all codex periods |
-| CRAM address | `dresden_codex::cram_address` | the canonical Safe-Basis fingerprint of any integer ≤ M_SAFE |
-| Active / nullified lanes | `dresden_codex::{active_lanes, nullified_lanes}` | "which primes the integer touches" |
-| K-Elimination at prime `p` | `dresden_codex::k_elim_divide` | navigation-level classification (Level 0–4 at p=11) |
-| Shadow-bond detector | `dresden_codex::shadow_bond` | T10-style content view vs anchor-in-period |
-| S_R distribution (Mars, Venus, Saturn, Jupiter, Mercury) | `dresden_codex::sr_distribution` | planetary-displacement coverage |
-| Ramanujan partition | `prime_hunt::ramanujan_partition` | discovery 1 + 3 (S_R = {5, 7, 11}) |
-| Prime-gap statistics | `prime_hunt::prime_gap_analysis` | discovery 5 (gap-doubling) |
-
-A1 (zero-float) is enforced at every API boundary. Internal float use is
-disallowed — every computation is integer or rational with explicit
-denominators.
-
-### Hypothesis stack
-
-| H | Hypothesis | Status |
-|---|---|---|
-| H1 | A single bilinear generator (SEED = 20) produces the four Maya calendars as marked points on the configuration manifold | SUPPORTED |
-| H2 | The four calendars correspond to four heterogeneous Hydra heads; the atlas adds resolution over any single head | SUPPORTED |
-| H3-a | Saturn-11² (121 d) is independent of the four canonical heads | SUPPORTED (43%) |
-| H3-b | 4-fold temperaments (28 d) | SUPPORTED (39%) |
-| H3-c | EclipseAlt (325 d) | SUPPORTED (32%) |
-| H3-ext | 73-family + intercalary family | SUPPORTED |
-| H4 | The Goddess section encodes configuration metadata | **SUPPORTED** (v0.7 visual transducer + v0.9 segmentation close it) |
-| H5 | Prime 11 is the universal navigation coordinate | SUPPORTED (Level-2/3+ theorem) |
-| Binding | Venus Table and Eclipse Table share the Tzolk'in carry class | THEOREM (all 5 parts certified) |
+Status words used in this repository: **checked** (an exact-integer check or a
+direct read of the pages supports it), **open** (not yet settled),
+**superseded** (replaced by later work; the earlier text stays in place and
+stays valid in its own scope).
 
 ---
 
-## Layer-by-layer
+## His framing (16 December 2026, his words)
 
-### `dresden_codex` — L1 substrate (94 tests)
+- "there are no calendars anywhere in the Codex nor astrological tables, but
+  there are are these registers"
+- "the numbers do match up with scholarly suggestions of of the applied areas,
+  but only because I believe it to be a universal state machine, and of course,
+  those things that the scholars mentioned are in the universe"
+- On everything collected before: "don’t take any of provided as absolutely
+  correct that we’re using it for insights to find the real answer"
+- "5 is somehow invariably important here."
+- On where K-Elimination came from: "K elimination came from the Codex? That's
+  where I found it or that's where the Agent that I was working with where I had
+  them mining data mining techniques and it fell out."
+- On Theory of the One for this work: "use it as a insight and point of
+  inspiration"
+- On pale areas: real surface loss is at the page edges; pale or smudged areas
+  in page interiors are intended effects. They are described by place and
+  shape, never as damage.
 
-Pure CRAM arithmetic, no codex semantics.
-
-| Module | Provides |
-|---|---|
-| `lib.rs` | `SAFE_BASIS`, `M_SAFE`, period constants (`TZOLKIN_PERIOD=260`, `HAAB_PERIOD=365`, `VENUS_SYNODIC=584`, `MARS_SYNODIC=780`, `JUPITER_SYNODIC=399`, `SATURN_SYNODIC=378`, `MERCURY_SYNODIC=116`, `CYCLE_819`, `ECLIPSE_TABLE_DAYS=11_960`, `EPOCH_33_YEAR=12_053`, `VENUS_HAAB_LCM=2_920`, `LONG_COUNT_13_BAKTUN=1_872_000`, `LUNAR_NODAL=6_793`, `RAMANUJAN_S_R=[5,7,11]`), `cram_address`, `active_lanes`, `nullified_lanes`, `carry_bits`, `pack_carry_bits`, `MultiPhaseSchema`, `VENUS_PHASES` |
-| `k_elim_divide.rs` | K-Elimination division (phase-differential), navigation-level certificate |
-| `shadow_bond.rs` | T10 S_R-content view, anchor-in-period detector |
-| `sr_distribution.rs` | Planetary-displacement table + `t10_s_r_union` predicate |
-
-### `prime_hunt` — sieves and partitions (22 tests)
-
-| Module | Provides |
-|---|---|
-| `lib.rs` | basic prime sieve interfaces |
-| `ramanujan_partition.rs` | Discovery 1 (Ramanujan congruence content) + Discovery 3 (S_R = {5, 7, 11}) |
-| `prime_gap_analysis.rs` | Discovery 5 (prime-gap doubling near the Safe Basis) |
-
-### `dccms_atlas` — query layer (532 tests)
-
-The decoder proper. Organized by hypothesis and by feature area.
-
-#### Core (v0.1 – v0.5)
-
-| Module | Role |
-|---|---|
-| `heads`, `events`, `atlas` | Hydra-head construction, 2967-event codex corpus, four-head address-space atlas |
-| `recumbent`, `adelic_index` | Multi-modulus winding state, dual-track adelic indexing |
-| `h3_mi`, `h3_extended` | Mutual-information report, 163 extended candidates |
-| `h4_instruments`, `h4_non_visual`, `h4_montgomery` | Six Goddess-section instruments, Montgomery shadow |
-| `h5_navigator`, `h5_refined`, `h5_level`, `h5_katun` | 11-lane distributor, triple K-Elim, level theorem, Katun partition |
-| `dkam_filter`, `dkam_tier` | DKAM admissibility filter, tier mapping |
-| `manifold_geometry`, `manifold_upgrade` | Manifold profile, Hamming-2 bridges, connectivity |
-| `h1_generator`, `h1_stage8` | Generator extraction (Stage 7 + 8) |
-| `cross_validation`, `generator_catalog` | Cross-validation corpus, catalog stats |
-| `lunar`, `moon_goddess`, `codex_decoder` | ★ Moon Goddess decoder, full codex decoder (v0.5) |
-
-#### Substrate roles (v0.6 — CRAM-ENHANCE)
-
-| Module | Role |
-|---|---|
-| `venus_kernel` | Venus kernel under K-Elim, lane-11 signature `[5, 2, 8, 8]`, fifth-operator rhythm |
-| `substrate_roles` | Per-prime role taxonomy (parity / fabric / content / traversal / coordinate / boundary) |
-
-#### Visual transducer (v0.7 — H4 closed)
-
-`h4_visual/` (10 files): basis-parameterized `lift<const K>`, the `GlyphAlphabet<const K>` trait with implementors for `BarDotNumeral`, `DayNameGlyph` (20 Tzolk'in days), `MonthGlyph` (18 Haab months + Wayeb), `IconographicFigure` (9 Goddess pages), and a `PageLayout` whose cumulative CRAM addresses match `MoonGoddessProfile::page_cram_addresses` exactly. Five-Contract test gates (Object / Topology / Uniformity / Operator Consistency / Discharge).
-
-Two structural facts surfaced by the fifth-operator gate:
-- **Eb and Keh are lane-11 zeros** of the Tzolk'in and Haab cycles — the navigation coordinate resets at the *structural midpoint* of each cycle, not at its endpoint.
-- **The Goddess-section total (1448 days) is K-Elim Level 3 at p = 11** — clears the `11³ = 1331` long-cycle threshold by 117 days (8.8% margin).
-
-#### Operator fabric + DPM-PRIME (v0.8)
-
-| Module | Role |
-|---|---|
-| `codex_topology` | Codex-topology framework |
-| `dpm_prime` | DPM-PRIME 10-theorem arithmetic certificate suite (T1–T10) — `cargo test`-decidable, with V14_strict precision-hardening extension |
-| `engines/` | Operator-fabric engines: `Lane`, `MayaState`, `Vigesimal`, `Tzolkin`, `LongCount`, `DresdenEclipse`, `VenusTable`, `MayaFabric`, `Pisano`, `Ramanujan`, `Recombinant` |
-| `ramanujan_alignment` | Ramanujan-alignment instruments |
-| `page_arithmetic`, `maya_date` | Page-level arithmetic, Maya date utilities |
-| `gini_stratification` | Gini stratification of the event corpus |
-| `goddess_extension`, `extended_goddess` | Glyph specs for pages 13c–15 (extension framework) |
-
-#### Pixel ingestion (v0.9 — image segmenter)
-
-`segmenter/` is feature-gated under `slub` (pure-Rust JPEG decode via `image` 0.25, `jpeg` feature only).
-
-| Module | Role |
-|---|---|
-| `mod.rs` | `ImageBuffer`, `BoundingBox`, `Segmenter` trait, `GlyphClassifier` trait — discrete typed contracts at all API boundaries |
-| `null.rs` | `NullSegmenter`, `NullClassifier` for tests |
-| `slub.rs` | SLUB JPEG adapter (`load_slub_page`) — produces `ImageBuffer` |
-| `threshold.rs` | `DarknessThresholdSegmenter` — pixel-sum threshold + connected-components flood fill, 4-connectivity |
-| `closing.rs` | `ClosingThresholdSegmenter` — morphological closing (separable dilate→erode) before connected-components; eliminates register-leak under-segmentation |
-| `register.rs` | `RegisterAwareSegmenter<S>` — detects red horizontal barriers, partitions image into bands, runs the inner segmenter per band |
-| `classify.rs` | `PageContextClassifier`, `verify_page_iconography` — vault-known page → expected `IconographicFigure` |
-| `comparison.rs` | SLUB ↔ FAMSI cross-source comparison, vault-known `WWII_DAMAGED_PAGES = [2, 4, 24, 28, 34, 38, 71, 72]`, combined damage signal (stats AND zero barriers) |
-
-#### Hard-coded paths (v0.9.2)
-
-| Module | Role |
-|---|---|
-| `paths.rs` | `slub_page(n)`, `famsi_page(n)`, `famsi_pdf()`, `FAMSI_PAGE_RANGE = 13..=24` — hard-coded `~/Agents/imports/` layout for HackFate's machine |
+The current reading follows this framing: pages are described as registers,
+states and transitions. Where a page matches a scholarly cycle (Venus,
+eclipses, Mars), that is recorded as a match, not as what the page is.
 
 ---
 
-## SLUB + FAMSI imagery pipeline (v0.9.0 → v0.9.2)
+## The current reading
 
-Two independent renderings of the same Dresden Codex pages are used:
+Full text, checks and data: [`research/dresden_theory_of_one_reading/`](research/dresden_theory_of_one_reading/)
+(`READING.md`, `per_page_reading.csv` for all 78 pages, `checks/` with the
+exact-integer scripts and their printed output).
 
-| Source | Resolution | Origin | What it shows |
+A **state** is a pair: a red coefficient (mod 13) and a day sign (mod 20), so
+13 × 20 = 260 values. A black **step** d moves both lanes by d.
+
+| # | Finding | Status | Section |
 |---|---|---|---|
-| **SLUB Dresden** | 3874 × 7649 @ 300 DPI RGB JPEG | post-WWII high-resolution photograph by the Sächsische Landesbibliothek, the codex's vault | the codex *as it is today* — with WWII water damage |
-| **FAMSI** | 1552 × 3332 RGB JPEG | Förstemann 1880 / Linda Schele color edition, distributed by the Foundation for the Advancement of Mesoamerican Studies | the codex *before 1945* — chromolithograph captures pre-damage content |
+| 1 | One transition rule covers every section read: coefficient + d mod 13, sign + d mod 20. Read on F12, F13, F24, F43–F44, the totals on F46–F48, the grid on F46–F50 and the eclipse stations F51–F58. | checked | §4 |
+| 2 | The codex reads its own eclipse steps by K-Elimination. Shell M = 20 (sign lane), anchor A = 13 (coefficient lane), u = 20⁻¹ mod 13 = 2. All 10 places where a written step and the written dates disagree resolve to whole-day displacements; each lane alone misses one kind (130 is 0 mod 13, 20 is 0 mod 20). | checked | §4.4, §12 K2 |
+| 3 | The same lane-holding steps recur across sections: 13, 26, 52, 65, 78, 130, 2,920 and 20 each hold one lane still while the other moves. | checked | §4.3 |
+| 4 | 5 is the seam: every closing span read (260, 780, 1,820, 2,920, 7,280, 11,960, 18,980, 37,960, 58,240) carries exactly one factor of 5; 365 holds the mod-5 part of the sign lane still, 584 holds the mod-4 part still; a bar-and-dot digit is (laps of 5, remainder mod 5). | checked | §5 |
+| 5 | The four lifts on F25–F28 are the four carrier classes k mod 4 (day-sign pairs 0, 5, 10, 15 signs from F25's). The coefficient lane is carried by row, so page × row is a grid of 52 cells, one class mod 5 of the 260. | checked (block counts open, O3) | §11.1 |
+| 6 | The codex performs the K-Elimination step in six kinds of place: every dated cell (K1), the eclipse stations (K2), the F25–F28 grid (K3), the 260/365 pairing through the 5 seam (K4), the Venus totals in the 72/73 frame (K5), and the lowest place of every positional number (K6). | checked | §12 |
+| 7 | Theory of the One's `DresdenLifts` holds on F25–F28 as written and is off by one: the pages also carry the coefficient lane by row, which the file does not model. Putting 365 in place of 65 leaves every sign-lane theorem unchanged and adds +1 mod 13 per page. | checked | §11.1 item 5 |
+| 8 | Mock theta lens: 584 and 364 lie on 5n + 4, where rank mod 5 splits equally. Nothing beyond the 5 seam survives the number of tests run. | checked | §6 |
+| 9 | The eclipse stations, read with the codex's own steps and dates, total 11,959 = 53 × 177 + 9 × 148 + 7 × 178, one day short of 11,960. | open (O2) | §4.4 |
 
-### What we built for it
+Open items O1–O10 are listed with their checks in §10 of `READING.md`.
 
-- **No PDF tooling available** on this machine. v0.9.0 built a pure-Rust byte-scanner ([`examples/famsi_extract.rs`](dccms_atlas/examples/famsi_extract.rs)) that locates JPEG SOI/EOI markers (`FF D8 FF` … `FF D9`) inside the FAMSI PDF directly. Worked first try. Extracted 12 JPEGs.
-- **FAMSI → Förstemann mapping** verified at 98% of greedy best-match total similarity by histogram intersection over 32-bin vertical row-darkness fingerprints ([`examples/calibrate.rs`](dccms_atlas/examples/calibrate.rs) Job 2). Treated as 1-to-1 throughout.
-- **SLUB barrier-color empirical calibration**: red-barrier ink samples to brownish/orange (median R=164, G=140, B=126), not pure crimson. `RegisterAwareSegmenter::new()` defaults `(red_min=164, red_excess=24, row_fraction_per_mille=200)` — barriers now fire on 10 of 12 pages 13–24.
-- **Combined damage signal** breaks the v0.9.1 page-18 false positive. The plain `DarknessThresholdSegmenter` cannot distinguish page 18 (content-bearing, clean register separation) from page 24 (WWII-damaged) by stats alone — both look "blank-like". Barrier count discriminates: page 18 has 52 detected barriers, page 24 has 0.
-- **Mode shift**: the segmenter no longer *discovers* damaged pages from stats. The vault-known `WWII_DAMAGED_PAGES = [2, 4, 24, 28, 34, 38, 71, 72]` list is authoritative; the segmenter *verifies* by corroboration.
+### Work from 16 December 2026 held outside this repository
 
-End-to-end result on pages 13–24:
+These are in the project's shared folder and are not yet committed here.
 
-```
- page | vault    | barriers | combined signal | verdict
- -----+----------+----------+-----------------+----------------
-   13 | intact   |       18 | intact          | ✓ corroborated
-   14 | intact   |       22 | intact          | ✓ corroborated
-   15 | intact   |        0 | intact          | ✓ corroborated
-   16 | intact   |       39 | intact          | ✓ corroborated
-   17 | intact   |       17 | intact          | ✓ corroborated
-   18 | intact   |       52 | intact          | ✓ corroborated    ← false-pos fixed
-   19 | intact   |       12 | intact          | ✓ corroborated
-   20 | intact   |       94 | intact          | ✓ corroborated
-   21 | intact   |       25 | intact          | ✓ corroborated
-   22 | intact   |       22 | intact          | ✓ corroborated
-   23 | intact   |       52 | intact          | ✓ corroborated
-   24 | DAMAGED  |        0 | DAMAGE          | ✓ corroborated
-```
-
-**12/12 pages corroborate the vault. Zero disagreements.**
+- **Tests A–I** (finished): inside a register's numeral row each red number is
+  the previous red plus the black between them, mod 13, in 93 of 152 triples
+  (29–39 under the other moduli tested, none wrapping at 20); registers chain
+  sideways onto the next page's same register (24 of 71 joins), not down the
+  page (5 of 51); the scan edges place the 78 faces on four mounted strips and
+  39 leaves; 112 of 302 oval columns hold exactly 5 ovals.
+- **Review of his collected work** (finished): the page key below, 39 exact
+  checks across his exposition, transport paper, Turtle diagrams and the
+  69-station half-cycle audit, 66 more across his March to December process
+  artifacts, and a ledger of corrections.
+- **Colour registers and the flood page as a colour key** (in progress).
 
 ---
 
-## Workspace layout
+## Page numbering
+
+Three numberings appear across the files: WDL PDF page (1–78), Förstemann page
+(F1–F74), and SLUB canvas. The key, fixed on 16 December 2026 from the
+half-cycle audit's own statement and the facsimile:
+
+| WDL PDF page | Förstemann page |
+|---|---|
+| 1–28 | F1–F28 |
+| 29, 30, 31 | none (pale leaves) |
+| 32–63 | F29–F60 (PDF = F + 3) |
+| 64 | none (pale leaf) |
+| 65–78 | F61–F74 (PDF = F + 4) |
+
+Examples: the Venus pages are PDF 49–53 (F46–F50); the eclipse station pages
+are PDF 54–61 (F51–F58); the flood page is PDF 78 (F74). Older documents mix
+the two numberings; each carries a status note that translates its page
+references.
+
+---
+
+## The Rust workspace (the earlier testing apparatus)
+
+Three crates, exact integer arithmetic, `#![forbid(unsafe_code)]` and
+`#![deny(clippy::float_arithmetic)]` in each crate root.
+
+| Crate | Version | Tests (16 Dec 2026) | What it holds |
+|---|---|---|---|
+| `dresden_codex` | 0.1.0 | 94 | Safe Basis {2, 3, 5, 7, 11, 13}, M = 30,030; `cram_address`, active and nullified lanes, carry bits, K-Elimination divide, shadow-bond and S_R tables |
+| `prime_hunt` | 0.1.0 | 22 | prime sieves, Ramanujan partition congruences ({5, 7, 11}), prime-gap statistics |
+| `dccms_atlas` | 0.9.5-dev | 554 unit + 6 integration | query layer: head atlas, hypothesis instruments, `moon_goddess`, `codex_decoder`, operator-fabric engines, DPM-PRIME suite, image segmenter (feature `slub`) |
+
+Measured on 16 December 2026 with
+`cargo test --workspace --release --features dccms_atlas/slub`:
+676 passed, 0 failed. The 6 integration tests in
+`dccms_atlas/tests/h4_real_pixel_discharge.rs` return early when the SLUB images
+are not on disk; they were not on disk for this run, so the real-pixel results
+recorded in May 2026 were not reproduced here.
+
+What the code does and does not establish, stated plainly:
+
+- The code computes exact residue facts about numbers it is given. Its period
+  constants (260, 365, 584, 11,960, …) are written into the source, not read
+  from the pages. The DPM-PRIME suite T1–T10 checks those constants.
+- `moon_goddess.rs` (name kept) works on a hard-coded input
+  [148, 177, 148, 177, 148, 177, 148, 177, 148], total 1,448. This sequence is
+  not a transcription of F16–F23; the 148 and 177 steps are read on the
+  eclipse station pages F51–F58 (reading §4.4). F16–F23 are stacked state-chain
+  registers still awaiting transcription (reading §9, O4). Its arithmetic
+  checks: 1,448 mod 260 = 148; 1,448 = 2³ × 181, so its active lanes are
+  {3, 5, 7, 11, 13} and lane 2 is nullified (the earlier README listed
+  {2, 5, 7, 11, 13}; the code's own test asserts lane 2 is nullified);
+  1,448 − 11³ = 117.
+- The figure classifier returns a figure by page number
+  (`h4_visual/iconographic.rs::from_page`), so "12/12 figure matches" holds by
+  construction (found by code read, 17 June 2026).
+- The segmenter's damage check uses a fixed list of Förstemann pages,
+  `WWII_DAMAGED_PAGES = [2, 4, 24, 28, 34, 38, 71, 72]` (PDF 2, 4, 24, 28, 37,
+  41, 75, 76). The current reading does not use it: interior pale zones are
+  recorded by place (his reading above), and register counts come from the
+  16 December Tests A–I measurements.
+- The hypothesis table H1–H5 and "Binding" (May 2026) are statuses of the
+  code's own instruments. As statements about the codex they are superseded
+  by the reading; see [`HISTORY.md`](HISTORY.md).
+
+Open repairs in the code (not changed by the 16 December documentation update):
+
+| Where | What | Rule |
+|---|---|---|
+| `dccms_atlas/src/moon_goddess.rs:166, 189` | `eclipse_half_years: f64` computed by float division | A1, no floats |
+| `dccms_atlas/examples/codex_decoder.rs:145` | prints a residual through `f64` division | A1 |
+| `dccms_atlas/src/engines/recombinant.rs:78–166` | residue part rebuilt by Garner's mixed-radix cascade (`garner_reconstruct_residue`, line 134); the winding is carried in the state (`tuple_winding`) | A2, no Garner or mixed radix in residue space; K derived where read, not carried |
+| `dccms_atlas/src/engines/vigesimal.rs:83–90` | 4 × 5 value rebuilt "by Garner / CRT" | A2 |
+| `dccms_atlas/src/moon_goddess.rs` doc comment | carry class listed as {2, 5, 7, 11, 13}; the computed class is {3, 5, 7, 11, 13} | correctness of the comment |
+
+`clippy::float_arithmetic` is a deny lint, so it fires under `cargo clippy`,
+not under `cargo build` or `cargo test`.
+
+### Build and test
+
+```bash
+cargo build --workspace --release
+cargo test  --workspace --release
+
+# with the image segmenter (pure-Rust JPEG decode)
+cargo test  --workspace --release --features dccms_atlas/slub
+```
+
+16 examples live in `dccms_atlas/examples/` (for instance
+`cargo run --release --example codex_decoder`). The image examples read from
+`~/Agents/imports/` or from the directory named by `DCCMS_IMPORTS_ROOT`;
+`scripts/download_slub_all.sh` and `scripts/download_famsi_all.sh` fetch the
+SLUB photographs and the Förstemann / Schele FAMSI plates. Module-by-module
+detail is in [`WORKSPACE_MANIFEST.md`](WORKSPACE_MANIFEST.md).
+
+---
+
+## K-Elimination
+
+The identity, in the form the reading uses: a value is r + M·K with
+K = (s − r)·u mod A, u = M⁻¹ mod A, where r is the value mod M and s the value
+mod A. The lap count is read from two residues by one subtraction and one
+multiplication; the value itself is never formed. Where the two moduli share a
+factor g, the pair is compatible only when g divides s − r, and then
+K = ((s − r)/g)·u mod (A/g) with u = (M/g)⁻¹ mod (A/g).
+
+- Origin: his statement above; the reading's §12 records the six kinds of
+  place where the codex performs the step.
+- Machine-checked sources: [`formal/k-elimination-lean4/`](formal/) (see
+  [`formal/README.md`](formal/README.md) for counts and scope).
+
+---
+
+## Rules in force
+
+- **A1:** no floating point; exact integers and rationals only.
+- **A2:** no Garner, mixed radix, or any construct that introduces synthetic
+  emissions into residue space; the number is derived through K-Elimination
+  and a modular subtraction, and K is derived where it is read, not carried.
+- **Safe Basis** {2, 3, 5, 7, 11, 13} stays whole; extension primes (17, 19)
+  ride on top of it.
+- **The system is CRAM** (Configurable Residue Arithmetic Machine), with
+  lanewise heterogeneous operators. Older files that say "RNS" mean this
+  system.
+- **Research continuity** ([`RESEARCH_CONTINUITY.md`](RESEARCH_CONTINUITY.md),
+  28 November 2026): hosted CI stays retired; local tests and proof tools stay.
+- Commits for the codex go to this repository; Theory of the One stays private.
+
+---
+
+## Repository map
 
 ```
 dccms/
-├── Cargo.toml                  # workspace root (3 members)
-├── Cargo.lock
-├── README.md                   # this file
-├── WORKSPACE_MANIFEST.md       # crate inventory + status flags
-├── executioner_dag.md          # DAG of build nodes through tiers
+├── README.md                    this file
+├── HISTORY.md                   every earlier direction, dated, with status
+├── RESEARCH_CONTINUITY.md       owner rule, 28 Nov 2026
+├── AGENTS.md
+├── research/
+│   ├── dresden_theory_of_one_reading/   current reading (16 Dec 2026)
+│   ├── dresden_hcrm/            June 2026 research-control packet
+│   └── hcrm_app/                natal-chart UI prototype (floats; UI only)
 ├── docs/
-│   ├── imagery_sources.md
-│   ├── slub_segmentation_findings.md
-│   ├── hackfate_dresden_synthesis.md
-│   ├── v0_8_0_TIER3_PLAN.md
-│   ├── v0_8_0_B7_PLAN.md
-│   ├── v0_8_0_B7_COMPLETION_PLAN.md
-│   ├── v0_9_0_PLAN.md
-│   ├── v0_9_1_PLAN.md
-│   ├── v0_9_1_findings.md
-│   └── v0_9_2_findings.md      # latest
-├── dccms_atlas/                # query layer (54 .rs source files + 14 examples)
-│   ├── Cargo.toml
-│   ├── src/
-│   │   ├── lib.rs              # module exports + project constants
-│   │   ├── heads.rs            # four-calendar Hydra
-│   │   ├── events.rs           # 2967-event corpus
-│   │   ├── atlas.rs            # ConfigAtlas, Gini
-│   │   ├── recumbent.rs        # winding state
-│   │   ├── adelic_index.rs
-│   │   ├── h1_generator.rs
-│   │   ├── h1_stage8.rs
-│   │   ├── h3_mi.rs
-│   │   ├── h3_extended.rs
-│   │   ├── h4_instruments.rs
-│   │   ├── h4_non_visual.rs
-│   │   ├── h4_montgomery.rs
-│   │   ├── h4_visual.rs        # H4 visual-transducer root
-│   │   ├── h4_visual/          # 10 files — alphabet, bardot, dayname, month, …
-│   │   ├── h5_navigator.rs
-│   │   ├── h5_refined.rs
-│   │   ├── h5_level.rs
-│   │   ├── h5_katun.rs
-│   │   ├── dkam_filter.rs
-│   │   ├── dkam_tier.rs
-│   │   ├── manifold_geometry.rs
-│   │   ├── manifold_upgrade.rs
-│   │   ├── cross_validation.rs
-│   │   ├── generator_catalog.rs
-│   │   ├── lunar.rs
-│   │   ├── moon_goddess.rs     # ★ Moon Goddess decoder
-│   │   ├── codex_decoder.rs    # Venus / Eclipse / Binding
-│   │   ├── codex_topology.rs
-│   │   ├── venus_kernel.rs
-│   │   ├── substrate_roles.rs
-│   │   ├── dpm_prime.rs        # T1–T10 certificate suite
-│   │   ├── engines/            # 11 files — Lane, MayaState, Vigesimal, …
-│   │   ├── ramanujan_alignment.rs
-│   │   ├── page_arithmetic.rs
-│   │   ├── maya_date.rs
-│   │   ├── gini_stratification.rs
-│   │   ├── goddess_extension.rs
-│   │   ├── extended_goddess.rs
-│   │   ├── segmenter/          # 8 files — image ingestion, segmenter, comparison
-│   │   └── paths.rs            # hard-coded data paths
-│   └── examples/               # 14 runnable examples
-├── dresden_codex/              # L1 substrate
-│   ├── Cargo.toml
-│   └── src/
-│       ├── lib.rs
-│       ├── k_elim_divide.rs
-│       ├── shadow_bond.rs
-│       └── sr_distribution.rs
-└── prime_hunt/                 # sieves + Ramanujan partition
-    ├── Cargo.toml
-    └── src/
-        ├── lib.rs
-        ├── ramanujan_partition.rs
-        └── prime_gap_analysis.rs
+│   ├── facsimile/               WDL 11621 facsimile (primary source)
+│   ├── README.md                index of the May 2026 plans and findings
+│   └── …
+├── formal/                      K-Elimination Lean 4 + Coq
+├── analysis/tomb-raider/        June 2026 image transforms of PDF 74 and 78
+├── dresden_codex/  prime_hunt/  dccms_atlas/   Rust workspace
+├── scripts/                     SLUB and FAMSI download scripts
+└── earlier top-level documents, each with a status note at the top:
+    EVIDENCE_AND_THESIS.md, RESEARCH_RECORD.md, FORMAL_THESIS.md,
+    METHODOLOGY.md, TOMBRAIDER_ANALYSIS.md, FINAL_DRESDEN_CONCLUSION.md,
+    WORKSPACE_MANIFEST.md, executioner_dag.md, CHANGELOG.md
 ```
-
----
-
-## Build and test
-
-This repo lives under `C:\Users\hackf\Agents\dccms\` and uses the portable
-Rust toolchain in `C:\Users\hackf\Agents\_toolchains\cargo\`. PowerShell 7
-is the supported shell.
-
-```powershell
-# In a fresh PS7 session
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
-. $HOME\Agents\use-agents.ps1
-
-Set-Location $HOME\Agents\dccms
-
-# Build everything (without the slub image feature)
-cargo build --workspace --release
-
-# Build with SLUB / FAMSI image segmenter
-cargo build --workspace --release --features dccms_atlas/slub
-
-# Run the full test suite (532 + 94 + 22 = 648 tests)
-cargo test --workspace --release --features dccms_atlas/slub
-```
-
-### Examples (14 runnable)
-
-```powershell
-# Pure-arithmetic decoders — no imagery feature needed
-cargo run --release --example codex_decoder              # v0.5 full codex decoder
-cargo run --release --example cram_enhance_decoder        # v0.6 Venus kernel + roles
-cargo run --release --example complete_findings_v040      # extended catalog
-cargo run --release --example complete_findings_v030      # generator + level
-cargo run --release --example open_items_v020             # κ₃ bifurcation
-cargo run --release --example findings_query              # baseline + extension
-cargo run --release --example first_query                 # canonical four-head atlas
-cargo run --release --example independent_test            # null / prime / Fibonacci corpora
-cargo run --release --example famsi_extract               # FAMSI PDF → 12 JPEGs
-
-# Image-segmenter decoders — require `--features dccms_atlas/slub`
-cargo run --release --features dccms_atlas/slub --example slub_segment       # one page
-cargo run --release --features dccms_atlas/slub --example slub_improved      # closing + register-aware
-cargo run --release --features dccms_atlas/slub --example famsi_segment_all  # all 12 FAMSI pages
-cargo run --release --features dccms_atlas/slub --example compare_slub_famsi # cross-source verdict
-cargo run --release --features dccms_atlas/slub --example calibrate          # 4-job calibration
-```
-
-### Imagery prerequisites
-
-The image-segmenter examples expect:
-
-```
-~/Agents/imports/
-├── slub_dresden/
-│   └── page_00000013.jpg  …  page_00000024.jpg
-└── famsi_dresden/
-    ├── famsi_pp13-24.pdf
-    └── extracted/
-        └── page_13.jpg  …  page_24.jpg
-```
-
-SLUB pages are downloadable from the SLUB Dresden IIIF service
-(`Mscr.Dresd.R.310` — Codex Maya Dresdensis). The FAMSI PDF is at
-`https://www.famsi.org/mayawriting/codices/pdf/2_dresden_fors_schele_pp13-24.pdf`
-(public domain — Förstemann 1880 + Schele color edition). Run
-`cargo run --release --example famsi_extract` once to populate `extracted/`
-from the PDF. Both sources are public domain by age.
-
----
-
-## Provenance and what was stripped
-
-The original release archive (`dccms_atlas_v0_6_0_FINAL.tar.gz`, 116 MB
-compressed, 497 MB uncompressed, 1,089 entries) was packaged hot from a
-Linux build directory and shipped with:
-
-- **`dccms_work/target/`** — 496 MB of Rust incremental-build cache plus
-  Linux ELF binaries unusable on Windows. Stripped.
-- **`dccms_work/dccms_atlas_v0_1_0_tar.gz`** — a nested historical-version
-  archive of the same source in older form. Stripped.
-- **`dccms_work/qmnf_primitives` → `/home/crates/qmnf_primitives`** and
-  **`dccms_work/qcid_ns_bridge` → `/home/crates/qcid_ns_bridge`** —
-  dangling symlinks pointing at paths inside the build container that did
-  not survive into the tarball. Both were declared as workspace members
-  and as dependencies of `dccms_atlas`, but neither was actually `use`d
-  anywhere in the source (only one doc-comment in `adelic_index.rs:25`
-  mentions `qcid_ns_bridge`). Removed from `Cargo.toml`.
-
-After stripping, the source-only working tree fits well under 1 MB. A
-native Windows rebuild produces the same test counts and the same numeric
-outputs as the Linux-side build originally reported.
-
----
-
-## Version arc
-
-| Version | Theme | Key landmarks |
-|---|---|---|
-| v0.1–v0.4 | Atlas substrate | Four-head Hydra, ConfigAtlas, H1/H3/H5 reports, manifold geometry |
-| v0.5 | Codex decoder | `moon_goddess`, `codex_decoder` — Venus / Eclipse / Binding theorem |
-| v0.6 | CRAM-ENHANCE | `venus_kernel` (lane-11 sig `[5, 2, 8, 8]`), `substrate_roles` taxonomy |
-| v0.7 | H4 closed | `h4_visual` 10-file visual transducer, basis-parameterized `lift<const K>` |
-| v0.8 | Tier 1–3 | DPM-PRIME 10-theorem certificate, operator fabric (8 engines), Ramanujan alignment, DKAM tier, Gini stratification, page arithmetic, Maya date, Goddess extension |
-| v0.9.0 | "No outside scope" | SLUB / FAMSI ingestion, threshold segmenter, FAMSI byte-scan PDF extractor |
-| v0.9.1 | Three-area improvements | Closing segmenter, register-aware framework, iconographic verification, cross-source comparison |
-| **v0.9.2** | **Customize-fully calibration** | **Empirical SLUB red thresholds, vault-driven damage verification, 12/12 corroboration on pages 13–24, hard-coded paths** |
-
-Each step is reflected in `docs/v0_X_Y_PLAN.md` (plan) → `docs/v0_X_Y_findings.md` (results) → a single Git commit per phase.
-
----
-
-## Discipline rules in force throughout
-
-- **A1 — Zero float.** No `f32` / `f64` / `float` anywhere on the API boundary. Internal float use is also disallowed; every computation is integer or rational with explicit denominators.
-- **Object contract.** All segmenter output crosses the API as `Vec<BoundingBox>` (discrete, integer coordinates); all classifier output crosses as `Option<Glyph>` (discrete, typed). No confidence vectors.
-- **Manifest first.** Never duplicate what the manifest says exists. The L1 substrate is wired into, never rebuilt.
-- **No outside scope.** Apparent limits become build targets. The FAMSI PDF byte-scanner was built because no PDF tooling was available; the calibration tool was built because empirical SLUB color values were unknown.
 
 ---
 
 ## License
 
-Specify before publishing to GitHub.
-
----
+Not yet specified.
 
 ## Contact
 

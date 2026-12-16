@@ -1,5 +1,7 @@
 # B-7 Completion Plan — Engines 3, 4, 5 + MayaFabric
 
+> **Status, 16 December 2026:** Build plan, 18 May 2026; executed. The Recombinant engine uses Garner and carries the winding: retired by A2 (open repair, see README). Its Venus steps 236, 90, 250, 8 match the totals read on F47–F48 (reading §4.2). Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Status:** PROPOSAL → EXECUTING (per user directive: plan completely, complete entirely)
 **Source:** vault `Mayas Engine.md` §ENGINE 3, §ENGINE 4, §ENGINE 5, §UNIFIED FABRIC.
 **Prior state:** `engines/` module has `lane`, `pisano`, `ramanujan`, `vigesimal`, `tzolkin`. Workspace at 519 tests, HEAD 8a4bded.

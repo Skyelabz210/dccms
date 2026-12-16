@@ -1,5 +1,7 @@
 # v0.9.5 — Full-codex coverage + two-modes WWII damage finding
 
+> **Status, 16 December 2026:** Run log, 20 May 2026. The two "damage modes" are measurements of SLUB against FAMSI; reading them as damage is superseded by his 16 December reading (real loss at page edges; interior pale zones intended). Not reproduced on 16 December (images not on disk). Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Date:** 2026-05-20
 **Trigger:** v0.9.4 milestone met (12/12 Goddess discharge); G5 (extend imagery) unblocked.
 **Headline finding:** the page-24 damage signature does NOT generalize. Two qualitatively distinct modes of WWII damage exist in the vault-known list.

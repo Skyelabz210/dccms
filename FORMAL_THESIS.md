@@ -1,5 +1,13 @@
 # DCCMS Formal Thesis — Recorded Verbatim
 
+> **Status, 16 December 2026: his June 2026 thesis, kept verbatim; arithmetic checked (290 checks, 17 June).**
+> His 16 December framing: no calendars or astrological tables, registers of one universal state machine ([`README.md`](README.md)). "Calendar cycles" and "astronomical tables as the output register" below are June wording.
+> Current reading: [`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md). Dated ledger: [`HISTORY.md`](HISTORY.md).
+> - Sections 4 and 8 use Förstemann pages (Venus F46–F50).
+> - Section 7 statuses are the 17 June session's. C1, C7 and C8 cite WDL PDF pages: PDF 46 = F43, PDF 74 = F70, "pages 46–52" = F43–F49; the Venus pages are PDF 49–53.
+> - C6, C7 and H-PAGE24 speak of damage; under his reading interior pale zones are intended and are described by place.
+> - Section B rows describe the code (676 tests pass on 16 Dec). Section C items are taken up by the reading (§4) and Tests A–I (16 Dec). D1 and Section E remain open.
+
 **Status:** `[USER-STATED]` — transcribed from user's own statement in session
 2026-06-17. Arithmetic claims independently verified with pure Python (290/290
 checks pass — see verification note at end). Interpretive claims remain

@@ -1,4 +1,13 @@
 # TOMB RAIDER v3 — Dresden Codex Analysis Report
+
+> **Status, 16 December 2026: superseded in part, open in part.** Written 25 June 2026.
+> Current reading: [`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md). Dated ledger: [`HISTORY.md`](HISTORY.md).
+> - Page numbers are WDL PDF pages. **P74 is PDF 74 = F70, a dense numeral page** (checked against the facsimile on 16 Dec), not the flood page. **P78 is PDF 78 = F74, the flood page.** The images in `analysis/tomb-raider/p74/` are of F70.
+> - "Maya Blue found primarily in the Moon Goddess sections (P16–P23)": Tests A–I Test B (16 Dec) finds turquoise on PDF 4–7, 9, 11, 33, 36–44, 49–53, 61, 63, 65, 69–73 and 75–78, and none on PDF 16–23.
+> - The CRAM triage reads pixel-brightness medians as numbers. The arithmetic checks (108 = 3 × 36 and 108 ≡ 34 mod 37; 101 = 29 + 2 × 36 and 101 ≡ 27 mod 37). Reading codex numbers from pixel medians is replaced by reading the written numerals (reading §4).
+> - The flood page: his 16 Dec reading is a sampling page, a colour key for the other pages (colour task, in progress).
+> - Substrate ("Kautex" fiber board, under-woven colour) and eclipse-light claims: open; no later work has tested them. The PROVEN / GATED tags below are that date's.
+
 ## Project: dccms · Substrate & Eclipse Vision Analysis
 
 ### 1. SUBSTRATE FORENSICS: THE KAUTEX BOARD

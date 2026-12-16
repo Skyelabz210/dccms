@@ -1,5 +1,7 @@
 # v0.8.0 Tier 2 — Phase B-7 Plan
 
+> **Status, 16 December 2026:** Build plan, 18 May 2026; executed. "RNS" means his CRAM. The Recombinant engine it led to uses Garner, retired by A2 (open repair, see README). Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Status:** PROPOSAL (awaiting user sign-off)
 **Goal:** Give Tier 2 (B-5, B-6) and Tier 3 (B-8, B-9) a stable type vocabulary by porting the canonical operator-fabric specification from vault `Mayas Engine.md` into dccms, adapted to the project's A1 / no-predicate-drift discipline.
 

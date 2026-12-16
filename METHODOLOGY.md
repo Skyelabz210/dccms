@@ -1,5 +1,9 @@
 # Methodological Stance
 
+> **Status, 16 December 2026: in force.** Written 17 June 2026.
+> The current reading ([`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md)) tags each statement [his], [pixel], [check], [epigraphic] or [mine], and gives each claim a status: checked, open or superseded.
+> "Residue number system" below means his CRAM. The Lean and Coq counts are updated in [`formal/README.md`](formal/README.md).
+
 ## Rigor is the enabler of ambition, not a limit on it
 
 This project's firm commitment to absolute scientific rigor and methodical
