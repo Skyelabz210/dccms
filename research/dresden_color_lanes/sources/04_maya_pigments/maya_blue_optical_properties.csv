@@ -1,0 +1,25 @@
+quantity,value_as_published,unit,sample,source,url
+reflectance maximum,430,nm,"unheated indigo (1 wt%) + palygorskite mixture","Grazia et al. 2020, Heritage Science 8:1, doi:10.1186/s40494-019-0345-z","https://www.nature.com/articles/s40494-019-0345-z"
+reflectance maximum range with indigo concentration,"shifting from 460 to 420",nm,indigo-palygorskite (0.3/1/5 wt%),Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+broad absorption band,"between 500 and 730",nm,indigo-palygorskite,Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+absorption maximum (dilute),656-657,nm,"highly diluted indigo-palygorskite",Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+absorption maximum (concentrated),about 635,nm,"higher indigo concentration (colour saturation)",Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+absorption maximum after heating 130 C,"658, 661 and 660",nm,"0.3, 1 and 5 wt% indigo-palygorskite",Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+weak shoulders,about 545 and 600,nm,unheated indigo-palygorskite (ground),Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+NIR band (polycrystalline indigo),about 880,nm,5 wt% indigo unheated; disappears on heating,Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+UV band after heating,292-294,nm,indigo-palygorskite heated,Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+weak absorption after heating 160/180 C,about 485,nm,1 wt% indigo-palygorskite,Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+sepiolite-based absorption maximum (unheated),"646, 644 and 640",nm,"0.3, 1 and 5 wt% indigo-sepiolite",Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+codices: common colour band (palygorskite Maya blue type 1),664 (4),nm,"Codices Madrid, Nuttall, Laud, Fejervary-Mayer, Cospi, Tudela",Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+codices: UV feature (type 1),294 (2),nm,same codices,Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+codices: greenish-shade marker,maximum around 540,nm,greenish Maya blue paints (e.g. Codex Laud 40v),Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+codices: type 2 indigo pigment band,about 656 (4),nm,"Selden roll, Bodley, Borgia blues; Madrid Codex greys",Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+indigo solid state absorption,661,nm,solid indigo,Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+indigo in solution absorption,603 (chloroform) to 611 (DMF),nm,indigo solution,Grazia et al. 2020,https://www.nature.com/articles/s40494-019-0345-z
+Madrid Codex blue absorption bands,"290 (I), 365-370 (II), 655-665 (III)",nm,Madrid Codex blue areas in situ,"Buti et al. 2014, J. Archaeol. Sci. 42:166-178, doi:10.1016/j.jas.2013.08.008","https://www.academia.edu/10469939/Non_invasive_investigation_of_a_pre_Hispanic_Maya_screenfold_book_the_Madrid_Codex"
+Madrid Codex grey areas absorption,ca. 665,nm,Madrid Codex grey (Maya grey),Buti et al. 2014,https://www.academia.edu/10469939/Non_invasive_investigation_of_a_pre_Hispanic_Maya_screenfold_book_the_Madrid_Codex
+Maya blue UV-vis band (Leona 2004),"540-730 range; peak (660-70)",nm,Maya blue reference vs indigo; source prints '(660-70 nm)',"Leona, Casadio, Bacci, Picollo 2004, JAIC 43(1):39-54, doi:10.1179/019713604806112632",https://cool.culturalheritage.org/jaic/articles/jaic43-01-004_3.html
+indigo UV-vis band (Leona 2004),"420-730 range; peak about 660 when dispersed (<9%)",nm,indigo,Leona et al. 2004,https://cool.culturalheritage.org/jaic/articles/jaic43-01-004_3.html
+Maya Blue absorption (Rondao 2010),680,nm,"Maya Blue, solid (indigo band); 650 nm for solid indigo","Rondao, Seixas de Melo, Bonifacio, Melo 2010, doi:10.1021/jp907718k",https://itqb.unl.pt/~lamosa/NOVA_NMR/rel_FCT2010/FCT-Requimte/art16.pdf
+Maya Blue / dehydroindigo shared band,~528,nm,Maya Blue and DHI solid,Rondao et al. 2010,https://itqb.unl.pt/~lamosa/NOVA_NMR/rel_FCT2010/FCT-Requimte/art16.pdf
+reflectance in per cent,NOT FOUND,,"no tabulated %R for Maya blue found; Leona 2004 states only that 17% indigo in BaSO4 gave reflectance comparable to modern Maya blue (Fig. 4)",,

@@ -1,0 +1,21 @@
+PASS red-black-red triples close mod 13 in 93 of 152 (Tests A-I figure reproduced)
+PASS no step shuffle out of 10,000 reaches 93 at mod 13 (shuffle max 27)
+PASS mod 13 has the largest excess over the shuffle baseline of moduli 2-30
+PASS swapped roles (black state, red step) at mod 13: 18 of 158, inside the shuffle range
+PASS within the same page, chain-step blacks match other blacks (dots only: mean gap 0)
+PASS sRGB decode: code 255 -> 1, code 0 -> 0
+PASS integer 5th root: iroot(3^5, 5) == 3, iroot(3^5 - 1, 5) == 2, iroot(3^5*7, 5) == 4
+PASS sRGB decode: code 128 -> 215860 millionths (0.2158605 in the standard curve)
+PASS V(555) = 1 and V'(507) = 1 in the CIE tables
+PASS CIE daylight formula at 6504 K reproduces D65 to 1/1000 at 400, 560, 700 nm
+PASS log10 bracket: floor(10^4 log10 2) = 3010
+PASS limb light at mu = 1/10 is redder: factor at 700 nm > 560 nm > 400 nm
+PASS daylight is photopic (m = 1) and the total lunar eclipse scotopic (m = 0)
+PASS totality (5 lux, 11,100 K sky) is mesopic: 0 < m < 1
+PASS dark turquoise rises against the ground from daylight to dim moonlight (208 -> 263 per mille)
+PASS red ink falls against the ground from daylight to dim moonlight (314 -> 260 per mille)
+PASS maroon sits between fill black and line black under every light
+PASS Maya blue emission at 730 nm with phi 0.0023 is under 20 parts per million of its reflected light in every light
+PASS V(730) = 13/25000 and V'(730) = 1273/500000000 (CIE tables)
+PASS F47 card: red and blue grounds 184 per mille apart in daylight, 40 apart in pure rod vision
+20 PASS, 0 FAIL

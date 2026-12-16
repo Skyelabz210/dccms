@@ -1,0 +1,11 @@
+File: CIE_sle_photopic.csv (byte-identical to the official CIE file; no header row; columns: wavelength nm, V(lambda); CRLF line ends)
+Official URL: https://files.cie.co.at/Publications-datasets/CIE_sle_photopic.csv
+Landing page: https://cie.co.at/datatable/cie-spectral-luminous-efficiency-photopic-vision
+Title: CIE spectral luminous efficiency for photopic vision
+Author: International Commission on Illumination (CIE). Year: 2019. DOI: 10.25039/CIE.DS.dktna2s3
+Origin: CIE 018:2019 The Basis of Physical Photometry, 3rd Edition, Table 1 (also ISO/CIE 11664-1:2019). Range 360-830 nm, step 1 nm, lambda in standard air. Licence CC BY-SA 4.0.
+Provenance: files.cie.co.at refused direct download from this network (proxy 403). Bytes were fetched from a GitHub mirror,
+  https://raw.githubusercontent.com/lErrorl404l/AEE/HEAD/data/daylight/CIE_sle_photopic.csv
+  and verified against the official checksum in https://files.cie.co.at/Publications-datasets/CIE_sle_photopic.csv_metadata.json (fetched via Firecrawl):
+  official sha256 ee5d5d17922ae645d4af52cacf6a50bdb9385749f9d2181ca312eb2b08febac2 ; this file sha256 identical.
+Official validation values from that metadata: row 120 = 479,0.1334528000000 ; row 470 = 829,0.0000004846123 ; column sums [280245,106.8569171011719].

@@ -1,0 +1,16 @@
+Source: Hestroffer, D. and Magnan, C. (1998). "Wavelength dependency of the Solar limb darkening". Astronomy and Astrophysics 333, 338-342.
+Fetched: https://adsabs.harvard.edu/pdf/1998A%26A...333..338H (Firecrawl PDF parse)
+Table: Table 2 "Exponent of the limb-darkening function versus wavelength for PS, PSW and NL data" (PS = Pierce & Slaughter 1977, PSW = Pierce, Slaughter & Weinberger 1977, NL = Neckel & Labs 1994).
+Model: paper Eq. (1) I(mu) = 1 - u(1 - mu^alpha); the Table 2 fits use u = 1, i.e. I(mu)/I(centre) = mu^alpha, fitted over 0 <= r <= 0.9 (81% of the disc; the limb itself excluded).
+"A uniformly bright disc corresponds to alpha = 0, while a linearly fully-darkened one yields alpha = 1."
+PSW rows 1158.35-2401.8 nm in the paper are omitted here (outside the visible range); PSW 1527.4 nm was rejected by the authors.
+Average relation quoted in paper Eq. (5) (lambda^-1 in micrometre^-1, accurate "to a few +-0.02"):
+  alpha ~ -0.023 + 0.292 lambda^-1  if lambda^-1 <~ 2.4 um^-1 ;  alpha ~ -0.507 + 0.441 lambda^-1  if lambda^-1 >~ 2.8 um^-1
+Paper Table 1 (polynomial coefficients at 579.88 nm; the table header prints "5798.8 nm", text says lambda = 579.88 nm):
+  PS: 0.30505, 1.13123, -0.78604, 0.40560, 0.02297, -0.07880
+  NL: 0.28392, 1.36896, -1.75998, 2.22154, -1.56074, 0.44630
+Not used: the parser also emitted numeric tables read off the paper's figures (F/Io, E, alpha vs 1/lambda); those are digitised plots, not published tables, and were left out.
+Also related (text quote, not a table): Bernhard & Petkov 2019, Atmos. Chem. Phys. 19, 4703-4719, doi:10.5194/acp-19-4703-2019, fetched https://acp.copernicus.org/articles/19/4703/2019/acp-19-4703-2019.pdf :
+  "when the Sun is almost completely eclipsed, the spectral irradiance at 306 nm is reduced to about 22 % of the intensity that would be expected from purely geometrical considerations, whereas the spectral irradiance at 1020 nm is only reduced to about 67 %."
+  "the LD effect is slightly positive when 66 % or more of the Sun's area is visible."
+  Observed vs theoretical LD effects (Pierce and Neckel parameterizations) "agree to within 4 % for wavelengths larger than 400 nm and occultation of the solar disk of up to 97.8 %."

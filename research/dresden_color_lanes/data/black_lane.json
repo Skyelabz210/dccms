@@ -1,0 +1,38 @@
+{
+ "dots_only": {
+  "steps": 41,
+  "table": 306,
+  "step_median_coreY": 51,
+  "table_median_coreY": 57,
+  "step_mean_coreY_x10": 539,
+  "table_mean_coreY_x10": 591,
+  "step_median_fill_pm": 474,
+  "table_median_fill_pm": 382,
+  "shuffles_with_gap_at_least_observed": 9,
+  "shuffles": 5000
+ },
+ "dots_and_bars": {
+  "steps": 92,
+  "table": 547,
+  "step_median_coreY": 54,
+  "table_median_coreY": 60,
+  "step_mean_coreY_x10": 582,
+  "table_mean_coreY_x10": 605,
+  "step_median_fill_pm": 433,
+  "table_median_fill_pm": 281,
+  "shuffles_with_gap_at_least_observed": 164,
+  "shuffles": 5000
+ },
+ "bars_only": {
+  "steps": 17,
+  "table": 166,
+  "step_median_coreY": 63,
+  "table_median_coreY": 62,
+  "step_mean_coreY_x10": 632,
+  "table_mean_coreY_x10": 631,
+  "step_median_fill_pm": 242,
+  "table_median_fill_pm": 232,
+  "shuffles_with_gap_at_least_observed": 4887,
+  "shuffles": 5000
+ }
+}
