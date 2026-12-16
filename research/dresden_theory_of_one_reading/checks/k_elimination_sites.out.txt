@@ -1,0 +1,49 @@
+1. Day-count pair (coefficient mod 13, sign mod 20): M = 20, A = 13, u = 2
+   all 260 days read back from (sign, coefficient): True
+2. Eclipse stations, residuals of (written date - previous date - written step):
+   station  7 F54a col 0 (PDF 57): r =  1, s =  1 -> K =  0, displacement 1 = +1
+   station 11 F54a col 4 (PDF 57): r = 10, s =  0 -> K =  6, displacement 130 = +130
+   station 12 F54a col 5 (PDF 57): r = 10, s =  0 -> K =  6, displacement 130 = +130
+   station 14 F55a col 0 (PDF 58): r =  1, s =  1 -> K =  0, displacement 1 = +1
+   station 26 F57a col 3 (PDF 60): r = 11, s = 10 -> K = 11, displacement 231 = -29
+   station 29 F58a col 2 (PDF 61): r =  1, s =  1 -> K =  0, displacement 1 = +1
+   station 37 F52b col 0 (PDF 55): r =  1, s =  1 -> K =  0, displacement 1 = +1
+   station 50 F54b col 4 (PDF 57): r =  0, s =  7 -> K =  1, displacement 20 = +20
+   station 52 F55b col 1 (PDF 58): r =  1, s =  1 -> K =  0, displacement 1 = +1
+   station 60 F56b col 1 (PDF 59): r =  1, s =  1 -> K =  0, displacement 1 = +1
+3. F25-F28 (PDF 25-28): sign lane alone, stride 65 or 365 (both 5 mod 20), anchors 20 and 65 share g = 5
+   F25: gaps 0, 0 from Eb, Ben; compatible True; carrier k mod 4 = 0
+   F26: gaps 5, 5 from Eb, Ben; compatible True; carrier k mod 4 = 1
+   F27: gaps 10, 10 from Eb, Ben; compatible True; carrier k mod 4 = 2
+   F28: gaps 15, 15 from Eb, Ben; compatible True; carrier k mod 4 = 3
+   365 k mod 20 == 5 k mod 20 and 65 k mod 20 == 5 k mod 20 for all k mod 4: True
+   coefficient lane: 365 mod 13 = 1 ; 65 mod 13 = 0
+   page x row grid (4, 13), u = 4^-1 mod 13 = 10 ; all 52 cells read back: True
+   year starts 365 k mod 260, k = 0..51: 52 distinct = True ; equal to the days 0 mod 5 of the 260: True
+   sign of 365 k = 5 (k mod 4) mod 20 and coefficient = k mod 13 for all 52: True
+4. Calendar Round, anchors 260 and 365, g = 5, u = 52^-1 mod 73 = 66
+   all 18,980 days read back from (260-place, 365-place): True ; incompatible pairs rejected: 75920 = 94,900 - 18,980: True
+5. Venus totals in his star frame, anchors 72 and 73 (A = M + 1, u = 72^-1 mod 73 = 72 , so K = r - s mod 73)
+   cycle 1: total   576: r =  0, s = 65, K = 8   (the written 8 follows)
+   cycle 1: total   584: r =  8, s =  0, K = 8
+   cycle 2: total  1160: r =  8, s = 65, K = 16   (the written 8 follows)
+   cycle 2: total  1168: r = 16, s =  0, K = 16
+   cycle 3: total  1744: r = 16, s = 65, K = 24   (the written 8 follows)
+   cycle 3: total  1752: r = 24, s =  0, K = 24
+   cycle 4: total  2328: r = 24, s = 65, K = 32   (the written 8 follows)
+   cycle 4: total  2336: r = 32, s =  0, K = 32
+   cycle 5: total  2912: r = 32, s = 65, K = 40   (the written 8 follows)
+   cycle 5: total  2920: r = 40, s =  0, K = 40
+   K = 8n before and after the written 8 in every cycle: True
+6. Place-value numbers: the lowest place is the sign-lane residue r (the first place counts to 20)
+    2200 = 6.2.0: lowest place 0 = v mod 20; K(20,13) = 6 = (v div 20) mod 13 = 6
+     820 = 2.5.0: lowest place 0 = v mod 20; K(20,13) = 2 = (v div 20) mod 13 = 2
+     910 = 2.9.10: lowest place 10 = v mod 20; K(20,13) = 6 = (v div 20) mod 13 = 6
+    1160 = 3.4.0: lowest place 0 = v mod 20; K(20,13) = 6 = (v div 20) mod 13 = 6
+    1168 = 3.4.8: lowest place 8 = v mod 20; K(20,13) = 6 = (v div 20) mod 13 = 6
+    1404 = 3.16.4: lowest place 4 = v mod 20; K(20,13) = 5 = (v div 20) mod 13 = 5
+    1494 = 4.2.14: lowest place 14 = v mod 20; K(20,13) = 9 = (v div 20) mod 13 = 9
+    1744 = 4.15.4: lowest place 4 = v mod 20; K(20,13) = 9 = (v div 20) mod 13 = 9
+    1752 = 4.15.12: lowest place 12 = v mod 20; K(20,13) = 9 = (v div 20) mod 13 = 9
+    2920 = 8.2.0: lowest place 0 = v mod 20; K(20,13) = 3 = (v div 20) mod 13 = 3
+   11960 = 1.13.4.0: lowest place 0 = v mod 20; K(20,13) = 0 = (v div 20) mod 13 = 0

@@ -1,0 +1,26 @@
+[written lower step] coefficient lane: 58 agree, 8 differ  [('7', 4, 177, 13, 1), ('14', 6, 177, 2, 1), ('26', 10, 177, 2, 10), ('29', 5, 177, 1, 1), ('37', 2, 177, 11, 1), ('50', 10, 157, 5, 7), ('52', 13, 177, 9, 1), ('60', 10, 177, 6, 1)]
+[written lower step] sign lane:        57 agree, 9 differ  [('7', '(Ahau)', 177, 'Enzab', 1), ('11', 'Muluc', 177, 'Cib', 10), ('12', 'Cib', 177, 'Akbal', 10), ('14', 'Chuen', 177, 'Muluc', 1), ('26', 'Lamat', 177, 'Cib', 11), ('29', 'Oc', 177, 'Lamat', 1), ('37', 'Enzab', 177, 'Cib', 1), ('52', 'Cib', 177, 'Ix', 1), ('60', 'Kan', 177, 'Ik', 1)]
+[corrected advance] coefficient lane: 63 agree, 3 differ  [('6', 9, 178, 4, 12), ('7', 4, 177, 13, 1), ('23', 11, 177, 7, 1)]
+[corrected advance] sign lane:        61 agree, 5 differ  [('6', 'Akbal', 178, '(Ahau)', 19), ('7', '(Ahau)', 177, 'Enzab', 1), ('11', 'Muluc', 177, 'Cib', 10), ('12', 'Cib', 177, 'Akbal', 10), ('23', 'Cib', 177, 'Ix', 1)]
+corrected advances: {177: 54, 148: 9, 178: 6}
+  step 148: mod13=5 mod20=8 gcd(.,260)=4 orbit period on 260 = 65
+  step 177: mod13=8 mod20=17 gcd(.,260)=1 orbit period on 260 = 260
+  step 178: mod13=9 mod20=18 gcd(.,260)=2 orbit period on 260 = 130
+  total 11958: mod260=258 mod23=21 mod365=278 mod584=278 mod11=1
+  total 11959: mod260=259 mod23=22 mod365=279 mod584=279 mod11=2
+  total 11960: mod260=0 mod23=0 mod365=280 mod584=280 mod11=3
+
+K-Elimination of each written-step disagreement (M=20 sign lane, A=13 coefficient lane, u=2):
+  station  7 (54a col 0): written step 177, lane residues (sign 1, coef 1) -> displacement 1 mod 260 = +1; step read by the dates = 178; corrected_advance in his table = 177
+  station 11 (54a col 4): written step 177, lane residues (sign 10, coef 0) -> displacement 130 mod 260 = +130; step read by the dates = 307; corrected_advance in his table = 177
+  station 12 (54a col 5): written step 177, lane residues (sign 10, coef 0) -> displacement 130 mod 260 = +130; step read by the dates = 307; corrected_advance in his table = 177
+  station 14 (55a col 0): written step 177, lane residues (sign 1, coef 1) -> displacement 1 mod 260 = +1; step read by the dates = 178; corrected_advance in his table = 178
+  station 26 (57a col 3): written step 177, lane residues (sign 11, coef 10) -> displacement 231 mod 260 = -29; step read by the dates = 148; corrected_advance in his table = 148
+  station 29 (58a col 2): written step 177, lane residues (sign 1, coef 1) -> displacement 1 mod 260 = +1; step read by the dates = 178; corrected_advance in his table = 178
+  station 37 (52b col 0): written step 177, lane residues (sign 1, coef 1) -> displacement 1 mod 260 = +1; step read by the dates = 178; corrected_advance in his table = 178
+  station 50 (54b col 4): written step 157, lane residues (sign 0, coef 7) -> displacement 20 mod 260 = +20; step read by the dates = 177; corrected_advance in his table = 177
+  station 52 (55b col 1): written step 177, lane residues (sign 1, coef 1) -> displacement 1 mod 260 = +1; step read by the dates = 178; corrected_advance in his table = 178
+  station 60 (56b col 1): written step 177, lane residues (sign 1, coef 1) -> displacement 1 mod 260 = +1; step read by the dates = 178; corrected_advance in his table = 178
+
+steps read by written steps + dates (half turns as displaced states): {177: 53, 148: 9, 178: 7} total 11959
+canonical 52x177 + 9x148 + 8x178 = 11960
