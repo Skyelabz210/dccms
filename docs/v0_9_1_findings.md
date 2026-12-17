@@ -1,5 +1,7 @@
 # v0.9.1 — Three-Area Findings
 
+> **Status, 16 December 2026:** Run log, 19 May 2026. The figure check compares a page-number lookup with itself (circular, code read 17 June 2026); the damage framing is superseded by his 16 December reading. Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Date:** 2026-05-19
 **Scope:** improved segmenters, iconographic verification, FAMSI cross-source comparison.
 

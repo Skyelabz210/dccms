@@ -1,0 +1,9 @@
+File: CIE_sle_scotopic.csv (byte-identical to the official CIE file; no header row; columns: wavelength nm, V'(lambda); CRLF line ends)
+Official URL: https://files.cie.co.at/Publications-datasets/CIE_sle_scotopic.csv
+Title: CIE spectral luminous efficiency for scotopic vision
+Author: CIE. Year: 2019. DOI: 10.25039/CIE.DS.gr6w4b5g
+Origin: CIE 018:2019 The Basis of Physical Photometry, 3rd Edition, Table 2 (CIE 1951 scotopic function). Range 380-780 nm, step 1 nm. Licence CC BY-SA 4.0.
+Provenance: bytes from GitHub mirror https://raw.githubusercontent.com/lErrorl404l/AEE/HEAD/data/daylight/CIE_sle_scotopic.csv
+  verified against official sha256 6a75d3fdbcbf5e9e9a07478511933eefeda953f3e2cc14b74459e5a099ec3759 in
+  https://files.cie.co.at/Publications-datasets/CIE_sle_scotopic.csv_metadata.json ; identical.
+Official validation values: row 80 = 459,0.5570000000 ; row 120 = 499,0.9760000000 ; sums [232580,97.0713165740]. Peak 1.0000000000 at 507 nm.

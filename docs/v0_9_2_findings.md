@@ -1,5 +1,7 @@
 # v0.9.2 — Customize-Fully Calibration
 
+> **Status, 16 December 2026:** Run log, 19 May 2026. "12/12 corroboration" checks a fixed list of Förstemann pages (F2, 4, 24, 28, 34, 38, 71, 72 = PDF 2, 4, 24, 28, 37, 41, 75, 76); superseded by his 16 December reading of interior pale zones as intended. Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Date:** 2026-05-19
 **Trigger:** *"now that you know what the current limitations are and why they are
 we can fix it. if program will not ever need to run but for our use so it can be

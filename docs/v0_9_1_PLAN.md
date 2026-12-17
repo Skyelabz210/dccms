@@ -1,5 +1,7 @@
 # v0.9.1 Plan — Three Areas, Complete Execution
 
+> **Status, 16 December 2026:** Build plan, 19 May 2026; executed. Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Per user direction:** all three areas covered, planned completely, completed entirely.
 
 ## Area A — Improved Segmenter

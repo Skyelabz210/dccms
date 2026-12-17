@@ -1,5 +1,7 @@
 # DCCMS Workspace Manifest
 
+> **Status, 16 December 2026.** Measured today: `dccms_atlas` 0.9.5-dev; `cargo test --workspace --release --features dccms_atlas/slub` passes 676 (554 `dccms_atlas` unit + 6 integration + 94 `dresden_codex` + 22 `prime_hunt`). The header and module list below stop at v0.9.2. Since then v0.9.3–v0.9.5 added `segmenter/pipeline.rs`, `IconographicGlyphClassifier` (`segmenter/classify.rs`), the examples `decode_goddess` and `decode_full_codex` (16 examples in all), `SLUB_PAGE_RANGE = 1..=74` and the `DCCMS_IMPORTS_ROOT` override (see [`CHANGELOG.md`](CHANGELOG.md)); the "Open infrastructure" list at the end is partly built. The hypothesis statuses are those of the code's own instruments; as statements about the codex they are superseded by the current reading ([`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md); [`HISTORY.md`](HISTORY.md)). Open code repairs are listed in [`README.md`](README.md#the-rust-workspace-the-earlier-testing-apparatus).
+
 **Version:** 0.9.2-dev — customize-fully calibration
 **Date:** 2026-05-19
 **Tests:** 669 passing, 0 failing (553 `dccms_atlas` + 94 `dresden_codex` + 22 `prime_hunt`)

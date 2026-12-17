@@ -1,0 +1,186 @@
+{
+ "daylight": {
+  "rest": {
+   "median": 3,
+   "min": -23,
+   "max": 37,
+   "pages": 64,
+   "within_10": 52
+  },
+  "F46_F50": {
+   "median": 9,
+   "min": -4,
+   "max": 26,
+   "pages": 5,
+   "within_10": 3
+  },
+  "eclipse_table": {
+   "median": 11,
+   "min": 4,
+   "max": 11,
+   "pages": 8,
+   "within_10": 4
+  }
+ },
+ "last_sliver_mu_1_10": {
+  "rest": {
+   "median": 2,
+   "min": -24,
+   "max": 34,
+   "pages": 64,
+   "within_10": 52
+  },
+  "F46_F50": {
+   "median": 6,
+   "min": -6,
+   "max": 23,
+   "pages": 5,
+   "within_10": 3
+  },
+  "eclipse_table": {
+   "median": 10,
+   "min": 3,
+   "max": 11,
+   "pages": 8,
+   "within_10": 7
+  }
+ },
+ "totality_zenith_11100K": {
+  "rest": {
+   "median": -6,
+   "min": -31,
+   "max": 17,
+   "pages": 64,
+   "within_10": 44
+  },
+  "F46_F50": {
+   "median": -7,
+   "min": -19,
+   "max": 8,
+   "pages": 5,
+   "within_10": 3
+  },
+  "eclipse_table": {
+   "median": 1,
+   "min": -5,
+   "max": 2,
+   "pages": 8,
+   "within_10": 8
+  }
+ },
+ "totality_horizon_glow": {
+  "rest": {
+   "median": 7,
+   "min": -23,
+   "max": 42,
+   "pages": 64,
+   "within_10": 42
+  },
+  "F46_F50": {
+   "median": 14,
+   "min": 0,
+   "max": 32,
+   "pages": 5,
+   "within_10": 2
+  },
+  "eclipse_table": {
+   "median": 15,
+   "min": 8,
+   "max": 17,
+   "pages": 8,
+   "within_10": 2
+  }
+ },
+ "full_moon_bright": {
+  "rest": {
+   "median": -13,
+   "min": -39,
+   "max": 4,
+   "pages": 64,
+   "within_10": 18
+  },
+  "F46_F50": {
+   "median": -19,
+   "min": -29,
+   "max": -9,
+   "pages": 5,
+   "within_10": 1
+  },
+  "eclipse_table": {
+   "median": -7,
+   "min": -13,
+   "max": -4,
+   "pages": 8,
+   "within_10": 6
+  }
+ },
+ "full_moon_dim": {
+  "rest": {
+   "median": -22,
+   "min": -47,
+   "max": -1,
+   "pages": 64,
+   "within_10": 5
+  },
+  "F46_F50": {
+   "median": -26,
+   "min": -41,
+   "max": -23,
+   "pages": 5,
+   "within_10": 0
+  },
+  "eclipse_table": {
+   "median": -13,
+   "min": -19,
+   "max": -9,
+   "pages": 8,
+   "within_10": 1
+  }
+ },
+ "lunar_eclipse_total": {
+  "rest": {
+   "median": -21,
+   "min": -49,
+   "max": 1,
+   "pages": 64,
+   "within_10": 5
+  },
+  "F46_F50": {
+   "median": -28,
+   "min": -39,
+   "max": -22,
+   "pages": 5,
+   "within_10": 0
+  },
+  "eclipse_table": {
+   "median": -15,
+   "min": -24,
+   "max": -11,
+   "pages": 8,
+   "within_10": 0
+  }
+ },
+ "scotopic_neutral": {
+  "rest": {
+   "median": -27,
+   "min": -53,
+   "max": -3,
+   "pages": 64,
+   "within_10": 2
+  },
+  "F46_F50": {
+   "median": -34,
+   "min": -50,
+   "max": -32,
+   "pages": 5,
+   "within_10": 0
+  },
+  "eclipse_table": {
+   "median": -20,
+   "min": -28,
+   "max": -14,
+   "pages": 8,
+   "within_10": 0
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "pdf": 4,
+ "f_key": "F4",
+ "shell": [
+  {
+   "id": "pdf04_shell_1",
+   "crop": "crops/pdf04_shell_1.png",
+   "register": 2,
+   "bbox": [
+    298,
+    628,
+    620,
+    772
+   ],
+   "form": "long horizontal band body (continues to the right edge of the leaf) filled with turquoise and drawn over with a black-line grid of small rectangular cells in its upper half; red vertical posts cut it into compartments; the top edge is serrated with small triangular points, several of them capped in red; the lower half holds pale heads or glyph faces, one per compartment",
+   "divisions": {
+    "red vertical posts": "4 (one diagonal at the join with the head at x 308, then x 395, 487, 585)",
+    "compartments": "3 full + 1 partial at the right edge + the joint at the left",
+    "rows of small rectangular cells in the upper half": "3 (possibly 4)",
+    "cell columns per compartment": "4-6",
+    "top-edge triangular points": "10-12, of which 6 red-capped",
+    "pale heads in the lower half": "4-5"
+   },
+   "colours": [
+    "turquoise/blue-green fill",
+    "black line grid",
+    "red posts and red point caps",
+    "white/pale heads"
+   ],
+   "touching": "joins the head and neck (shell_2) at left; a mixed red and black bar-dot number row runs just above (y 605-635); a thin line of small red dashes runs along its underside (y 760-765)",
+   "confidence": "medium",
+   "why": "clearly a segmented, plated body (cells and compartments), but band-shaped rather than a domed carapace"
+  },
+  {
+   "id": "pdf04_shell_2",
+   "crop": "crops/pdf04_shell_2.png",
+   "register": 2,
+   "bbox": [
+    168,
+    512,
+    345,
+    862
+   ],
+   "form": "head and neck of the same creature, turning down to a snout at lower left; turquoise skin covered in a fine black grid (scale pattern), red-outlined jaw parts; a row of round discs runs down the neck",
+   "divisions": {
+    "discs down the neck": "6 (alternating turquoise, red, turquoise, red, turquoise, turquoise; lowest uncertain)",
+    "scale grid cells": "many, too fine to count"
+   },
+   "colours": [
+    "turquoise",
+    "black line",
+    "red",
+    "pale"
+   ],
+   "touching": "plated band body (shell_1) at right; red curl and plume at the top of the head; red numeral (bars, dots) below the snout at left",
+   "confidence": "low",
+   "why": "scaled skin pattern, but the form is a creature head, not a shell"
+  }
+ ],
+ "ring": [
+  {
+   "id": "pdf04_ring_1",
+   "crop": "crops/pdf04_ring_1.png",
+   "register": 2,
+   "bbox": [
+    388,
+    505,
+    422,
+    560
+   ],
+   "ring_shape": "other (tall rounded C shape, an affix to the left of a glyph)",
+   "rings": 2,
+   "dots_per_ring": [
+    {
+     "ring": "outer contour (top, left side, bottom)",
+     "count": 28,
+     "uncertain": 5
+    },
+    {
+     "ring": "inner C-curve",
+     "count": 11,
+     "uncertain": 2
+    }
+   ],
+   "gaps": "open on the right, where it abuts the solid outline of the main sign; top arc partly merges into a dark smear",
+   "centre": "empty except one small dot near the top (eye-like)",
+   "numeral_adjacent": "none touching; black bar-dot row about 20 px above (y 480-490) belongs to the text above",
+   "closed": false
+  },
+  {
+   "id": "pdf04_ring_2",
+   "crop": "crops/pdf04_ring_2.png",
+   "register": 1,
+   "bbox": [
+    150,
+    92,
+    180,
+    112
+   ],
+   "ring_shape": "circle (round head of an affix whose lower half is solid line)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 16,
+     "uncertain": 3
+    }
+   ],
+   "gaps": "right side merges into the dark solid outline of the main sign",
+   "centre": "one small faint circle",
+   "numeral_adjacent": "none",
+   "closed": false,
+   "note": "the same affix shape is drawn with a solid round head in the middle text block (x 230-250, y 460-475 and x 470-490, y 507-520), so the dotting here is a line-style or wear difference on one sign"
+  },
+  {
+   "id": "pdf04_ring_3",
+   "crop": "crops/pdf04_ring_3.png",
+   "register": 2,
+   "bbox": [
+    303,
+    508,
+    332,
+    530
+   ],
+   "ring_shape": "oval (upper-left element of a glyph)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 19,
+     "uncertain": 5
+    }
+   ],
+   "gaps": "right side dark/solid; top partly dashes rather than dots",
+   "centre": "empty",
+   "numeral_adjacent": "none",
+   "closed": false
+  }
+ ],
+ "zero": [],
+ "notes": "Registers by red rules at y about 452 and 872 (a second red line at y about 913 runs through the lower glyph table). PAGE-WIDE OBSERVATION: on this page many outlines are drawn as dotted lines instead of solid ones, in glyphs (top block y 60-200, middle block y 455-560, and most of the lower block y 875-1010, where nearly every glyph outline is broken or dotted) and in figure contours (headdress of the figure in the lower turquoise panel, x 500-548, y 1082-1114; an object edge in the upper turquoise panel, x 430-467, y 305-365; bottom-left figure x 354-381, y 1080-1113). The same sign can appear with a solid outline elsewhere on the page, so this is either a deliberate dotted line style or a worn solid line breaking into dots; only the three cleanest near-closed cases are listed as rings. A large black-bead necklace on the figure at top right (x 480-575, y 300-360) is an open strand of beads, not counted."
+}

@@ -1,84 +1,88 @@
-# `research/` — investigation materials
+# `research/`: the reading and the investigation materials
 
-This tree holds research-control documents, seed data, and prototypes for the
-parallel analysis angles the project is pursuing. It is **not** part of the Rust
-workspace build. Nothing here compiles, and nothing here is load-bearing for any
-claim until it is promoted through the gating rules below.
-
-## Reliability discipline
-
-These materials were authored in prior sessions (some by AI penmen) and uploaded
-by the project owner. They are recorded here as **inputs to investigation**, not
-as findings. Tag meanings match `RESEARCH_RECORD.md` and `FORMAL_THESIS.md`:
-
-| Tag | Meaning |
-|---|---|
-| `[USER-PROVIDED]` | Uploaded by the project owner as a research input |
-| `[UNRELIABLE]` | Interpretive claim; not independently verified against the manuscript |
-| `[DIRECT-OBS]` | Confirmed against the Dresden Codex facsimile (`docs/facsimile/`) |
-| `[FORMAL-VERIFIED]` | Discharged in a proof assistant, 0 `sorry` / 0 axioms (`../formal/`) |
-
-The project's stance on rigor versus ambition is stated in `../METHODOLOGY.md`:
-rigor is the enabler of ambitious conclusions, not a limit on them — every claim,
-however expansive, is admitted only on verifiable, falsification-tested evidence.
-
-The promotion gates G0–G5 (visible observation → exact arithmetic → local
-alignment → repeated alignment → cross-section recurrence → predictive
-confirmation) are defined in `dresden_hcrm/01_dag/INVESTIGATION_DAG.md` and the
-integration report. **Strong claims require G4 or G5.**
+Updated 16 December 2026. Nothing here is part of the Rust workspace build.
 
 ## Layout
 
 ```
 research/
-  universal_transport_2026_11_13/
-    README.md                                  # session synthesis and navigation [MIXED-EVIDENCE]
-    CLAIM_LEDGER.md                            # exact claim/evidence/status map
-    QUESTION_LEDGER.md                         # prioritized research questions
-    MISSED_CONNECTIONS.md                      # newly exposed structural links
-    IMPLEMENTATION_AUDIT.md                    # current-code boundary audit
-    FORMAL_SCOPE.md                            # proof inventory and non-implications
-    SOURCE_MANIFEST.md                         # immutable source pins and exclusions
-    experiments/verify_transport.py            # exhaustive finite constructors
-    evidence/verification.json                 # generated verification record
-    evidence/SHADOW_GCD_RESOLUTION.md           # resolved shared-factor/GCD correction
-  dresden_hcrm/
-    00_project_control/
-      SESSION_INTEGRATION_REPORT_20260616.md   # session launch packet [USER-PROVIDED]
-    01_dag/
-      INVESTIGATION_DAG.md                      # gating DAG G0–G6 [USER-PROVIDED]
-    03_skills/
-      codex_natal_fields_checklist.md           # exhaustive data-field checklist [USER-PROVIDED]
-    data/
-      seed/
-        period_prime_residue_seed.csv           # period → prime-residue seed table [USER-PROVIDED]
-  hcrm_app/
-    prototype/                                  # browser natal-chart prototype [UNRELIABLE]
-    README.md
+  dresden_theory_of_one_reading/     current reading, 16 Dec 2026
+    READING.md                       the reading, with its tags and open items
+    per_page_reading.csv             all 78 pages
+    catalog_and_predictions.csv      28 function families, predictions written before the pages were opened
+    checks/                          exact-integer scripts and their printed output
+    data/                            eclipse stations from his half-cycle audit; Lean declaration catalog
+    scripts/                         table writers
+  dresden_codex_pieces/              16 Dec 2026
+    CODEX_PIECES.md                  the codex parts of his monograph, as registers, with status
+    CHAIN_BOUNDARIES.md              chain items and the F27-F28 sled tested at register boundaries
+    chain_items.csv                  one row per item
+    checks/                          exact-integer scripts and their printed output
+  dresden_monuments_registers/       monument number blocks in the codex's registers, 16 Dec 2026
+    PREREGISTRATION.md               predictions written before the scripts
+    REPORT.md                        results with chance levels, in exact integers
+    data/                            every carved value with its source link; codex long numbers
+    scripts/, checks/                the tests and their printed output
+  dresden_color_lanes/               color lanes and eclipse light, 16 Dec 2026
+    REPORT.md                        predictions (written first), verdict per color lane, eclipse-light model, page map
+    *.csv                            per-leaf, per-numeral and per-page tables
+    scripts/ checks/ data/           exact-integer and exact-fraction code, 20 checks, JSON results
+    sources/                         CIE tables, eclipse and pigment sources, each with its URL
+  universal_transport_2026_11_13/    cross-repository synthesis, 13 Nov 2026
+    README.md                        session synthesis and navigation
+    CLAIM_LEDGER.md                  claim, evidence and status map
+    QUESTION_LEDGER.md               research questions, in priority order
+    MISSED_CONNECTIONS.md            structural links the session exposed
+    IMPLEMENTATION_AUDIT.md          audit of the code as it stood
+    FORMAL_SCOPE.md                  proof inventory
+    SOURCE_MANIFEST.md               pinned sources
+    experiments/, evidence/          verify_transport.py and its record; the shadow and GCD resolution
+  dresden_hcrm/                      research-control packet, 16 Jun 2026
+    00_project_control/SESSION_INTEGRATION_REPORT_20260616.md
+    01_dag/INVESTIGATION_DAG.md      gates G0–G6
+    03_skills/codex_natal_fields_checklist.md
+    data/seed/period_prime_residue_seed.csv
+  hcrm_app/                          natal-chart UI prototype (float JavaScript; UI only)
 ```
 
-`universal_transport_2026_11_13/` is the canonical public, repository-safe
-record of the 2026-11-13 cross-repository investigation. It distinguishes
-proved transport facts, executed finite checks, implementation observations,
-historical hypotheses, and physical hypotheses. Its source manifest pins but
-does not duplicate other repositories or private research bodies.
+## The current reading
 
-## Relationship to the rest of the repository
+[`dresden_theory_of_one_reading/READING.md`](dresden_theory_of_one_reading/READING.md)
+reads the codex page by page with Theory of the One as a source of insight, the
+pages deciding. Its tags: **[his]** his words or files, **[pixel]** read from the
+WDL facsimile, **[check]** an exact-integer script in `checks/`,
+**[epigraphic]** a published codex value not re-read from the page, **[mine]**
+Claude's interpretation, never his rule. Summary and status per finding:
+[`../README.md`](../README.md#the-current-reading).
 
-- The **primary source** is the Dresden Codex facsimile at
-  `docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf` (WDL 11621).
-- The **verified arithmetic** and the project thesis live in `FORMAL_THESIS.md`
-  (290 checks, integer-only).
-- The **session scrape** and source-reliability separation live in
-  `RESEARCH_RECORD.md`.
-- This `research/` tree holds the broader investigation framework that those
-  documents draw on.
+## The monograph's codex pieces and the chain boundaries
 
-## Hard constraints (carried from the workspace)
+[`dresden_codex_pieces/`](dresden_codex_pieces/) holds the codex parts of his
+monograph *The Prime Family as Forced Role Structure*, each with a status
+(checked, open, superseded), and the test of the chain-link items, the F25–F28
+staffs and the F27–F28 sled as operations at register boundaries. Summary:
+[`../README.md`](../README.md#the-codex-pieces-of-his-monograph-and-the-chain-items-at-register-boundaries).
 
-- No floating-point arithmetic in any load-bearing path. All residue and cycle
-  arithmetic must be integer / rational-pair / symbolic.
-- The HCRM browser prototype under `hcrm_app/prototype/` is float-bearing
-  JavaScript. It is a **UI concept only** and must be reimplemented with
-  integer-arcsecond ephemeris input before any of its output is treated as
-  load-bearing. See `hcrm_app/README.md`.
+## The June 2026 packet
+
+`dresden_hcrm/` was uploaded on 16 June 2026 as a research framework and
+evidence-capture system. Its framing ("not a Dresden-to-CRAM bridge … CRAM and
+CVM residue language are used only as diagnostic detectors") is superseded by
+his 16 December statements: K-Elimination came out of the codex, and the codex
+is one universal state machine (see [`../HISTORY.md`](../HISTORY.md)). The field
+checklist and the period-residue seed table remain useful inputs. Its gates
+G0–G5 and the tags `[USER-PROVIDED]`, `[UNRELIABLE]`, `[DIRECT-OBS]`,
+`[FORMAL-VERIFIED]` are the June scheme; the current reading uses its own tags
+and the statuses checked, open and superseded.
+
+## The HCRM prototype
+
+`hcrm_app/prototype/` computes chart positions in floating-point JavaScript.
+Under A1 it is a UI concept only; integer-arcsecond input would be needed
+before any of its output is used. See [`hcrm_app/README.md`](hcrm_app/README.md).
+
+## Rules carried from the workspace
+
+- A1: no floating point in any load-bearing path.
+- A2: no Garner or mixed radix in residue space; K is derived where it is read.
+- Safe Basis {2, 3, 5, 7, 11, 13} stays whole.

@@ -10,6 +10,33 @@ hold from v0.1 forward. Every entry below preserves them.
 
 ---
 
+## Repository record after v0.9.5 (no version change to the crates)
+
+### 2026-12-16 — Documentation brought in line with the current reading
+- `README.md` rewritten: what the repository is now, his 16 December framing in his words, the current reading with a status per finding, the page key (WDL PDF ↔ Förstemann), the Rust workspace described as the earlier testing apparatus with measured test counts (676 pass), open code repairs, and the rules in force.
+- `HISTORY.md` added: every earlier direction, dated, with its status (checked / open / superseded) and what replaced it.
+- Status notes added at the top of `EVIDENCE_AND_THESIS.md`, `RESEARCH_RECORD.md`, `FORMAL_THESIS.md`, `METHODOLOGY.md`, `TOMBRAIDER_ANALYSIS.md`, `FINAL_DRESDEN_CONCLUSION.md`, `WORKSPACE_MANIFEST.md`, `executioner_dag.md`, and every file in `docs/`; `docs/README.md` indexes them. Text below each note is unchanged.
+- `formal/README.md` and `research/README.md` updated. No code changed.
+- Corrections recorded: the old README's carry class for 1,448 ({2, 5, 7, 11, 13} → {3, 5, 7, 11, 13}); "P74 (Flood)" in `TOMBRAIDER_ANALYSIS.md` is PDF 74 = F70 (the flood page is PDF 78 = F74); "PDF page 46 (Venus)" in `RESEARCH_RECORD.md` is F43; Lean and Coq counts (39 and 11 declarations in the sources, against 27 and 10 stated).
+
+### 2026-12-16 — The reading through Theory of the One (`f740df4`)
+- `research/dresden_theory_of_one_reading/`: one transition rule across the sections read, K-Elimination on the eclipse stations, the six places the codex performs the K-Elimination step, the 5 seam, the four lifts on F25–F28, 78 pages in `per_page_reading.csv`.
+
+### 2026-11-28 — Owner research-continuity rule (`92faa5b`)
+- `RESEARCH_CONTINUITY.md` and `AGENTS.md`; hosted CI retired.
+
+### 2026-06-29 — Final conclusion and visual checklist (`40a7615`)
+- `FINAL_DRESDEN_CONCLUSION.md` (M = 36, A = 37, ±8 displacement). Superseded as a reading; its numbers check (see its status note).
+
+### 2026-06-25 — Tomb Raider analysis (`ec3c942`)
+- `TOMBRAIDER_ANALYSIS.md` and `analysis/tomb-raider/` image transforms of PDF 74 (F70) and PDF 78 (F74).
+
+### 2026-06-17 — Session record, thesis, facsimile, formal proof (`2c1263b` … `d8fbb43`, merged as PR #1)
+- `EVIDENCE_AND_THESIS.md`, `RESEARCH_RECORD.md`, `FORMAL_THESIS.md`, `METHODOLOGY.md`; WDL facsimile under `docs/facsimile/`; K-Elimination Lean 4 + Coq under `formal/`; `research/` packet; `DCCMS_IMPORTS_ROOT` override in `paths.rs`.
+- A float-using image scanner was added and reverted the same day (A1). An extended-basis (17, 19) canvas was added and removed at his request.
+
+---
+
 ## [Unreleased] — v0.9.5-dev — Full-codex coverage + two-modes WWII damage finding
 
 ### Milestone

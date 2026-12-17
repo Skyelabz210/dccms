@@ -1,0 +1,33 @@
+{"pdf": 42, "f_key": "F39",
+ "shell": [
+  {"id": "pdf42_shell_3", "crop": "crops/pdf42_shell_3.png", "register": 3, "bbox": [455, 1224, 570, 1284],
+   "form": "Horizontal oval body (about 115 x 60 px) under a cross-legged seated figure. A black outer outline encloses concentric curved bands that run around an almond/lens-shaped turquoise core. On the left the bands are thick solid black crescents: two above and two below a round disc at the left end, sweeping toward the top and bottom. On the right the bands are thinner grey lines. Three cream discs, each with a central dot, sit in the rim: one at the left end (9 o'clock), one at the right end (3 o'clock) and one on the lower rim just right of centre (about 5 o'clock). A small dark spot sits on the upper right rim. The turquoise core carries dark wavy strokes and pale streaks (water-like). A turquoise smear runs out of the lower right rim.",
+   "divisions": {"concentric layers around the core (outer outline + bands + inner border)": "3-4", "thick black bands, left upper quadrant": 2, "thick black bands, left lower quadrant": 2, "rim discs with central dot": 3, "possible 4th disc or spot at upper right": 1},
+   "colours": ["black line", "solid black bands", "turquoise/blue-green core", "cream/white discs", "turquoise smear at lower right"],
+   "touching": "cross-legged seated figure on top (its left foot overlaps the upper-left rim); red bottom border just below; the figure's banded leg wrap at right",
+   "confidence": "medium",
+   "why": "Banded rim around an oval core with discs set into the rim at the ends and below reads as either a carapace seen from above with marginal plates, or a rimmed basin holding water (turquoise core). The water reading is supported by the PDF 41 bottom-left basin, which has the same turquoise core, end curls and a figure resting on it."},
+  {"id": "pdf42_shell_1", "crop": "crops/pdf42_shell_1.png", "register": 1, "bbox": [267, 336, 303, 420],
+   "form": "Round-bellied jar on a short foot, with a rounded lid or heaped contents above; two rows of small dots run across the belly.",
+   "divisions": {"dots in upper belly row": "about 10", "dots in lower belly row": "about 6"},
+   "colours": ["black line"],
+   "touching": "at the feet of the figure inside the turquoise-striped frame (top register middle)",
+   "confidence": "low", "why": "A vessel, not a shell."},
+  {"id": "pdf42_shell_2", "crop": "crops/pdf42_shell_2.png", "register": 2, "bbox": [97, 675, 148, 742],
+   "form": "Large round jar held tipped forward by a standing figure; neck marked by three bands; a few small dots on the body; turquoise liquid falls from it down the left side of the panel.",
+   "divisions": {"neck bands": 3, "body dots": "3-4"},
+   "colours": ["black line", "turquoise stream below"],
+   "touching": "held against the chest of the figure with a serpent headdress",
+   "confidence": "low", "why": "A pouring vessel, not a shell."}
+ ],
+ "ring": [
+  {"id": "pdf42_ring_1", "crop": "crops/pdf42_ring_1.png", "register": 1, "bbox": [96, 248, 118, 273],
+   "ring_shape": "circle", "rings": 1,
+   "dots_per_ring": [{"count": 10, "uncertain": 2, "gaps": "right side open where red flame-like scrolls meet it; bottom joins the hand"}],
+   "centre": "a solid-line curl (scroll)",
+   "numeral_adjacent": "none",
+   "closed": false,
+   "note": "Round head of an object (torch-like) held up by the animal-headed figure at top left; red curling forms at its right. The figure's own body contour is also partly dotted (not recorded)."}
+ ],
+ "zero": [],
+ "notes": "Registers: rules at y~443 and ~858. Bottom register middle: figure seated on a heap of rounded lumps with curls and a face (x 277-414, y 1210-1285) - not shell-like, not recorded as shell. Excluded: dotted head outlines, dotted body contour of the top-left figure, dotted turban bands of the middle-register serpent headdress, sky-band boxes, glyph-internal dot rows. No red lens/eye signs on this page."}

@@ -1,0 +1,168 @@
+== Codex integers against the Ramanujan progressions (5n+4, 7n+5, 11n+6) ==
+      8 Venus station 8              n mod 5=3 mod 7=1 mod 11=8  -
+     13 almanac step                 n mod 5=3 mod 7=6 mod 11=2  -
+     20 20-glyph / station-50 shift  n mod 5=0 mod 7=6 mod 11=9  -
+     26 almanac step                 n mod 5=1 mod 7=5 mod 11=4  7n+5
+     52 almanac pass                 n mod 5=2 mod 7=3 mod 11=8  -
+     65 carrier stride               n mod 5=0 mod 7=2 mod 11=10  -
+     78 Mars step                    n mod 5=3 mod 7=1 mod 11=1  -
+     90 Venus station                n mod 5=0 mod 7=6 mod 11=2  -
+     91 seasonal step                n mod 5=1 mod 7=0 mod 11=3  -
+    130 half turn                    n mod 5=0 mod 7=4 mod 11=9  -
+    148 eclipse step                 n mod 5=3 mod 7=1 mod 11=5  -
+    177 eclipse step                 n mod 5=2 mod 7=2 mod 11=1  -
+    178 eclipse step                 n mod 5=3 mod 7=3 mod 11=2  -
+    236 Venus station                n mod 5=1 mod 7=5 mod 11=5  7n+5
+    250 Venus station                n mod 5=0 mod 7=5 mod 11=8  7n+5
+    260 13x20 state count            n mod 5=0 mod 7=1 mod 11=7  -
+    326 Venus total                  n mod 5=1 mod 7=4 mod 11=7  -
+    360 positional 360               n mod 5=0 mod 7=3 mod 11=8  -
+    364 364                          n mod 5=4 mod 7=0 mod 11=1  5n+4
+    365 365                          n mod 5=0 mod 7=1 mod 11=2  -
+    576 Venus total                  n mod 5=1 mod 7=2 mod 11=4  -
+    584 Venus cycle                  n mod 5=4 mod 7=3 mod 11=1  5n+4
+    780 Mars span                    n mod 5=0 mod 7=3 mod 11=10  -
+    820 Venus total (pixel)          n mod 5=0 mod 7=1 mod 11=6  11n+6
+    910 Venus total (pixel)          n mod 5=0 mod 7=0 mod 11=8  -
+   1160 Venus total (pixel)          n mod 5=0 mod 7=5 mod 11=5  7n+5
+   1168 Venus total (pixel)          n mod 5=3 mod 7=6 mod 11=2  -
+
+== Rogers-Ramanujan classes mod 5 of the steps (G: +-1, H: +-2, 0) ==
+     8: H (+-2)
+    13: H (+-2)
+    26: G (+-1)
+    52: H (+-2)
+    65: 0
+    78: H (+-2)
+    90: 0
+    91: G (+-1)
+   148: H (+-2)
+   177: H (+-2)
+   178: H (+-2)
+   236: G (+-1)
+   250: 0
+   365: 0
+   584: G (+-1)
+
+== Coefficient residues at codex degrees vs all degrees 1..1200 ==
+  f (3rd)    mod  5: zero at 4/27 codex degrees [52, 91, 576, 780]; background 247/1200
+  f (3rd)    mod 13: zero at 5/27 codex degrees [13, 52, 65, 177, 360]; background 87/1200
+  phi (3rd)  mod  5: zero at 4/27 codex degrees [8, 26, 52, 78]; background 225/1200
+  phi (3rd)  mod 13: zero at 2/27 codex degrees [8, 26]; background 99/1200
+  psi (3rd)  mod  5: zero at 5/27 codex degrees [52, 236, 260, 820, 910]; background 244/1200
+  psi (3rd)  mod 13: zero at 3/27 codex degrees [91, 148, 584]; background 100/1200
+  chi (3rd)  mod  5: zero at 6/27 codex degrees [13, 52, 260, 364, 820, 1160]; background 238/1200
+  chi (3rd)  mod 13: zero at 4/27 codex degrees [130, 148, 236, 365]; background 102/1200
+  f0 (5th)   mod  5: zero at 5/27 codex degrees [8, 177, 250, 364, 1168]; background 231/1200
+  f0 (5th)   mod 13: zero at 2/27 codex degrees [8, 236]; background 96/1200
+  f1 (5th)   mod  5: zero at 10/27 codex degrees [26, 52, 65, 90, 91, 130, 178, 326, 364, 820]; background 227/1200
+  f1 (5th)   mod 13: zero at 4/27 codex degrees [130, 260, 364, 584]; background 91/1200
+  F0 (5th)   mod  5: zero at 11/27 codex degrees [52, 65, 91, 236, 250, 326, 360, 364, 365, 584, 1160]; background 235/1200
+  F0 (5th)   mod 13: zero at 1/27 codex degrees [26]; background 82/1200
+  F1 (5th)   mod  5: zero at 2/27 codex degrees [78, 260]; background 241/1200
+  F1 (5th)   mod 13: zero at 1/27 codex degrees [178]; background 88/1200
+  F0 (7th)   mod  5: zero at 4/27 codex degrees [26, 364, 584, 1160]; background 236/1200
+  F0 (7th)   mod 13: zero at 2/27 codex degrees [178, 250]; background 88/1200
+  F1 (7th)   mod  5: zero at 3/27 codex degrees [148, 178, 250]; background 236/1200
+  F1 (7th)   mod 13: zero at 2/27 codex degrees [78, 326]; background 96/1200
+  F2 (7th)   mod  5: zero at 4/27 codex degrees [20, 78, 576, 820]; background 226/1200
+  F2 (7th)   mod 13: zero at 2/27 codex degrees [250, 576]; background 86/1200
+
+== Partition numbers at codex degrees mod 5, 7, 11, 13 ==
+  p(8) mod 5,7,11,13 = 2,1,0,9
+  p(13) mod 5,7,11,13 = 1,3,2,10
+  p(20) mod 5,7,11,13 = 2,4,0,3
+  p(26) mod 5,7,11,13 = 1,0,5,5
+  p(52) mod 5,7,11,13 = 4,0,0,9
+  p(65) mod 5,7,11,13 = 3,2,9,2
+  p(78) mod 5,7,11,13 = 4,2,0,5
+  p(90) mod 5,7,11,13 = 3,1,2,11
+  p(91) mod 5,7,11,13 = 4,3,3,12
+  p(130) mod 5,7,11,13 = 0,3,0,9
+  p(148) mod 5,7,11,13 = 2,6,0,9
+  p(177) mod 5,7,11,13 = 0,0,2,10
+  p(178) mod 5,7,11,13 = 0,5,4,11
+  p(236) mod 5,7,11,13 = 2,0,7,12
+  p(250) mod 5,7,11,13 = 1,0,0,9
+  p(260) mod 5,7,11,13 = 1,4,4,7
+  p(326) mod 5,7,11,13 = 4,5,4,0
+  p(360) mod 5,7,11,13 = 1,2,0,8
+  p(364) mod 5,7,11,13 = 0,2,3,3
+  p(365) mod 5,7,11,13 = 4,5,8,6
+  p(576) mod 5,7,11,13 = 3,3,7,12
+  p(584) mod 5,7,11,13 = 0,2,9,8
+  p(780) mod 5,7,11,13 = 1,4,4,12
+  p(820) mod 5,7,11,13 = 2,3,0,3
+  p(910) mod 5,7,11,13 = 2,4,7,6
+  p(1160) mod 5,7,11,13 = 0,0,2,10
+  p(1168) mod 5,7,11,13 = 3,1,2,10
+
+== Rank and crank class counts at codex integers (n <= 600) ==
+  m=5: rank equidistributed on all 5n+4 <= 600: True; crank equidistributed on all 5n+4: True
+    n=  13: rank classes mod 5 unequal; crank classes unequal
+    n=  65: rank classes mod 5 unequal; crank classes unequal
+    n= 148: rank classes mod 5 unequal; crank classes unequal
+    n= 177: rank classes mod 5 unequal; crank classes unequal
+    n= 178: rank classes mod 5 unequal; crank classes unequal
+    n= 260: rank classes mod 5 unequal; crank classes unequal
+    n= 364: rank classes mod 5 equal; crank classes equal  (5n+4)
+    n= 365: rank classes mod 5 unequal; crank classes unequal
+    n= 584: rank classes mod 5 equal; crank classes equal  (5n+4)
+  m=7: rank equidistributed on all 7n+5 <= 600: True; crank equidistributed on all 7n+5: True
+    n=  13: rank classes mod 7 unequal; crank classes unequal
+    n=  26: rank classes mod 7 equal; crank classes equal  (7n+5)
+    n=  65: rank classes mod 7 unequal; crank classes unequal
+    n= 148: rank classes mod 7 unequal; crank classes unequal
+    n= 177: rank classes mod 7 unequal; crank classes unequal
+    n= 178: rank classes mod 7 unequal; crank classes unequal
+    n= 236: rank classes mod 7 equal; crank classes equal  (7n+5)
+    n= 250: rank classes mod 7 equal; crank classes equal  (7n+5)
+    n= 260: rank classes mod 7 unequal; crank classes unequal
+    n= 365: rank classes mod 7 unequal; crank classes unequal
+    n= 584: rank classes mod 7 unequal; crank classes unequal
+  m=11: rank equidistributed on all 11n+6 <= 600: None; crank equidistributed on all 11n+6: True
+    n=  13: rank classes mod 11 unequal; crank classes unequal
+    n=  65: rank classes mod 11 unequal; crank classes unequal
+    n= 148: rank classes mod 11 unequal; crank classes equal
+    n= 177: rank classes mod 11 unequal; crank classes unequal
+    n= 178: rank classes mod 11 unequal; crank classes unequal
+    n= 260: rank classes mod 11 unequal; crank classes unequal
+    n= 365: rank classes mod 11 unequal; crank classes unequal
+    n= 584: rank classes mod 11 unequal; crank classes unequal
+
+== Off-progression equal classes (control: which n <= 600 have all classes equal outside the theorem progressions) ==
+  m=5: rank equal off 5n+4: [7, 27]
+  m=5: crank equal off 5n+4: [7, 18, 23, 27, 38, 58, 68]
+  m=7: rank equal off 7n+5: [10, 11, 18, 24, 39, 52, 53]
+  m=7: crank equal off 7n+5: [10, 11, 16, 18, 24, 27, 37, 39, 41, 48, 52, 53, 55, 76, 83, 97, 111, 125]
+  m=11: rank equal off 11n+6: []
+  m=11: crank equal off 11n+6: [8, 12, 15, 16, 18, 20, 21, 25, 29, 31, 32, 35, 37, 38, 41, 42, 43, 49, 51, 52, 54, 56, 58, 59, 62, 64, 74, 75, 78, 81, 82, 84, 85, 87, 96, 98, 104, 107, 108, 109, 117, 118, 119, 125, 128, 129, 130, 131, 140, 148, 150, 152, 153, 162, 164, 173, 184, 195, 196, 206, 219, 228, 250, 261, 272, 294, 305, 316, 338, 360, 382, 426, 470, 492]
+
+== Class-matched control for coefficient zeros mod 5: expected count given each codex degree's residue mod 5 ==
+  f (3rd)    mod  5: hits 4, class-matched expectation 569/100 (exact 1367/240)
+  f (3rd)    mod 13: hits 5, class-matched expectation 175/100 (exact 7511/4278)
+  phi (3rd)  mod  5: hits 4, class-matched expectation 498/100 (exact 299/60)
+  phi (3rd)  mod 13: hits 2, class-matched expectation 260/100 (exact 11137/4278)
+  psi (3rd)  mod  5: hits 5, class-matched expectation 573/100 (exact 459/80)
+  psi (3rd)  mod 13: hits 3, class-matched expectation 240/100 (exact 5144/2139)
+  chi (3rd)  mod  5: hits 6, class-matched expectation 514/100 (exact 617/120)
+  chi (3rd)  mod 13: hits 4, class-matched expectation 308/100 (exact 26437/8556)
+  f0 (5th)   mod  5: hits 5, class-matched expectation 520/100 (exact 125/24)
+  f0 (5th)   mod 13: hits 2, class-matched expectation 218/100 (exact 1560/713)
+  f1 (5th)   mod  5: hits 10, class-matched expectation 494/100 (exact 1187/240)
+  f1 (5th)   mod 13: hits 4, class-matched expectation 243/100 (exact 10433/4278)
+  F0 (5th)   mod  5: hits 11, class-matched expectation 540/100 (exact 1297/240)
+  F0 (5th)   mod 13: hits 1, class-matched expectation 172/100 (exact 14747/8556)
+  F1 (5th)   mod  5: hits 2, class-matched expectation 568/100 (exact 91/16)
+  F1 (5th)   mod 13: hits 1, class-matched expectation 176/100 (exact 7553/4278)
+  F0 (7th)   mod  5: hits 4, class-matched expectation 540/100 (exact 649/120)
+  F0 (7th)   mod 13: hits 2, class-matched expectation 164/100 (exact 14087/8556)
+  F1 (7th)   mod  5: hits 3, class-matched expectation 557/100 (exact 1339/240)
+  F1 (7th)   mod 13: hits 2, class-matched expectation 206/100 (exact 385/186)
+  F2 (7th)   mod  5: hits 4, class-matched expectation 472/100 (exact 189/40)
+  F2 (7th)   mod 13: hits 2, class-matched expectation 212/100 (exact 18179/8556)
+  tests run: 22 (11 series x 2 moduli); treat any single excess with that count in mind
+
+== Exact tail probabilities (Poisson-binomial with class-matched rates), and the rate on multiples of 13 ==
+  f1 (5th): P(X >= 10) = 1 in 58 (single test); x22 tests -> 1 in 2; zeros mod 5 on multiples of 13: 20/92, elsewhere 207/1108
+  F0 (5th): P(X >= 11) = 1 in 90 (single test); x22 tests -> 1 in 4; zeros mod 5 on multiples of 13: 20/92, elsewhere 215/1108

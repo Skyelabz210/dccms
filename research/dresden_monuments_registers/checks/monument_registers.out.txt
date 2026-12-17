@@ -1,0 +1,221 @@
+====================================================================================================
+Monument number blocks in the codex registers. Every value is from the source named in records.py.
+====================================================================================================
+
+[0] 82 monument records and 23 codex long numbers turned into n.
+    Lanewise residues from the carved digits equal n mod m for every record and every m in [2, 3, 5, 7, 9, 11, 13, 20, 37, 73, 260, 365, 819, 18980, 30030]: PASS
+
+[DN] Distance-number equations, exact integers
+  DN_TRT6         TRT_6_ded        + 3.8.3.9.2              =          1,872,000   target TRT_6_PE13       n =          1,872,000   agree   (as carved (M5-P1))
+  DN_PALTC        PAL_TC_a         + 6.14.0                 =                  0   target QRG_C_era        n =                  0   agree   (as read)
+  DN_TXIX         PAL_TXIX_a       + 2.8.3.8.0              =            275,462   target PAL_TXIX_b       n =            275,462   agree   (as read)
+  DN_TI_fut       PAL_HC           + 10.11.10.5.8           =          2,880,008   target PAL_TI_fut       n =          2,880,008   agree   (as carved)
+  DN_TI_deep      PAL_TI_acc       - 7.18.2.9.2.12.1        =       -454,032,153   target PAL_TI_deep      n =       -454,032,153   agree   (tun read 2 for carved 1 (Long 1923))
+  DN_TI_deep_c    PAL_TI_acc       - 7.18.2.9.1.12.1        =       -454,031,793   target PAL_TI_deep      n =       -454,032,153   DIFFER by 360   (tun as carved (1))
+  DN_CPN_N_c      CPN_N_base       - 14.17.19.10.0.0        =        -41,493,600   target CPN_N_tgt_G      n =        -41,407,200   DIFFER by -86,400   (as carved)
+  DN_CPN_N_t      CPN_N_base       - 14.17.7.10.0.0         =        -41,407,200   target CPN_N_tgt_T      n =        -41,407,200   agree   (katun read 7 for carved 19 (Thompson))
+  DN_CPN_C        CPN_C_base       + 11.14.5.1.0            =          1,396,800   target CPN_C_tgt        n =          1,396,800   agree   (as given)
+  DN_TIK10_t      TIK_10_base      + 1.12.19.9.3.11.2.13    =          1,310,400   target TIK_10_tgt       n =          1,310,400   agree   (11 read 12 and k'in 13 supplied (Thompson))
+  DN_QRG_F        QRG_F_ded        - 1.8.13.0.9.16.10.0.0   =    -33,004,800,000   target QRG_F_deep       n =    -33,004,800,000   agree   (Thompson's reading)
+  DN_QRG_D        QRG_D_ded        - 6.8.13.0.9.16.15.0.0   =   -148,204,800,000   target QRG_D_deep       n =   -148,204,800,000   agree   (Thompson's reading)
+  DN_SERP         DRS_SERP_base_T  + 4.6.11.10.7.2          =          1,499,406   target DRS_SERP_tgt     n =          1,499,406   agree   (Thompson)
+  DN_RING         DRS_RING_base    + 10.13.13.3.2           =          1,486,923   target DRS_RING_tgt     n =          1,486,923   agree   (Wikipedia)
+  DN_VEN          DRS_VEN_old      + 9.9.16.0.0             =          1,364,360   target DRS_VEN_base     n =          1,364,360   agree   (Fuls)
+  DN_VENRING      DRS_VEN_old      + 6.2.0                  =                  0   target QRG_C_era        n =                  0   agree   (Fuls (ring number 6.2.0 up to the creation date))
+  14 agree, 2 differ
+
+[T1] Two-lane state plus haab lane: carved magnitude against carved Calendar Round
+     lanes: coefficient = 4 + n mod 13, sign = n mod 20, haab = 348 + n mod 365
+  records with a magnitude and a carved CR: 91
+  all three lanes agree: 83 of 91;  coefficient lane 89/91, sign lane 91/91, haab lane 83/91
+   - COB_1_13s: carved (4, 'Ajaw', 8, 'Kumku'), magnitude gives 4 Ajaw 8 Mol; lanes off: haab (carved minus computed: coef 0 mod 13, sign 0 mod 20, haab 200 mod 365); K-Elim read-back ok, position 0 in the 18,980; status: as carved (string of twenty 13s, then 0.0.0.0); read here as a number
+   - YAX_HS2_13s: carved (3, 'Muluk', 17, 'Mak'), magnitude gives 3 Muluk 12 Sip; lanes off: haab (carved minus computed: coef 0 mod 13, sign 0 mod 20, haab 205 mod 365); K-Elim read-back ok, position 4289 in the 18,980; status: as carved; 13s read here as numbers
+   - CPN_N_base: carved (1, 'Ajaw', 8, 'Sip'), magnitude gives 1 Ajaw 3 Sip; lanes off: haab (carved minus computed: coef 0 mod 13, sign 0 mod 20, haab 5 mod 365); K-Elim read-back ok, position 8460 in the 18,980; status: as carved ([sic] in the source: 8 Sip)
+   - CPN_N_tgt_G: carved (1, 'Ajaw', 8, 'Chen'), magnitude gives 1 Ajaw 8 Sak; lanes off: haab (carved minus computed: coef 0 mod 13, sign 0 mod 20, haab 325 mod 365); K-Elim read-back ok, position 2740 in the 18,980; status: target LC from Thompson's corrected DN; CR as given by Gronemeyer and MacLeod
+   - DRS_p52_13s: carved (4, 'Ajaw', 8, 'Kumku'), magnitude gives 4 Ajaw 8 Pax; lanes off: haab (carved minus computed: coef 0 mod 13, sign 0 mod 20, haab 40 mod 365); K-Elim read-back ok, position 0 in the 18,980; status: thirteen 13s (Callaway via Gronemeyer and MacLeod); lower places 0 assumed, since the source gives the CR 4 Ajaw 8 Kumk'u
+   - DRS_SERP_base_W: carved (9, 'Kan', 12, 'Kayab'), magnitude gives 8 Kan 7 Yax; lanes off: coefficient, haab (carved minus computed: coef 1 mod 13, sign 0 mod 20, haab 145 mod 365); K-Elim read-back ok, position 2904 in the 18,980; status: given as 1.18.1.8.0.16 in the prior era (5,482,096 days)
+   - DRS_VEN_wo: carved (1, 'Ajaw', 18, 'Wo'), magnitude gives 1 Ajaw 18 Kayab; lanes off: haab (carved minus computed: coef 0 mod 13, sign 0 mod 20, haab 65 mod 365); K-Elim read-back ok, position 12100 in the 18,980; status: LC as written beside 1 Ahaw 18 Wo
+   - DRS_VEN_dn: carved (1, 'Ajaw', 18, 'Kayab'), magnitude gives 4 Ajaw 8 Kumku; lanes off: coefficient, haab (carved minus computed: coef 10 mod 13, sign 0 mod 20, haab 355 mod 365); K-Elim read-back ok, position 16780 in the 18,980; status: as written beside 1 Ahaw 18 K'ayab
+  baseline (magnitude of one record against the CR of another, 8190 ordered pairs): all three lanes agree in 29; coefficient 885, sign 2484, haab 59
+  chance per pair: all three 1/18,980; coefficient 1/13, sign 1/20, haab 1/365 (sign lane is high in the baseline because most records are period endings, all 0 mod 20)
+
+[T2] Which lane each closing period holds still (0 residue), with neighbouring moduli as baseline
+        819  819-day count                                 = 3^2 * 7 * 13                 zero mod: [13]   mod 20 = 19  mod 260 =  39
+      3,276  4 x 819 (four stations)                       = 2^2 * 3^2 * 7 * 13           zero mod: [12, 13, 14]   mod 20 = 16  mod 260 = 156
+     16,380  20 x 819 (Linden and Bricker calendar)        = 2^2 * 3^2 * 5 * 7 * 13       zero mod: [12, 13, 14, 15]   mod 20 =  0  mod 260 =   0
+  1,195,740  Xultun Number A                               = 2^2 * 3^2 * 5 * 7 * 13 * 73  zero mod: [12, 13, 14, 15]   mod 20 =  0  mod 260 =   0
+  1,359,540  Palenque interval (Lounsbury)                 = 2^2 * 3^2 * 5 * 7 * 13 * 83  zero mod: [12, 13, 14, 15]   mod 20 =  0  mod 260 =   0
+      2,392  Palenque lunar unit, 81 months                = 2^3 * 13 * 23                zero mod: [13]   mod 20 = 12  mod 260 =  52
+      4,400  lunar unit, 149 months (Wikipedia)            = 2^4 * 5^2 * 11               zero mod: [11]   mod 20 =  0  mod 260 = 240
+        177  six lunar months (Coba backward count)        = 3 * 59                       zero mod: []   mod 20 = 17  mod 260 = 177
+    490,862  Tortuguero DN 3.8.3.9.2                       = 2 * 83 * 2957                zero mod: []   mod 20 =  2  mod 260 = 242
+      2,340  Venus-Mercury almanac, Dresden 30c-33c        = 2^2 * 3^2 * 5 * 13           zero mod: [12, 13, 15]   mod 20 =  0  mod 260 =   0
+     18,980  Calendar Round                                = 2^2 * 5 * 13 * 73            zero mod: [13]   mod 20 =  0  mod 260 =   0
+     11,960  eclipse table total (codex)                   = 2^3 * 5 * 13 * 23            zero mod: [13]   mod 20 =  0  mod 260 =   0
+      2,922  Piedras Negras St. 14 to St. 16 interval      = 2 * 3 * 487                  zero mod: []   mod 20 =  2  mod 260 =  62
+      8,766  Piedras Negras St. 25 to St. 26 interval      = 2 * 3^2 * 487                zero mod: []   mod 20 =  6  mod 260 = 186
+    696,600  Tikal 5.0.0.0.0 to 9.16.15.0.0                = 2^3 * 3^4 * 5^2 * 43         zero mod: [12, 15]   mod 20 =  0  mod 260 =  60
+  periods that are 0 mod m: 11: 1/15  12: 6/15  13: 9/15  14: 4/15  15: 5/15  17: 0/15  19: 0/15
+  prediction: mod-13 count (9) exceeds mod 11 + 17 + 19 together (1): HOLDS
+
+[T3] The 5 seam on the monuments' closing periods (v5 = number of factors of 5)
+        819  v5 = 0  0 mod 260: no   819-day count
+      3,276  v5 = 0  0 mod 260: no   4 x 819 (four stations)
+     16,380  v5 = 1  0 mod 260: yes  20 x 819 (Linden and Bricker calendar)
+  1,195,740  v5 = 1  0 mod 260: yes  Xultun Number A
+  1,359,540  v5 = 1  0 mod 260: yes  Palenque interval (Lounsbury)
+      2,392  v5 = 0  0 mod 260: no   Palenque lunar unit, 81 months
+      4,400  v5 = 2  0 mod 260: no   lunar unit, 149 months (Wikipedia)
+        177  v5 = 0  0 mod 260: no   six lunar months (Coba backward count)
+    490,862  v5 = 0  0 mod 260: no   Tortuguero DN 3.8.3.9.2
+      2,340  v5 = 1  0 mod 260: yes  Venus-Mercury almanac, Dresden 30c-33c
+     18,980  v5 = 1  0 mod 260: yes  Calendar Round
+     11,960  v5 = 1  0 mod 260: yes  eclipse table total (codex)
+      2,922  v5 = 0  0 mod 260: no   Piedras Negras St. 14 to St. 16 interval
+      8,766  v5 = 0  0 mod 260: no   Piedras Negras St. 25 to St. 26 interval
+    696,600  v5 = 2  0 mod 260: no   Tikal 5.0.0.0.0 to 9.16.15.0.0
+  periods that close against the 260: 6; with exactly one 5: 6
+  819: v5 = 0; lcm with 260 = 16,380 (v5 = 1); lcm with 20 = 16,380; x5 = 4,095
+  2,392: v5 = 0; lcm with 260 = 11,960 (v5 = 1); lcm with 20 = 11,960; x5 = 11,960
+  3,276: v5 = 0; lcm with 260 = 16,380 (v5 = 1); lcm with 20 = 16,380; x5 = 16,380
+  4,400: v5 = 2; lcm with 260 = 57,200 (v5 = 2); lcm with 20 = 4,400; x5 = 22,000
+  baseline: an integer has exactly one factor of 5 at rate 4/25 (rejecting the 4/5 with none and the 1/25 with two or more)
+
+[T4] The eclipse total: 405 lunations under each monument lunar unit (exact rationals)
+  Palenque formula, 2392 days / 81 months (Teeple via Fuls 2007):
+      405 x 2392/81 = 11960 = 11960 + 0
+  149 months in 4400 days (Wikipedia, Maya calendar):
+      405 x 4400/149 = 1782000/149 = 11959 + 109/149
+  Coba backward count, 29 1/2 days (Fuls 2007):
+      405 x 59/2 = 23895/2 = 11947 + 1/2
+  modern mean synodic month 29.5305877 days (Wikipedia, Maya calendar), as an exact decimal:
+      405 x 295305877/10000000 = 23919776037/2000000 = 11959 + 1776037/2000000
+  the codex: written total 11,960; dates sum 11,959 (READING.md 4.4)
+  his corrected advances: 60 six-month steps, 9 five-month steps; total 11,958 days
+  the date reading (53 x 177 + 9 x 148 + 7 x 178) = 11,959 days in 405 months
+  Glyph C lane (months mod 6) after each five-month step, station: C = [(3, 5), (13, 4), (19, 3), (26, 2), (36, 1), (42, 0), (49, 5), (58, 4), (65, 3)]
+  Glyph C lane at the end of 405 months: 405 mod 6 = 3; 81 mod 6 = 3; 149 mod 6 = 5
+  six-month steps hold the C lane (6 = 0 mod 6); each 148 moves it by 5 = -1 mod 6; nine of them move it by 3
+
+[T5] Glyph G, the night lane: G = n mod 9, written G9 when 0 (anchor Coba Stela 1, G9 at n = 0)
+  COB_1_era    n =            0  written G9; n mod 9 -> G9 (agree); n mod 13 -> 13
+  TRT_6_ded    n =    1,381,138  written G7; n mod 9 -> G7 (agree); n mod 13 -> 5
+  TRT_6_bir    n =    1,360,636  written G7; n mod 9 -> G7 (agree); n mod 13 -> 4
+  Tortuguero: the two G7 dates differ by 20,502 days = 2278 x 9 + 0; mod 13 the difference is 1
+  chance for both under a 9-night lane: 1/81; under a 13-night lane both nights can never be equal (difference not 0 mod 13)
+  joint closure of the night lane with the 260: lcm(9, 260) = 2,340; with 13 nights: lcm(13, 260) = 260
+  819 = 3^2 * 7 * 13; with 13 nights in place of 9 the 819 cannot form: lcm(13, 7, 13) = 91
+  the codex writes 2,340 (Venus-Mercury almanac 30c-33c, Wikipedia Maya astronomy) = lcm(9, 260) = 9 x 260
+
+[T6] The 819-day stations (station base 12.19.19.17.17 1 Kaban 5 Kumk'u, n = -3)
+  ERA_819        n =         -3  (n + 3) mod 819 = 0  station index 0  index mod 4 = 0  coefficient 1  sign Kaban
+  PAL_TXIX_819   n =    -72,075  (n + 3) mod 819 = 0  station index -88  index mod 4 = 0  coefficient 1  sign Chikchan
+  4 x 819 = 3,276: mod 13 = 0, mod 20 = 16 (sign moves -4), mod 4 = 0
+  4 x 365 = 1,460: mod 13 = 4 (coefficient +4), mod 20 = 0
+  lcm(4 x 819, 4 x 365) = 1,195,740  (Xultun Number A = 1,195,740: equal)
+  lcm(260, 365, 9, 819) = lcm(18,980, 819) = 1,195,740 = 2^2 * 3^2 * 5 * 7 * 13 * 73
+  Xultun Number A residues: {5: 0, 9: 0, 13: 0, 20: 0, 37: 11, 73: 0, 260: 0, 365: 0, 584: 292, 819: 0, 2340: 0, 11960: 11700, 18980: 0, 30030: 24570}
+  successive 819 stations on the sign lane: 819 mod 20 = 19, mod 4 = 3, mod 5 = 4; lcm(819, 20) = 16,380 = 20 stations; inverse of 20 mod 819 = 41
+  monument records on an 819 station (n = -3 mod 819): ['PAL_TXIX_819', 'ERA_819']; chance 82/819 expected
+  codex colour classes, pages (of 78) where the class reaches 5 per mille (colour task data):
+     maroon_pm                  70
+     orange_pm                  77
+     white_pale_pm              78
+     black_fill_pm              65
+     black_line_pm              76
+     turquoise_light_pm         10
+     turquoise_dark_pm          15
+     offkey_ochre_family_pm     1
+  F25-F28 (PDF 25-28) per mille, page by page:
+     PDF 25: maroon 8, orange/red ink 44, white 600, black fill 21, black line 47, turquoise 0, ochre 2
+     PDF 26: maroon 8, orange/red ink 35, white 643, black fill 25, black line 49, turquoise 0, ochre 0
+     PDF 27: maroon 10, orange/red ink 38, white 626, black fill 27, black line 50, turquoise 0, ochre 1
+     PDF 28: maroon 3, orange/red ink 29, white 647, black fill 13, black line 38, turquoise 0, ochre 2
+
+[T7] Codex long numbers against the monument dates
+  DRS_p52_13s      n = 8,071,275,789,473,682,240,000  state 4 Ajaw 8 Pax           G9  819 offset   3  mod 37 = 22  carved CR (4, 'Ajaw', 8, 'Kumku'): lanes off: haab
+  DRS_SERP_base_T  n =      -10,967,536  state 9 Kan 12 Kayab         G8  819 offset 515  mod 37 =  4  carved CR (9, 'Kan', 12, 'Kayab'): all lanes agree
+  DRS_SERP_base_W  n =       -5,482,096  state 8 Kan 7 Yax            G2  819 offset 293  mod 37 =  9  carved CR (9, 'Kan', 12, 'Kayab'): lanes off: coefficient, haab
+  DRS_SERP_tgt     n =        1,499,406  state 3 Kimi 14 Kayab        G6  819 offset 639  mod 37 = 18  carved CR (3, 'Kimi', 14, 'Kayab'): all lanes agree
+  DRS_SERP_3a      n =        1,471,274  state 3 Ix 7 Pax             G8  819 offset 353  mod 37 =  6  carved CR (3, 'Ix', 7, 'Pax'): all lanes agree
+  DRS_RING_base    n =          -51,419  state 13 Imix 9 Wo           G7  819 offset 181  mod 37 = 11  carved CR (13, 'Imix', 9, 'Wo'): all lanes agree
+  DRS_RING_tgt     n =        1,486,923  state 13 Akbal 1 Kankin      G6  819 offset 441  mod 37 =  4  carved CR (13, 'Akbal', 1, 'Kankin'): all lanes agree
+  DRS_LATE         n =        1,578,988  state 12 Lamat 6 Kumku       G1  819 offset 778  mod 37 = 13  carved CR None: no CR given
+  DRS_ECL          n =        1,412,848  state 12 Lamat 1 Muwan       G1  819 offset  76  mod 37 =  3  carved CR None: no CR given
+  DRS_VEN_base     n =        1,364,360  state 1 Ajaw 18 Kayab        G5  819 offset 728  mod 37 = 22  carved CR (1, 'Ajaw', 18, 'Kayab'): all lanes agree
+  DRS_VEN_wo       n =        1,364,360  state 1 Ajaw 18 Kayab        G5  819 offset 728  mod 37 = 22  carved CR (1, 'Ajaw', 18, 'Wo'): lanes off: haab
+  DRS_VEN_dn       n =        1,366,560  state 4 Ajaw 8 Kumku         G9  819 offset 471  mod 37 =  2  carved CR (1, 'Ajaw', 18, 'Kayab'): lanes off: coefficient, haab
+  DRS_VEN_old      n =           -2,200  state 1 Ajaw 18 Kayab        G5  819 offset 260  mod 37 = 20  carved CR (1, 'Ajaw', 18, 'Kayab'): all lanes agree
+  DRS_MARS_1       n =          174,010  state 9 Ok 13 Mak            G4  819 offset 385  mod 37 = 36  carved CR (9, 'Ok', 13, 'Mak'): all lanes agree
+  DRS_MARS_2       n =        1,201,114  state 9 Ix 7 Mak             G1  819 offset 463  mod 37 = 20  carved CR (9, 'Ix', 7, 'Mak'): all lanes agree
+  DRS_MARS_3       n =        1,379,474  state 9 Ix 2 Yaxkin          G8  819 offset 281  mod 37 =  3  carved CR (9, 'Ix', 2, 'Yaxkin'): all lanes agree
+  DRS_MARS_4       n =        1,393,514  state 9 Ix 12 Muwan          G8  819 offset 398  mod 37 = 20  carved CR (9, 'Ix', 12, 'Muwan'): all lanes agree
+  DRS_MARS_5       n =        1,407,554  state 9 Ix 17 Sek            G8  819 offset 515  mod 37 =  0  carved CR (9, 'Ix', 17, 'Sek'): all lanes agree
+  DRS_MARS_6       n =        1,423,934  state 9 Ix 12 Sip            G8  819 offset 515  mod 37 = 26  carved CR (9, 'Ix', 12, 'Sip'): all lanes agree
+  DRS_MARS_7       n =        1,435,374  state 9 Ix 17 Chen           G9  819 offset 489  mod 37 = 33  carved CR (9, 'Ix', 17, 'Chen'): all lanes agree
+  DRS_MARS_8       n =        1,506,634  state 3 Ix 2 Kankin          G7  819 offset 496  mod 37 = 31  carved CR (3, 'Ix', 2, 'Kankin'): all lanes agree
+  DRS_MARS_9       n =        1,520,654  state 9 Ix 7 Sip             G5  819 offset 593  mod 37 = 28  carved CR (9, 'Ix', 7, 'Sip'): all lanes agree
+  DRS_MARS_10      n =        1,435,628  state 3 Lamat 6 Sotz         G2  819 offset 743  mod 37 = 28  carved CR (3, 'Lamat', 6, 'Sotz'): all lanes agree
+  pairs (codex, monument) on the same station mod   260:  48 of 1886 (expected 943/130 = 7 + 33/130)
+  pairs (codex, monument) on the same station mod   365:  10 of 1886 (expected 1886/365 = 5 + 61/365)
+  pairs (codex, monument) on the same station mod   819:   6 of 1886 (expected 1886/819 = 2 + 248/819)  e.g. [('DRS_p52_13s', 'QRG_C_era'), ('DRS_p52_13s', 'COB_1_era'), ('DRS_p52_13s', 'TIK_10_tgt'), ('DRS_ECL', 'PAL_TS_ecl'), ('DRS_VEN_dn', 'ELP_46'), ('DRS_MARS_3', 'PAL_TXIX_b')]
+  pairs (codex, monument) on the same station mod 18980:   3 of 1886 (expected 943/9490 = 0 + 943/9490)  e.g. [('DRS_ECL', 'PAL_TS_ecl'), ('DRS_VEN_dn', 'QRG_C_era'), ('DRS_VEN_dn', 'COB_1_era')]
+  exactly equal n: [('DRS_ECL', 'PAL_TS_ecl')]
+
+[T8] The 73 lane on the Quirigua deep-time records (Thompson: chance 1 in 73 each for the haab position)
+  QRG_F_deep: n = -33,004,800,000  computed 1 Ajaw 13 Yaxkin  carved (1, 'Ajaw', 13, 'Yaxkin')  coefficient True, sign True, haab True; n mod 360 = 0, n mod 1,152,000,000 relative to the creation frame = 0
+  QRG_D_deep: n = -148,204,800,000  computed 7 Ajaw 3 Pop  carved (7, 'Ajaw', 3, 'Pop')  coefficient True, sign True, haab True; n mod 360 = 0, n mod 1,152,000,000 relative to the creation frame = 0
+  F to D period-ending gap = 115,200,000,000 days = 5 alautuns
+
+[T9] Strings of 13s read as numbers
+  COB_1_13s: n = 10,331,233,010,526,315,789,473,682,240,000
+      = 2^9 * 3^2 * 5^4 * 13 * 19 * [14523213296398891966759]
+      mod 13 = 0, mod 20 = 0, mod 365 = 165, mod 73 = 19, mod 9 = 0, mod 819 = 234, mod 37 = 20, mod 18980 = 15860; carved CR (4, 'Ajaw', 8, 'Kumku'): lanes (True, True, False)
+  YAX_HS2_13s: n = 50,445,473,683,648,809
+      = 3 * 37 * 661 * [687539677579]
+      mod 13 = 12, mod 20 = 9, mod 365 = 69, mod 73 = 69, mod 9 = 3, mod 819 = 129, mod 37 = 0, mod 18980 = 2989; carved CR (3, 'Muluk', 17, 'Mak'): lanes (True, True, False)
+  DRS_p52_13s: n = 8,071,275,789,473,682,240,000
+      = 2^9 * 3^4 * 5^4 * 7 * 13^2 * 127 * 401 * 421 * 12277
+      mod 13 = 0, mod 20 = 0, mod 365 = 325, mod 73 = 33, mod 9 = 0, mod 819 = 0, mod 37 = 22, mod 18980 = 14560; carved CR (4, 'Ajaw', 8, 'Kumku'): lanes (True, True, False)
+  Yaxchilan: the eight 13s add 50,445,473,682,240,000 days; mod 18980 = 17680
+  string of k thirteens from the bak'tun up, lower places 0 (prior frame): lanes against 4 Ajaw 8 Kumk'u
+     k =  1: n mod 18980 =     0  haab lane agrees  mod 73 =  0  mod 9 = 0  mod 819 =   0  mod 37 =  0
+     k =  2: n mod 18980 = 11440  haab lane off by 240  mod 73 = 52  mod 9 = 0  mod 819 = 234  mod 37 = 33
+     k =  3: n mod 18980 = 12480  haab lane off by 295  mod 73 = 70  mod 9 = 0  mod 819 =   0  mod 37 = 27
+     k =  4: n mod 18980 = 14300  haab lane off by 300  mod 73 = 65  mod 9 = 0  mod 819 = 234  mod 37 = 18
+     k =  5: n mod 18980 = 12740  haab lane off by 35  mod 73 = 38  mod 9 = 0  mod 819 =   0  mod 37 = 23
+     k =  6: n mod 18980 =   520  haab lane off by 210  mod 73 =  9  mod 9 = 0  mod 819 = 234  mod 37 = 12
+     k =  7: n mod 18980 =  2860  haab lane off by 60  mod 73 = 13  mod 9 = 0  mod 819 =   0  mod 37 = 14
+     k =  8: n mod 18980 = 11700  haab lane off by 345  mod 73 = 20  mod 9 = 0  mod 819 = 234  mod 37 = 17
+     k =  9: n mod 18980 = 17680  haab lane off by 205  mod 73 = 14  mod 9 = 0  mod 819 =   0  mod 37 =  3
+     k = 10: n mod 18980 =  4420  haab lane off by 325  mod 73 = 40  mod 9 = 0  mod 819 = 234  mod 37 = 19
+     k = 11: n mod 18980 =  4940  haab lane off by 170  mod 73 = 49  mod 9 = 0  mod 819 =   0  mod 37 =  6
+     k = 12: n mod 18980 = 15340  haab lane off by 355  mod 73 = 10  mod 9 = 0  mod 819 = 234  mod 37 =  5
+     k = 13: n mod 18980 = 14560  haab lane off by 40  mod 73 = 33  mod 9 = 0  mod 819 =   0  mod 37 = 22
+     k = 14: n mod 18980 = 17940  haab lane off by 310  mod 73 = 55  mod 9 = 0  mod 819 = 234  mod 37 = 29
+     k = 15: n mod 18980 =  9620  haab lane off by 235  mod 73 = 57  mod 9 = 0  mod 819 =   0  mod 37 = 21
+     k = 16: n mod 18980 = 14040  haab lane off by 195  mod 73 = 24  mod 9 = 0  mod 819 = 234  mod 37 =  9
+     k = 17: n mod 18980 =  7540  haab lane off by 125  mod 73 = 21  mod 9 = 0  mod 819 =   0  mod 37 = 28
+     k = 18: n mod 18980 = 10400  haab lane off by 185  mod 73 = 34  mod 9 = 0  mod 819 = 234  mod 37 =  1
+     k = 19: n mod 18980 = 10660  haab lane off by 290  mod 73 =  2  mod 9 = 0  mod 819 =   0  mod 37 = 16
+     k = 20: n mod 18980 = 15860  haab lane off by 200  mod 73 = 19  mod 9 = 0  mod 819 = 234  mod 37 = 20
+     k = 21: n mod 18980 =  5980  haab lane off by 225  mod 73 = 67  mod 9 = 0  mod 819 =   0  mod 37 = 26
+     k = 22: n mod 18980 = 17160  haab lane off by 360  mod 73 =  5  mod 9 = 0  mod 819 = 234  mod 37 = 35
+     k = 23: n mod 18980 = 13000  haab lane off by 140  mod 73 =  6  mod 9 = 0  mod 819 =   0  mod 37 = 30
+     k = 24: n mod 18980 =  5720  haab lane off by 120  mod 73 = 26  mod 9 = 0  mod 819 = 234  mod 37 =  4
+
+[37] Exploratory: records at 0 or 36 mod 37 (his 37 tower: 6586 = 0, 6585 = 18980 = 36)
+  monument records: 4 of 82 (['QRG_C_era', 'COB_1_era', 'YAX_HS2_13s', 'PNG_26']); expected 164/37
+  offset baseline (same records shifted by k = 0..36 days): counts [4, 2, 5, 4, 3, 7, 7, 5, 4, 2, 4, 4, 2, 2, 3, 3, 3, 5, 8, 10, 5, 1, 5, 5, 3, 3, 4, 4, 5, 7, 4, 1, 0, 4, 8, 9, 9]; rank of k = 0: 16 of 37
+
+wrote data/monument_values.csv
+
+wrote data/codex_values.csv
+wrote data/integers_and_periods.csv
+
+integers given in days by the sources:
+  XUL_A                 1,195,740 = 2^2 * 3^2 * 5 * 7 * 13 * 73    v5 = 1  mod 819 =   0  mod 18980 =     0  mod 260 =   0
+  PAL_LOUNS             1,359,540 = 2^2 * 3^2 * 5 * 7 * 13 * 83    v5 = 1  mod 819 =   0  mod 18980 = 11960  mod 260 =   0
+  TIK_10_DN_grofe   1,841,641,600 = 2^7 * 5^2 * 575513             v5 = 2  mod 819 = 526  mod 18980 = 12200  mod 260 = 240
+  DRS_SERP_PRE          5,482,135 = 5 * 1096427                    v5 = 1  mod 819 = 568  mod 18980 = 15895  mod 260 =  35
+  Tikal 10 DN as carved with k'in 0 = 1,841,641,600 (Grofe gives 1,841,641,600); Thompson's reading 1.12.19.9.3.11.2.13 = 1,899,241,613

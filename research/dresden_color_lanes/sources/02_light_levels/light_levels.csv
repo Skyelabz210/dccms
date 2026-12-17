@@ -1,0 +1,30 @@
+condition,value_as_published,unit,source_short,source_url,note
+Direct sunlight,"32,000-100,000",lux,Wikipedia Lux table,https://en.wikipedia.org/wiki/Lux,"table 'Illuminance (lux) / Surfaces illuminated by'"
+Unobscured Sun at Earth's surface,"up to 100",klx,Wikipedia Lux,https://en.wikipedia.org/wiki/Lux,"'The unobscured Sun provides an illumination of up to 100 kilolux (klx)'"
+Full daylight (not direct sun),"10,000-25,000",lux,Wikipedia Lux table,https://en.wikipedia.org/wiki/Lux,
+Overcast day; typical TV studio lighting,1000,lux,Wikipedia Lux table,https://en.wikipedia.org/wiki/Lux,
+Very dark overcast day,100,lux,Wikipedia Lux table,https://en.wikipedia.org/wiki/Lux,
+Sunrise or sunset on a clear day,400,lux,Wikipedia Lux table,https://en.wikipedia.org/wiki/Lux,
+Dark limit of civil twilight under a clear sky,3.4,lux,Wikipedia Lux table,https://en.wikipedia.org/wiki/Lux,
+Full moon on a clear night,0.05-0.3,lux,Wikipedia Lux table,https://en.wikipedia.org/wiki/Lux,
+Quarter moon on a clear night,0.01,lux,Wikipedia Lux table,https://en.wikipedia.org/wiki/Lux,
+Moonless clear night sky with airglow,0.002,lux,Wikipedia Lux table,https://en.wikipedia.org/wiki/Lux,
+Moonless overcast night sky (starlight),0.0001,lux,Wikipedia Lux table,https://en.wikipedia.org/wiki/Lux,
+Pre-eclipse daylight looking straight up,"in the neighborhood of 100,000",lux,Fienberg 2026 (AAS),https://eclipse.aas.org/eclipse-basics/totality-darkness,author's own measurement
+~75% solar obscuration,"a quarter of its pre-eclipse value",fraction,Fienberg 2026 (AAS),https://eclipse.aas.org/eclipse-basics/totality-darkness,
+99% solar obscuration,"1,000",lux,Fienberg 2026 (AAS),https://eclipse.aas.org/eclipse-basics/totality-darkness,"'the illuminance at the zenith has dropped to 1,000 lux'"
+Beyond 99% to totality,"another two-plus orders of magnitude",fraction,Fienberg 2026 (AAS),https://eclipse.aas.org/eclipse-basics/totality-darkness,
+Totality,"around 5",lux,Fienberg 2026 (AAS),https://eclipse.aas.org/eclipse-basics/totality-darkness,"'Measurements made at recent total eclipses put the illuminance at totality around 5 lux'"
+Night of full Moon (sky),"less than 0.5",lux,Fienberg 2026 (AAS),https://eclipse.aas.org/eclipse-basics/totality-darkness,"'10 times darker still' than totality"
+Partial eclipse 93% (Indianapolis 2017-08-21),"about 5200",lux,Vernier 2017 Phys. Teach. 55,https://www.vernier.com/files/misc/the_physics_teacher_article_by_david_vernier.pdf,minimum of the light curve
+Totality 2017 (graphs in zone of totality),"typically below 200",lux,Vernier 2017 Phys. Teach. 55,https://www.vernier.com/files/misc/the_physics_teacher_article_by_david_vernier.pdf,sensor-dependent minima
+Totality 2017 Wyoming (smartphone),3.56,lux,Krukar 2019 (amateur web page),https://astro-geo-gis.com/light-level-measurements-during-total-solar-eclipse/,"Samsung Galaxy S5 lux meter; author calls it amateur"
+99% obscuration 2017 Wyoming (WNW sky; smartphone),"around 550",lux,Krukar 2019,https://astro-geo-gis.com/light-level-measurements-during-total-solar-eclipse/,direction-dependent
+Zenith sky radiance at totality vs normal day,"factor of 10(4) decrease",ratio,Shaw 1975 Appl. Opt. 14:388,https://pubmed.ncbi.nlm.nih.gov/20134896/,Kenya 30 June 1973
+Sky radiance at totality vs non-eclipse,"typically 1/4000",ratio,Konnen & Hinz 2008 Appl. Opt. 47:H14,https://pubmed.ncbi.nlm.nih.gov/19037334/,"'The corresponding limiting magnitude is +3.5'"
+Sky at totality vs normal sky (2017),"factor of 10,000",ratio,Bruns & Bruns 2018 Appl. Opt. 57:4590,https://pubmed.ncbi.nlm.nih.gov/29877366/,
+Zenith sky at 5600 A totality vs day (1966 Bolivia),"8.4 kR/A vs 2.2 x 10(4) kR/A",kilorayleigh per angstrom,Dandekar 1968 Appl. Opt. 7:705,https://pubmed.ncbi.nlm.nih.gov/20068664/,
+Zenith sky minimum at 5200 A totality (1963 Maine),19.5,kR/A,Sharp et al. 1966 Appl. Opt. 5:787,https://pubmed.ncbi.nlm.nih.gov/20048949/,
+Total irradiance in umbra centre vs non-eclipse (model),"about 20 000 at 330 nm; 23 000 at 500 nm",ratio,Emde & Mayer 2007 ACP 7:2259,https://acp.copernicus.org/articles/7/2259/2007/acp-7-2259-2007.pdf,3-D Monte Carlo; 300-500 nm only
+Moon in umbral eclipse (Jan 2019) vs uneclipsed,10.75,mag,Strassmeier et al. 2020 (arXiv:2002.08690),arxiv:2002.08690 (abstract read via Firecrawl research index),"abstract: 'The brightness of the Moon dimmed by 10.75 mag during umbral eclipse.' (LBT/PEPSI exposure-meter light curve, Tycho crater region, red spectrum 7419-9067 A)"
+Umbra centre irradiance vs direct moonlight (model; clear molecular atmosphere no ozone),"a factor of about 2400",ratio,Vollmer & Gedzelman 2008 Appl. Opt. 47:H52,https://pubmed.ncbi.nlm.nih.gov/19037351/,"plus 'Typical distributions of aerosol particles, ozone, mountains, and clouds around the terminator reduce irradiance by an additional factor of the order of 100.'"

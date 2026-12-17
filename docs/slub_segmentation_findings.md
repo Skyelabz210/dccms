@@ -1,5 +1,7 @@
 # SLUB Dresden — First-Pass Segmentation Findings
 
+> **Status, 16 December 2026:** First-pass segmenter run, 19 May 2026, on his machine. Superseded for register structure by the 16 December Tests A–I measurements. Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Source:** SLUB Dresden public-domain JPEG facsimile (pages 13-24)
 **Pipeline:** [`segmenter::slub::load_slub_page`](../dccms_atlas/src/segmenter/slub.rs)
             → [`segmenter::threshold::DarknessThresholdSegmenter`](../dccms_atlas/src/segmenter/threshold.rs)

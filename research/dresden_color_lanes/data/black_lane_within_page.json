@@ -1,0 +1,30 @@
+{
+ "dots_only": {
+  "step_groups_with_same_page_partners": 41,
+  "other_black_groups_on_those_pages_and_types": 137,
+  "mean_step_minus_other_coreY_x100": 0,
+  "shuffles_at_or_below_observed": 2584,
+  "shuffles": 5000
+ },
+ "dots_and_bars": {
+  "step_groups_with_same_page_partners": 92,
+  "other_black_groups_on_those_pages_and_types": 240,
+  "mean_step_minus_other_coreY_x100": 183,
+  "shuffles_at_or_below_observed": 4656,
+  "shuffles": 5000
+ },
+ "bars_only": {
+  "step_groups_with_same_page_partners": 17,
+  "other_black_groups_on_those_pages_and_types": 16,
+  "mean_step_minus_other_coreY_x100": -28,
+  "shuffles_at_or_below_observed": 2369,
+  "shuffles": 5000
+ },
+ "all": {
+  "step_groups_with_same_page_partners": 150,
+  "other_black_groups_on_those_pages_and_types": 393,
+  "mean_step_minus_other_coreY_x100": 119,
+  "shuffles_at_or_below_observed": 4425,
+  "shuffles": 5000
+ }
+}

@@ -1,0 +1,51 @@
+item | value | source | (mod13, mod4, mod5) | lanes it leaves fixed | Safe Basis residues (2,3,5,7,11,13) | mod 73 | mod 23 | v_5
+almanac step F12 mid | 13 | pixel | (0, 1, 3) | 13 | (1, 1, 3, 6, 2, 0) | 13 | 13 | 0
+almanac step F12 mid (20-glyph + 6) | 26 | pixel | (0, 2, 1) | 13 | (0, 2, 1, 5, 4, 0) | 26 | 3 | 0
+almanac pass F12 mid | 52 | pixel | (0, 0, 2) | 13,4 | (0, 1, 2, 3, 8, 0) | 52 | 6 | 0
+almanac pass F12 low | 65 | pixel | (0, 1, 0) | 13,5 | (1, 2, 0, 2, 10, 0) | 65 | 19 | 1
+almanac step F13 | 9 | pixel | (9, 1, 4) | - | (1, 0, 4, 2, 9, 9) | 9 | 9 | 0
+almanac step F13 | 7 | pixel | (7, 3, 2) | - | (1, 1, 2, 0, 7, 7) | 7 | 7 | 0
+almanac step F13 | 3 | pixel | (3, 3, 3) | - | (1, 0, 3, 3, 3, 3) | 3 | 3 | 0
+carrier stride F25-F28 (DresdenLifts) | 65 | his Lean | (0, 1, 0) | 13,5 | (1, 2, 0, 2, 10, 0) | 65 | 19 | 1
+year (365) | 365 | epigraphic | (1, 1, 0) | 5 | (1, 2, 0, 1, 2, 1) | 0 | 20 | 1
+360 | 360 | epigraphic | (9, 0, 0) | 4,5 | (0, 0, 0, 3, 8, 9) | 68 | 15 | 1
+Venus station | 236 | pixel | (2, 0, 1) | 4 | (0, 2, 1, 5, 5, 2) | 17 | 6 | 0
+Venus station | 90 | pixel | (12, 2, 0) | 5 | (0, 0, 0, 6, 2, 12) | 17 | 21 | 1
+Venus station | 250 | pixel | (3, 2, 0) | 5 | (0, 1, 0, 5, 8, 3) | 31 | 20 | 3
+Venus station | 8 | pixel | (8, 0, 3) | 4 | (0, 2, 3, 1, 8, 8) | 8 | 8 | 0
+Venus third total, cycle 1 | 576 | arithmetic | (4, 0, 1) | 4 | (0, 0, 1, 2, 4, 4) | 65 | 1 | 0
+Venus cycle | 584 | pixel | (12, 0, 4) | 4 | (0, 2, 4, 3, 1, 12) | 0 | 9 | 0
+Venus row (5 cycles) | 2920 | epigraphic | (8, 0, 0) | 4,5 | (0, 1, 0, 1, 5, 8) | 0 | 22 | 1
+F24 correction | 33280 | epigraphic (exposition) | (0, 0, 0) | 13,4,5 | (0, 1, 0, 2, 5, 0) | 65 | 22 | 1
+F24 correction | 35620 | epigraphic (exposition) | (0, 0, 0) | 13,4,5 | (0, 1, 0, 4, 2, 0) | 69 | 16 | 1
+F24 ring number 6.2.0 | 2200 | pixel | (3, 0, 0) | 4,5 | (0, 1, 0, 2, 0, 3) | 10 | 15 | 2
+grand span | 37960 | epigraphic | (0, 0, 0) | 13,4,5 | (0, 1, 0, 6, 10, 0) | 0 | 10 | 1
+eclipse step | 177 | his | (8, 1, 2) | - | (1, 0, 2, 2, 1, 8) | 31 | 16 | 0
+eclipse step | 148 | his | (5, 0, 3) | 4 | (0, 1, 3, 1, 5, 5) | 2 | 10 | 0
+eclipse step | 178 | his | (9, 2, 3) | - | (0, 1, 3, 3, 2, 9) | 32 | 17 | 0
+eclipse total | 11960 | his/epigraphic | (0, 0, 0) | 13,4,5 | (0, 2, 0, 4, 3, 0) | 61 | 0 | 1
+eclipse station-11 displacement (half turn) | 130 | this task | (0, 2, 0) | 13,5 | (0, 1, 0, 4, 9, 0) | 57 | 15 | 1
+eclipse station-50 displacement | 20 | this task | (7, 0, 0) | 4,5 | (0, 2, 0, 6, 9, 7) | 20 | 20 | 1
+Mars step | 78 | epigraphic | (0, 2, 3) | 13 | (0, 0, 3, 1, 1, 0) | 5 | 9 | 0
+Mars span | 780 | epigraphic | (0, 0, 0) | 13,4,5 | (0, 0, 0, 3, 10, 0) | 50 | 21 | 1
+seasonal step | 91 | epigraphic | (0, 3, 1) | 13 | (1, 1, 1, 0, 3, 0) | 18 | 22 | 0
+computing year | 364 | epigraphic | (0, 0, 4) | 13,4 | (0, 1, 4, 0, 1, 0) | 72 | 19 | 0
+1,820 tower | 1820 | his transport paper | (0, 0, 0) | 13,4,5 | (0, 2, 0, 0, 5, 0) | 68 | 3 | 1
+7,280 tower | 7280 | his transport paper | (0, 0, 0) | 13,4,5 | (0, 2, 0, 0, 9, 0) | 53 | 12 | 1
+58,240 (8.1.14.0) | 58240 | his transport paper | (0, 0, 0) | 13,4,5 | (0, 1, 0, 0, 6, 0) | 59 | 4 | 1
+Calendar round | 18980 | arithmetic | (0, 0, 0) | 13,4,5 | (0, 2, 0, 3, 5, 0) | 0 | 5 | 1
+
+sign-lane subgroup visited by each stride (start Ahau = 0):
+  stride 65: moves sign by 5; visits 4 signs [0, 5, 10, 15]; class = {x : x = 0 mod 5}
+  stride 52: moves sign by 12; visits 5 signs [0, 4, 8, 12, 16]; class = {x : x = 0 mod 4}
+  stride 584: moves sign by 4; visits 5 signs [0, 4, 8, 12, 16]; class = {x : x = 0 mod 4}
+  stride 365: moves sign by 5; visits 4 signs [0, 5, 10, 15]; class = {x : x = 0 mod 5}
+  stride 78: moves sign by 18; visits 10 signs [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]; class = {x : x = 0 mod 2}
+  stride 91: moves sign by 11; visits 20 signs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; class = {x : x = 0 mod 1}
+  stride 177: moves sign by 17; visits 20 signs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; class = {x : x = 0 mod 1}
+  stride 148: moves sign by 8; visits 5 signs [0, 4, 8, 12, 16]; class = {x : x = 0 mod 4}
+  stride 178: moves sign by 18; visits 10 signs [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]; class = {x : x = 0 mod 2}
+  stride 13: moves sign by 13; visits 20 signs [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]; class = {x : x = 0 mod 1}
+  stride 26: moves sign by 6; visits 10 signs [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]; class = {x : x = 0 mod 2}
+  stride 2920: moves sign by 0; visits 1 signs [0]; class = {x : x = 0 mod 20}
+  stride 1820: moves sign by 0; visits 1 signs [0]; class = {x : x = 0 mod 20}

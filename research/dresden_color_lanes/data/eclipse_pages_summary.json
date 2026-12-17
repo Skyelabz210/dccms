@@ -1,0 +1,455 @@
+{
+ "orange|daylight": {
+  "rest": {
+   "black": 21,
+   "own_tone": 43
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 4,
+   "black": 1
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "orange|last_sliver_mu_1_10": {
+  "rest": {
+   "black": 24,
+   "own_tone": 40
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 3,
+   "black": 2
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "orange|totality_zenith_11100K": {
+  "rest": {
+   "black": 54,
+   "own_tone": 10
+  },
+  "F46-F50_PDF49-53": {
+   "black": 4,
+   "own_tone": 1
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 4,
+   "own_tone": 4
+  }
+ },
+ "orange|totality_horizon_glow": {
+  "rest": {
+   "black": 18,
+   "own_tone": 46
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "orange|full_moon_bright": {
+  "rest": {
+   "black": 62,
+   "own_tone": 2
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "orange|full_moon_dim": {
+  "rest": {
+   "black": 63,
+   "own_tone": 1
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "orange|lunar_eclipse_total": {
+  "rest": {
+   "black": 63,
+   "own_tone": 1
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "orange|scotopic_neutral": {
+  "rest": {
+   "black": 64
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "maroon|daylight": {
+  "rest": {
+   "black": 58
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "maroon|last_sliver_mu_1_10": {
+  "rest": {
+   "black": 58
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "maroon|totality_zenith_11100K": {
+  "rest": {
+   "black": 58
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "maroon|totality_horizon_glow": {
+  "rest": {
+   "black": 58
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "maroon|full_moon_bright": {
+  "rest": {
+   "black": 58
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "maroon|full_moon_dim": {
+  "rest": {
+   "black": 58
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "maroon|lunar_eclipse_total": {
+  "rest": {
+   "black": 58
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "maroon|scotopic_neutral": {
+  "rest": {
+   "black": 58
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 8
+  }
+ },
+ "offkey_red_family|daylight": {
+  "rest": {
+   "own_tone": 47,
+   "black": 1
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "offkey_red_family|last_sliver_mu_1_10": {
+  "rest": {
+   "own_tone": 47,
+   "black": 1
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "offkey_red_family|totality_zenith_11100K": {
+  "rest": {
+   "own_tone": 47,
+   "black": 1
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "offkey_red_family|totality_horizon_glow": {
+  "rest": {
+   "own_tone": 47,
+   "black": 1
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "offkey_red_family|full_moon_bright": {
+  "rest": {
+   "own_tone": 47,
+   "black": 1
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "offkey_red_family|full_moon_dim": {
+  "rest": {
+   "own_tone": 46,
+   "black": 2
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "offkey_red_family|lunar_eclipse_total": {
+  "rest": {
+   "own_tone": 46,
+   "black": 2
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "offkey_red_family|scotopic_neutral": {
+  "rest": {
+   "own_tone": 46,
+   "black": 2
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 4,
+   "black": 1
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 8
+  }
+ },
+ "turquoise_light|daylight": {
+  "rest": {
+   "own_tone": 12
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 3
+  },
+  "eclipse_table_PDF54-61": {}
+ },
+ "turquoise_light|last_sliver_mu_1_10": {
+  "rest": {
+   "own_tone": 12
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 3
+  },
+  "eclipse_table_PDF54-61": {}
+ },
+ "turquoise_light|totality_zenith_11100K": {
+  "rest": {
+   "own_tone": 12
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 3
+  },
+  "eclipse_table_PDF54-61": {}
+ },
+ "turquoise_light|totality_horizon_glow": {
+  "rest": {
+   "own_tone": 12
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 3
+  },
+  "eclipse_table_PDF54-61": {}
+ },
+ "turquoise_light|full_moon_bright": {
+  "rest": {
+   "own_tone": 12
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 3
+  },
+  "eclipse_table_PDF54-61": {}
+ },
+ "turquoise_light|full_moon_dim": {
+  "rest": {
+   "own_tone": 12
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 3
+  },
+  "eclipse_table_PDF54-61": {}
+ },
+ "turquoise_light|lunar_eclipse_total": {
+  "rest": {
+   "own_tone": 12
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 3
+  },
+  "eclipse_table_PDF54-61": {}
+ },
+ "turquoise_light|scotopic_neutral": {
+  "rest": {
+   "own_tone": 12
+  },
+  "F46-F50_PDF49-53": {
+   "own_tone": 3
+  },
+  "eclipse_table_PDF54-61": {}
+ },
+ "turquoise_dark|daylight": {
+  "rest": {
+   "black": 17
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 1
+  }
+ },
+ "turquoise_dark|last_sliver_mu_1_10": {
+  "rest": {
+   "black": 17
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 1
+  }
+ },
+ "turquoise_dark|totality_zenith_11100K": {
+  "rest": {
+   "black": 14,
+   "own_tone": 3
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 1
+  }
+ },
+ "turquoise_dark|totality_horizon_glow": {
+  "rest": {
+   "black": 17
+  },
+  "F46-F50_PDF49-53": {
+   "black": 5
+  },
+  "eclipse_table_PDF54-61": {
+   "black": 1
+  }
+ },
+ "turquoise_dark|full_moon_bright": {
+  "rest": {
+   "own_tone": 11,
+   "black": 6
+  },
+  "F46-F50_PDF49-53": {
+   "black": 4,
+   "own_tone": 1
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 1
+  }
+ },
+ "turquoise_dark|full_moon_dim": {
+  "rest": {
+   "own_tone": 16,
+   "black": 1
+  },
+  "F46-F50_PDF49-53": {
+   "black": 4,
+   "own_tone": 1
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 1
+  }
+ },
+ "turquoise_dark|lunar_eclipse_total": {
+  "rest": {
+   "own_tone": 11,
+   "black": 6
+  },
+  "F46-F50_PDF49-53": {
+   "black": 4,
+   "own_tone": 1
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 1
+  }
+ },
+ "turquoise_dark|scotopic_neutral": {
+  "rest": {
+   "own_tone": 16,
+   "black": 1
+  },
+  "F46-F50_PDF49-53": {
+   "black": 3,
+   "own_tone": 2
+  },
+  "eclipse_table_PDF54-61": {
+   "own_tone": 1
+  }
+ }
+}

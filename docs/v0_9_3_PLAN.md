@@ -1,5 +1,7 @@
 # v0.9.3 — "The Object diagram closes on real pixels"
 
+> **Status, 16 December 2026:** Build plan, 19 May 2026; executed in v0.9.3–v0.9.4. The expected figure still comes from the page number. Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Date:** 2026-05-19 (planning)
 **Source:** [executioner_dag.md § v0.9.3](../executioner_dag.md) gap analysis at HEAD `2498ef6`
 

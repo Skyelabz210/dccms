@@ -1,0 +1,259 @@
+{
+ "pdf": 15,
+ "f_key": "F15",
+ "shell": [
+  {
+   "pdf": 15,
+   "f_key": "F15",
+   "register": 2,
+   "bbox": [
+    532,
+    810,
+    582,
+    863
+   ],
+   "crop": "crops/pdf15_shell_1.png",
+   "form": "dome- or bag-shaped object, rounded top and flattish base, crossed by one horizontal band of two parallel lines; the band is split by upright strokes into cells holding small marks (a short stroke, a small circle, a small circle)",
+   "divisions": {
+    "horizontal bands": 1,
+    "band cells": 3,
+    "marks in cells": 3
+   },
+   "colours": [
+    "black line",
+    "faint red wash"
+   ],
+   "touching": "stands on the ground at the right of the standing figure of the middle register, by its foot",
+   "confidence": "low",
+   "why": "domed and banded, but no plates, scutes or rim notches; could be a bundle, bag, stone or basket. The first-look hint of a cross-hatched grid did not hold at scale 5: it is one band of cells"
+  },
+  {
+   "pdf": 15,
+   "f_key": "F15",
+   "register": 2,
+   "bbox": [
+    427,
+    704,
+    478,
+    745
+   ],
+   "crop": "crops/pdf15_shell_2.png",
+   "form": "long flat oval dish with a doubled rim line, three round items standing on it (left one with an inner circle and cross, a knobbed upright one, a round one), short stand or drape below",
+   "divisions": {
+    "rim lines": 2,
+    "items on dish": 3
+   },
+   "colours": [
+    "black line",
+    "faint red wash"
+   ],
+   "touching": "held out at chest height by the standing figure of the middle register (right scene)",
+   "confidence": "low",
+   "why": "a rimmed offering dish or tray, a vessel rather than a carapace"
+  }
+ ],
+ "ring": [
+  {
+   "pdf": 15,
+   "f_key": "F15",
+   "register": 1,
+   "bbox": [
+    262,
+    99,
+    287,
+    130
+   ],
+   "crop": "crops/pdf15_ring_1.png",
+   "ring_shape": "oval",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 17,
+     "uncertain": 3
+    }
+   ],
+   "gaps": "right side (about y 108-125) shows no dots where the ring meets the main sign",
+   "centre": "faint inner sign of curved horizontal strokes",
+   "numeral_adjacent": "none",
+   "closed": false,
+   "note": "left affix of the first surviving glyph block in the damaged top glyph line"
+  },
+  {
+   "pdf": 15,
+   "f_key": "F15",
+   "register": 1,
+   "bbox": [
+    150,
+    215,
+    185,
+    250
+   ],
+   "crop": "crops/pdf15_ring_2.png",
+   "ring_shape": "other (arc)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 15,
+     "uncertain": 4
+    }
+   ],
+   "gaps": "open on the left and below",
+   "centre": "a solid black ball sits inside the lower part of the arc",
+   "numeral_adjacent": "none",
+   "closed": false,
+   "note": "headdress or head contour of the left figure, top register; probably a head outline, kept as doubtful"
+  },
+  {
+   "pdf": 15,
+   "f_key": "F15",
+   "register": 2,
+   "bbox": [
+    517,
+    635,
+    546,
+    664
+   ],
+   "crop": "crops/pdf15_ring_3.png",
+   "ring_shape": "circle",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 16,
+     "uncertain": 6
+    }
+   ],
+   "gaps": "left half of the dotted ring is blurred",
+   "centre": "solid dark grey-black disc",
+   "numeral_adjacent": "none",
+   "closed": true,
+   "note": "dots run in the band between the dark centre disc and an outer solid black-line circle; ornament at the head of the standing figure of the middle register (right scene)"
+  },
+  {
+   "pdf": 15,
+   "f_key": "F15",
+   "register": 3,
+   "bbox": [
+    276,
+    883,
+    365,
+    916
+   ],
+   "crop": "crops/pdf15_ring_4.png",
+   "ring_shape": "rounded rectangle (long oval)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 66,
+     "uncertain": 8
+    }
+   ],
+   "gaps": "none seen",
+   "centre": "small circle a little left of centre with a short mark below it, two short upright strokes at the top, a short paired horizontal stroke near each end",
+   "numeral_adjacent": "none; a solid-outlined lower element of the same block sits directly below",
+   "closed": true,
+   "note": "large dotted cartouche forming the upper half of a glyph block in the first glyph line of the bottom register; dots are about 2 px and closely spaced, so the count is an estimate"
+  },
+  {
+   "pdf": 15,
+   "f_key": "F15",
+   "register": 3,
+   "bbox": [
+    386,
+    934,
+    418,
+    962
+   ],
+   "crop": "crops/pdf15_ring_5.png",
+   "ring_shape": "rounded square",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 21,
+     "uncertain": 3
+    }
+   ],
+   "gaps": "open on the right where the dark main sign begins",
+   "centre": "three horizontal wavy strokes",
+   "numeral_adjacent": "none",
+   "closed": false,
+   "note": "left affix in the second glyph line, bottom register; same affix type as pdf14 ring_1"
+  },
+  {
+   "pdf": 15,
+   "f_key": "F15",
+   "register": 3,
+   "bbox": [
+    485,
+    881,
+    552,
+    911
+   ],
+   "crop": "crops/pdf15_ring_6.png",
+   "ring_shape": "rounded rectangle (long oval)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 55,
+     "uncertain": 8
+    }
+   ],
+   "gaps": "none seen",
+   "centre": "small circle on a short stem, short paired horizontal strokes at the left and at the right",
+   "numeral_adjacent": "none; solid lower element of the same block below",
+   "closed": true,
+   "note": "second instance of the same dotted cartouche as ring_4, first glyph line of the bottom register"
+  },
+  {
+   "pdf": 15,
+   "f_key": "F15",
+   "register": 3,
+   "bbox": [
+    557,
+    880,
+    582,
+    920
+   ],
+   "crop": "crops/pdf15_ring_9.png",
+   "ring_shape": "other (one side)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 11,
+     "uncertain": 3
+    }
+   ],
+   "gaps": "only the right edge is dotted; top and left edges are solid line",
+   "centre": "faint inner marks",
+   "numeral_adjacent": "none",
+   "closed": false,
+   "note": "block right of ring_6 with a dotted right edge (seen in tiles/z15_r6full.png)"
+  },
+  {
+   "pdf": 15,
+   "f_key": "F15",
+   "register": 3,
+   "bbox": [
+    404,
+    1138,
+    444,
+    1168
+   ],
+   "crop": "crops/pdf15_ring_7.png",
+   "ring_shape": "circle",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 12,
+     "uncertain": 4
+    }
+   ],
+   "gaps": "right side runs into a solid element",
+   "centre": "an upright stroke and red wash",
+   "numeral_adjacent": "none",
+   "closed": false,
+   "note": "round dotted-outlined object in front of the bottom register figure; faint"
+  }
+ ],
+ "zero": [],
+ "notes": "Three registers (rules near y 450 and 883). Headdress and head outlines of both bottom-register figures carry dotted arcs (x 250-525, y 1035-1085; crops/pdf15_ring_8.png); left out as head or hair contours. The upper serpent-like body in the top register right scene has a dotted midline, not a ring. No red lens signs."
+}

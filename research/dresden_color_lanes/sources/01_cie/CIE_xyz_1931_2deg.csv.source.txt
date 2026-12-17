@@ -1,0 +1,10 @@
+File: CIE_xyz_1931_2deg.csv (byte-identical to official CIE file; no header row; columns: wavelength nm, x_bar, y_bar, z_bar; CRLF line ends)
+Official URL: https://files.cie.co.at/Publications-datasets/CIE_xyz_1931_2deg.csv
+Title: Colour-matching functions of CIE 1931 standard colorimetric observer
+Author: CIE. Year: 2019. DOI: 10.25039/CIE.DS.xvudnb9b
+Origin: CIE 018:2019, Table 6 (ISO/CIE 11664-1:2019). Range 360-830 nm, step 1 nm. Licence CC BY-SA 4.0.
+Provenance: bytes from GitHub mirror https://raw.githubusercontent.com/wetadigital/physlight/HEAD/docs/tex/figures_src/data/cie/CIE_xyz_1931_2deg.csv
+  (second mirror https://raw.githubusercontent.com/nialljmiller/SED_Tools/HEAD/sed_tools/cie/CIE_xyz_1931_2deg.csv also identical)
+  verified against official sha256 fa663e3535a7e0763a745993a1f0a192eb0275ac46ad2d1befd7626841e713c1 in
+  https://files.cie.co.at/Publications-datasets/CIE_xyz_1931_2deg.csv_metadata.json ; identical.
+Official validation: row 120 = 479,0.104297900000,0.1334528000000,0.856619300000 ; sums [280245,106.865469489595,106.8569171011719,106.892251278636].

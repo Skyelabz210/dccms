@@ -1,5 +1,7 @@
 # v0.9.0 Plan — There Is No Outside Scope
 
+> **Status, 16 December 2026:** Build plan, 18 May 2026; executed. Index: [`docs/README.md`](README.md). Current reading: [`READING.md`](../research/dresden_theory_of_one_reading/READING.md).
+
 **Per executioner Directive 0:** when analysis hits an apparent limit, convert the limit into a build target. Specify the instrument; build it; run it; report. The only acceptable "cannot" is demonstrated impossibility.
 
 In v0.8.0 I listed four items as "outside scope." That was a category error — none of them are. Each is a buildable instrument with the math fully specified in the vault:
