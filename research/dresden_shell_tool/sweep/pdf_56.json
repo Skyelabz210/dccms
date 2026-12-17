@@ -1,0 +1,122 @@
+{
+ "pdf": 56,
+ "f_key": "F53",
+ "shell": [
+  {
+   "id": "pdf56_shell_1",
+   "crop": "crops/pdf56_shell_1.png",
+   "register": 1,
+   "bbox": [
+    255,
+    600,
+    415,
+    668
+   ],
+   "form": "Seat under the seated figure of the top picture: a horizontal bundle of black-and-white banded rolls, bound at its centre by a square tie whose face carries a dotted X and a tiny circle at the crossing; both ends finish in lobed scroll ends; the figure's feet rest on lobed scroll cushions above it.",
+   "divisions": {
+    "black bands per roll half": "3 on each side of the tie",
+    "dotted X lines on the tie": 2,
+    "lobed scroll ends": 2
+   },
+   "colours": [
+    "black line",
+    "solid black bands",
+    "pale/white"
+   ],
+   "touching": "seated figure on top; banded staff with dotted-X ties rises from it on the right",
+   "confidence": "low",
+   "why": "a bound bundle (binding scene: tie with crossed cords) used as a seat; not shell-shaped"
+  },
+  {
+   "id": "pdf56_shell_2",
+   "crop": "crops/pdf56_shell_2.png",
+   "register": 2,
+   "bbox": [
+    215,
+    945,
+    395,
+    1000
+   ],
+   "form": "Rectangular framed panel at the top of the bottom picture: left compartment three arched/peaked shapes over a row of about four rounded lumps, middle compartment vertical lines, right compartment a diagonal band with a scroll; a double cord hangs from its underside down to the neck of a seated, suspended figure.",
+   "divisions": {
+    "compartments": 3,
+    "arched shapes in left compartment": 3,
+    "rounded lumps": "4",
+    "vertical lines in middle": "2-3"
+   },
+   "colours": [
+    "black line",
+    "pale field"
+   ],
+   "touching": "cord to the suspended figure below",
+   "confidence": "low",
+   "why": "framed panel (listed as a framed picture), not a shell form"
+  }
+ ],
+ "ring": [
+  {
+   "id": "pdf56_ring_1",
+   "crop": "crops/pdf56_ring_1.png",
+   "register": 2,
+   "bbox": [
+    305,
+    879,
+    347,
+    926
+   ],
+   "ring_shape": "other (double C-shape, open to the right)",
+   "rings": 2,
+   "dots_per_ring": [
+    {
+     "ring": "outer arc",
+     "count": 12,
+     "uncertain": 3,
+     "gaps": "open on the right where it ends against the glyph"
+    },
+    {
+     "ring": "inner arc",
+     "count": 10,
+     "uncertain": 3,
+     "gaps": "open on the right"
+    }
+   ],
+   "centre": "empty pale band between the arcs and the solid-outlined glyph (rounded top element over a small curl circle and two leg strokes)",
+   "numeral_adjacent": "none immediately; a looser dotted strand runs outside on the left (about 10 dots, not counted as a ring)",
+   "closed": false,
+   "note": "same build as pdf54_ring_1"
+  },
+  {
+   "id": "pdf56_ring_2",
+   "crop": "crops/pdf56_ring_2.png",
+   "register": 2,
+   "bbox": [
+    92,
+    750,
+    112,
+    800
+   ],
+   "ring_shape": "other (narrow arch, open below)",
+   "rings": 2,
+   "dots_per_ring": [
+    {
+     "ring": "outer",
+     "count": 12,
+     "uncertain": 2,
+     "gaps": "open at the bottom"
+    },
+    {
+     "ring": "inner",
+     "count": 8,
+     "uncertain": 2,
+     "gaps": "open at the bottom and right"
+    }
+   ],
+   "centre": "narrow empty strip",
+   "numeral_adjacent": "none",
+   "closed": false,
+   "note": "doubtful: may be a double dotted strand forming the left element of the glyph rather than a border"
+  }
+ ],
+ "zero": [],
+ "notes": "One red rule at y~670 (register 1 above, 2 below). Red shell-shaped signs in the tables are zeros on an already-counted page, not listed. Top picture also has a banded staff wrapped with dotted-X ties beside the seated figure (x 370-410, y 380-600), same binding motif as the seat. Excluded: top heading glyphs with dotted vertical strands (x 100-170, y 135-185); top-right heading cartouche with two small solid rings at its lower corners (solid line, not dots)."
+}

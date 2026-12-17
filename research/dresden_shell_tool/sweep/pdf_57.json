@@ -1,0 +1,191 @@
+{
+ "pdf": 57,
+ "f_key": "F54",
+ "shell": [
+  {
+   "id": "pdf57_shell_1",
+   "crop": "crops/pdf57_shell_1.png",
+   "register": 2,
+   "bbox": [
+    389,
+    1100,
+    443,
+    1150
+   ],
+   "form": "Tilted rounded-square disc on the diagonal staff of the bottom picture: double outline (rim band), pale field, small open circle at the centre, a pair of short strokes at each of the four sides.",
+   "divisions": {
+    "rim outlines": 2,
+    "centre small ring": 1,
+    "side marks": "4 pairs (2+2+2+2 strokes)"
+   },
+   "colours": [
+    "black line",
+    "pale/white field"
+   ],
+   "touching": "diagonal white staff with knobbed ends crosses behind it; black panel on its left, pale notched panel on its right",
+   "confidence": "medium",
+   "why": "same divided disc as on PDF 55, again at a joint where a staff passes; reads as a made, joined object; no carapace outline"
+  },
+  {
+   "id": "pdf57_shell_2",
+   "crop": "crops/pdf57_shell_2.png",
+   "register": 2,
+   "bbox": [
+    351,
+    957,
+    532,
+    1012
+   ],
+   "form": "Rectangular framed panel at the top of the bottom picture, double outline, three compartments: left a circle crossed and bound by a double horizontal bar and a double vertical bar (a knot or tie), middle a diagonal band with a scroll and hatching, right three short hanging teeth over a jagged line.",
+   "divisions": {
+    "compartments": 3,
+    "bars through the knot circle": "2 double bars (horizontal and vertical)",
+    "hanging teeth": 3
+   },
+   "colours": [
+    "black line",
+    "pale field with faint red wash"
+   ],
+   "touching": "black panel and pale notched panel hang from it",
+   "confidence": "low",
+   "why": "framed panel (listed as a framed picture); the left compartment is a bound circle, a binding motif, not a shell"
+  },
+  {
+   "id": "pdf57_shell_3",
+   "crop": "crops/pdf57_shell_3.png",
+   "register": 2,
+   "bbox": [
+    452,
+    1012,
+    535,
+    1235
+   ],
+   "form": "Tall pale panel hanging under the right part of the frame: straight sides with rounded side knobs, a small oval glyph at the top, three small open circles in a row, a band between two dotted horizontal lines in the lower third, and four rounded lobes along the bottom edge.",
+   "divisions": {
+    "side knobs": "3 left + 3 right",
+    "small circles": 3,
+    "dotted cross-lines": 2,
+    "bottom lobes": 4
+   },
+   "colours": [
+    "black line",
+    "pale field with faint red wash",
+    "dotted black lines"
+   ],
+   "touching": "frame above; a thin tail curls out below; disc and staff to its left",
+   "confidence": "low",
+   "why": "a segmented, notched hanging body or hide; the two dotted lines mark a band like a tie; not shell-shaped"
+  },
+  {
+   "id": "pdf57_shell_4",
+   "crop": "crops/pdf57_shell_4.png",
+   "register": 2,
+   "bbox": [
+    345,
+    1012,
+    450,
+    1265
+   ],
+   "form": "Tall black panel with a white outline under the left part of the frame, crossed by a long white diagonal staff with knobbed ends; a thin white tail curls out at the bottom left.",
+   "divisions": {
+    "knobbed staff ends": 2,
+    "side knobs on the white outline": "3-4"
+   },
+   "colours": [
+    "solid black",
+    "white outline"
+   ],
+   "touching": "disc pdf57_shell_1 sits on the staff; frame above",
+   "confidence": "low",
+   "why": "part of the same hanging assembly as on PDF 55; not shell-shaped"
+  }
+ ],
+ "ring": [
+  {
+   "id": "pdf57_ring_1",
+   "crop": "crops/pdf57_ring_1.png",
+   "register": 1,
+   "bbox": [
+    377,
+    167,
+    401,
+    220
+   ],
+   "ring_shape": "other (double C-shape, open to the right)",
+   "rings": 2,
+   "dots_per_ring": [
+    {
+     "ring": "outer",
+     "count": 13,
+     "uncertain": 3,
+     "gaps": "open on the right against the face glyph"
+    },
+    {
+     "ring": "inner",
+     "count": 9,
+     "uncertain": 2,
+     "gaps": "open on the right"
+    }
+   ],
+   "centre": "empty strip; a solid-outlined face glyph sits to the right",
+   "numeral_adjacent": "below: black bar-dot numeral row starts (1 bar)",
+   "closed": false
+  },
+  {
+   "id": "pdf57_ring_2",
+   "crop": "crops/pdf57_ring_2.png",
+   "register": 1,
+   "bbox": [
+    532,
+    167,
+    574,
+    200
+   ],
+   "ring_shape": "other (dome, open below)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 13,
+     "uncertain": 2,
+     "gaps": "open along the bottom where a solid line of the glyph runs"
+    }
+   ],
+   "centre": "one small open ring (eye-like)",
+   "numeral_adjacent": "below: black numeral, 1 dot over 1 bar",
+   "closed": false
+  },
+  {
+   "id": "pdf57_ring_3",
+   "crop": "crops/pdf57_ring_3.png",
+   "register": 2,
+   "bbox": [
+    157,
+    757,
+    177,
+    803
+   ],
+   "ring_shape": "other (narrow double arch, open below)",
+   "rings": 2,
+   "dots_per_ring": [
+    {
+     "ring": "outer",
+     "count": 13,
+     "uncertain": 3,
+     "gaps": "open at the bottom"
+    },
+    {
+     "ring": "inner",
+     "count": 10,
+     "uncertain": 3,
+     "gaps": "open at the bottom"
+    }
+   ],
+   "centre": "narrow empty strip",
+   "numeral_adjacent": "none",
+   "closed": false,
+   "note": "same element as pdf56_ring_2"
+  }
+ ],
+ "zero": [],
+ "notes": "One red rule at y~672 (register 1 above, 2 below). Red shell-shaped signs on this already-counted page not listed. Also seen: a red-outlined cloud or scroll sign standing in a number column at (534-597,870-900), not lens-shaped (not a zero of the listed kind). Excluded: dotted lines inside glyphs and dotted strands beside them in the lower heading block."
+}

@@ -1,0 +1,158 @@
+{
+ "pdf": 55,
+ "f_key": "F52",
+ "shell": [
+  {
+   "id": "pdf55_shell_1",
+   "crop": "crops/pdf55_shell_1.png",
+   "register": 2,
+   "bbox": [
+    160,
+    1100,
+    213,
+    1150
+   ],
+   "form": "Rounded-square disc at the crossing point of the hanging structure in the bottom-left picture: thick outer outline with a second inner outline (a rim band), pale field; inside: one small open circle at the centre and short paired strokes at the four sides.",
+   "divisions": {
+    "rim outlines": 2,
+    "centre small ring": 1,
+    "side marks": "4 (top 2 strokes, right 2-3 strokes, bottom 2 strokes, left 1 small oval)",
+    "ring-joints around it": "4 small rings with centre dots, one at each corner, each ending one of four arms"
+   },
+   "colours": [
+    "black line",
+    "pale/white field"
+   ],
+   "touching": "four crossing arms (two upper, two lower, with knobbed or limb-like ends) joined to it through four small ring-joints; the black-and-white banded loop passes behind it",
+   "confidence": "medium",
+   "why": "a divided disc sitting at a joint where four arms are attached through ring-joints: reads as an assembled or bound object; no plates or carapace outline"
+  },
+  {
+   "id": "pdf55_shell_2",
+   "crop": "crops/pdf55_shell_2.png",
+   "register": 2,
+   "bbox": [
+    105,
+    970,
+    295,
+    1028
+   ],
+   "form": "Rectangular framed panel with a double outline, heading the hanging structure; three compartments: left a diagonal band with scroll curls above and triangular teeth below, middle four vertical lines, right an X of dotted lines linking four small circles at the corners and one at the centre.",
+   "divisions": {
+    "compartments": 3,
+    "vertical lines in middle compartment": 4,
+    "small circles in right compartment": 5,
+    "triangular teeth in left compartment": "3-4",
+    "scroll curls in left compartment": "3"
+   },
+   "colours": [
+    "black line",
+    "pale field"
+   ],
+   "touching": "the banded loop and the pale loop hang from its lower edge",
+   "confidence": "low",
+   "why": "a framed panel (listed as a framed picture), not a shell form"
+  },
+  {
+   "id": "pdf55_shell_3",
+   "crop": "crops/pdf55_shell_3.png",
+   "register": 2,
+   "bbox": [
+    97,
+    1030,
+    290,
+    1283
+   ],
+   "form": "Whole hanging structure under the panel: a tall pale loop (left) and a black-and-white banded loop (right) hang down and end in two curving tails; the disc of pdf55_shell_1 sits on them; four arms cross in an X through the disc, each arm with side knobs.",
+   "divisions": {
+    "bands in the banded loop": "5-6 alternating black/white lines across its width",
+    "arms": 4,
+    "side knobs on the left pale loop": "3-4",
+    "tails": 2
+   },
+   "colours": [
+    "black line",
+    "solid black bands",
+    "pale/white"
+   ],
+   "touching": "panel above; numeral columns to the right",
+   "confidence": "low",
+   "why": "an assembly of loops, disc and arms joined at ring-joints (fits 'object being made or joined'); nothing shell-shaped in the outline"
+  }
+ ],
+ "ring": [
+  {
+   "id": "pdf55_ring_1",
+   "crop": "crops/pdf55_ring_1.png",
+   "register": 2,
+   "bbox": [
+    123,
+    697,
+    200,
+    739
+   ],
+   "ring_shape": "oval",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 32,
+     "uncertain": 3,
+     "gaps": "none; fully closed; on the bottom edge a few dots touch in pairs",
+     "method": "eye count about 33-35; blob aid at a strict threshold finds 28 separate blobs, 3-4 of them merged pairs"
+    }
+   ],
+   "centre": "one bold black S-shaped double curl (scroll at each end), filling the oval",
+   "numeral_adjacent": "left: two black C-shaped hooks stacked (not bar-dot); below: a row of small black dots and tiny marks (about 5) under the oval",
+   "closed": true,
+   "note": "strongest dot-ring on this page; first glyph of the lower register heading"
+  },
+  {
+   "id": "pdf55_ring_2",
+   "crop": "crops/pdf55_ring_2.png",
+   "register": 2,
+   "bbox": [
+    94,
+    823,
+    145,
+    856
+   ],
+   "ring_shape": "other (stepped rounded rectangle, open below)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 18,
+     "uncertain": 4,
+     "gaps": "open along the bottom; plus two inner dotted vertical strands of about 6 dots each dividing it"
+    }
+   ],
+   "centre": "left compartment faint vertical lines; right compartment one small open circle",
+   "numeral_adjacent": "none",
+   "closed": false
+  },
+  {
+   "id": "pdf55_ring_3",
+   "crop": "crops/pdf55_ring_3.png",
+   "register": 2,
+   "bbox": [
+    208,
+    824,
+    242,
+    847
+   ],
+   "ring_shape": "other (dome, open below)",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 12,
+     "uncertain": 2,
+     "gaps": "open at the bottom where a solid line of the glyph below closes it"
+    }
+   ],
+   "centre": "small dark oval mark with a dot",
+   "numeral_adjacent": "none",
+   "closed": false
+  }
+ ],
+ "zero": [],
+ "notes": "One red rule at y~688 (register 1 above, 2 below). Red shell-shaped signs in the upper tables are zeros on an already-counted page, not listed. Excluded: the top heading glyph at (399-441,157-213) is a solid-line cartouche with a cross inside and only a dotted base line; open dotted strands beside glyphs in the lower heading block (x 525-570, y 705-760) and dotted arcs under eye-shaped glyphs."
+}

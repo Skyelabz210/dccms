@@ -17,6 +17,7 @@ repository is added there.
 |---|---|---|
 | Primary source | [`docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf`](docs/facsimile/) (78 pages) | in use |
 | Current reading | [`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md) | current, 16 Dec 2026 |
+| Codex pieces of his monograph; chain items and the sled as boundary operations | [`research/dresden_codex_pieces/`](research/dresden_codex_pieces/) | current, 16 Dec 2026 |
 | Earlier attempts, dated, with status | [`HISTORY.md`](HISTORY.md) | record |
 | Rust workspace (three crates) | `dresden_codex/`, `prime_hunt/`, `dccms_atlas/` | builds; 676 tests pass (16 Dec 2026) |
 | K-Elimination proof | [`formal/`](formal/) | Lean 4 and Coq sources |
@@ -76,6 +77,24 @@ A **state** is a pair: a red coefficient (mod 13) and a day sign (mod 20), so
 | 9 | The eclipse stations, read with the codex's own steps and dates, total 11,959 = 53 × 177 + 9 × 148 + 7 × 178, one day short of 11,960. | open (O2) | §4.4 |
 
 Open items O1–O10 are listed with their checks in §10 of `READING.md`.
+
+### The codex pieces of his monograph, and the chain items at register boundaries
+
+[`research/dresden_codex_pieces/`](research/dresden_codex_pieces/) (16 December 2026):
+
+- [`CODEX_PIECES.md`](research/dresden_codex_pieces/CODEX_PIECES.md): the codex parts of his
+  monograph *The Prime Family as Forced Role Structure* (§7, §10, §12, §14), each with a status.
+  The capacity rule gcd(30,030, A) leaves 73 on 365, 292 = 4 × 73 on 584 and 146 = 2 × 73 on
+  18,980 (checked); 6,586 = 37 × 178, with 178 the codex's eclipse step (checked); 819 and 11,959
+  also sit on 5n + 4 (checked), while the mock theta register placement stays open; the five-link
+  chain holds on F26–F28 only when joints are counted (open, holds in part).
+- [`CHAIN_BOUNDARIES.md`](research/dresden_codex_pieces/CHAIN_BOUNDARIES.md): every chain or
+  linked item from Test D, and the sled under the lifter on F27–F28, tested at its register
+  boundary. The F15 chain counts the step at the boundary where it ends (14). The F26–F28 staffs
+  count the lap of the page step, 65 = 5 + 20 × 3 (three bulges; five pieces with the joints);
+  F25 is one bulge short. The sled's 4 discs are the 4 carriers, 20 / gcd(20, 65), and it stands
+  only on carriers k = 2 and 3. The strands on PDF 5 and PDF 10 sit at the same boundary as F15's
+  chain but fit none of the fixed values; the bead strings and ornaments do not discriminate.
 
 ### Work from 16 December 2026 held outside this repository
 
@@ -235,6 +254,7 @@ dccms/
 ├── AGENTS.md
 ├── research/
 │   ├── dresden_theory_of_one_reading/   current reading (16 Dec 2026)
+│   ├── dresden_codex_pieces/    monograph codex pieces; chain boundaries (16 Dec 2026)
 │   ├── dresden_hcrm/            June 2026 research-control packet
 │   └── hcrm_app/                natal-chart UI prototype (floats; UI only)
 ├── docs/
