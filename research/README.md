@@ -23,6 +23,11 @@ research/
     REPORT.md                        results with chance levels, in exact integers
     data/                            every carved value with its source link; codex long numbers
     scripts/, checks/                the tests and their printed output
+  dresden_color_lanes/               color lanes and eclipse light, 16 Dec 2026
+    REPORT.md                        predictions (written first), verdict per color lane, eclipse-light model, page map
+    *.csv                            per-leaf, per-numeral and per-page tables
+    scripts/ checks/ data/           exact-integer and exact-fraction code, 20 checks, JSON results
+    sources/                         CIE tables, eclipse and pigment sources, each with its URL
   dresden_hcrm/                      research-control packet, 16 Jun 2026
     00_project_control/SESSION_INTEGRATION_REPORT_20260616.md
     01_dag/INVESTIGATION_DAG.md      gates G0–G6

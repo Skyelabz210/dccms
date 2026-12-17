@@ -1,0 +1,21 @@
+           [ 95.7237..., 109.3545...],
+           [ 97.6878...,  90.0062...],
+           [ 91.6035...,  71.6091...]])
+    """
+
+    xy = as_float_array(xy)
+
+    xp = array_namespace(xy)
+
+    x, y = xy[..., 0], xy[..., 1]
+    M = 0.0241 + 0.2562 * x - 0.7341 * y
+    M1 = (-1.3515 - 1.7703 * x + 5.9114 * y) / M
+    M2 = (0.0300 - 31.4424 * x + 30.0717 * y) / M
+
+    if M1_M2_rounding:
+        M1 = xp_round(M1, decimals=3, xp=xp)
+        M2 = xp_round(M2, decimals=3, xp=xp)
+
+    S0 = SDS_BASIS_FUNCTIONS_CIE_ILLUMINANT_D_SERIES["S0"]
+    S1 = SDS_BASIS_FUNCTIONS_CIE_ILLUMINANT_D_SERIES["S1"]
+    S2 = SDS_BASIS_FUNCTIONS_CIE_ILLUMINANT_D_SERIES["S2"]

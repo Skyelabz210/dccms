@@ -1,0 +1,20 @@
+# Emde, C. and Mayer, B. (2007). Simulation of solar radiation during a total eclipse: a challenge for radiative transfer. Atmos. Chem. Phys. 7, 2259 (2007; article page start from the ACP URL)
+# Fetched: https://acp.copernicus.org/articles/7/2259/2007/acp-7-2259-2007.pdf (Firecrawl PDF parser)
+# WARNING: these numbers are NOT a published table. They are values the PDF parser read off the plotted curves of Fig. 10 and Fig. 11 (3-D Monte Carlo simulation, centre of umbra, eclipse of 29 March 2006, Kastelorizo, surface albedo 0.06). Treat as approximate plot digitisation (about 2 significant figures). Model covers 300-500 nm only.
+# Columns: lambda_nm ; E_irradiance_mW_m2_nm (Fig.10 left, global irradiance in umbra) ; L_zenith_mW_m2_nm_sr (Fig.10 right, zenith radiance in umbra)
+lambda_nm,E_irradiance_mW_m2_nm,L_zenith_mW_m2_nm_sr
+300,0,0
+320,0.005,0.002
+340,0.03,0.008
+360,0.035,0.009
+380,0.035,0.008
+400,0.065,0.012
+420,0.07,0.011
+440,0.075,0.01
+460,0.075,0.01
+480,0.07,0.009
+500,0.065,0.008
+# Fig. 11 (ratio non-eclipse / eclipse), digitised by parser: lambda_nm, total_irradiance_ratio, diffuse_irradiance_ratio, zenith_radiance_ratio
+# 330,19300,8300,9500 | 340,17200,6600,7700 | 350,17000,5800,7000 | 360,17500,5400,6600 | 370,17800,5000,6200 | 380,18000,4700,5900 | 390,18300,4400,5600 | 400,18300,4100,5300 | 410,18500,3800,5000 | 420,18700,3500,4700 | 430,19000,3300,4500 | 440,19300,3100,4300 | 450,19700,2900,4100 | 460,20200,2700,3900 | 470,20700,2600,3700 | 480,21200,2500,3600 | 490,21800,2400,3400 | 500,23000,2300,3300
+# Text of the paper (reliable, verbatim): "the total irradiance is decreased by a factor of about 20 000 at 330 nm and by a factor of 23 000 at 500 nm. For total irradiance the ratio has a minimum at about 350 nm." "For diffuse irradiance the ratio decreases continuously from about 8500 at 330 nm to 2100 at 500 nm and for radiance from 9500 at 330 nm to 3700 at 500 nm."
+# (note the parser's digitised 500 nm values 2300 and 3300 differ from the text's 2100 and 3700; prefer the text.)

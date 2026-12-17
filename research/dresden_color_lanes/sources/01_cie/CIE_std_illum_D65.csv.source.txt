@@ -1,0 +1,12 @@
+File: CIE_std_illum_D65.csv (byte-identical to official CIE file; no header row; columns: wavelength nm, S_D65 relative SPD normalised 100 at 560 nm; CRLF line ends)
+Official URL: https://files.cie.co.at/Publications-datasets/CIE_std_illum_D65.csv
+Landing page: https://cie.co.at/datatable/cie-standard-illuminant-d65
+Title: CIE standard illuminant D65
+Author: CIE. Year: 2019 (metadata revision 2). DOI: 10.25039/CIE.DS.hjfjmt59
+Origin: ISO/CIE 11664-2:2022, Table B.1. Range 300-830 nm, step 1 nm. Licence CC BY-SA 4.0.
+Provenance: bytes from GitHub mirror https://raw.githubusercontent.com/jungtaekkim/nanophotonic-structures/HEAD/spectra/CIE_std_illum_D65.csv
+  (also identical: https://raw.githubusercontent.com/nialljmiller/SED_Tools/HEAD/sed_tools/cie/CIE_std_illum_D65.csv)
+  verified against official sha256 e76f210bffff3d552ef7113025da5f325d5dfec200dd4b878b1a2f3a507032cb in
+  https://files.cie.co.at/Publications-datasets/CIE_std_illum_D65.csv_metadata_v2.json ; identical.
+  (Two other mirrors had a different sha256 cbd596f1..., an older revision; not used.)
+Official validation: row 120 = 419,93.2372 ; sums [300015,40852.20400].

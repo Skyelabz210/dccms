@@ -1,0 +1,26 @@
+{
+ "daylight": {
+  "eclipse_table_sum_margin": 72,
+  "pages": 8,
+  "shuffles_at_or_above": 593,
+  "shuffles": 10000
+ },
+ "totality_zenith_11100K": {
+  "eclipse_table_sum_margin": -9,
+  "pages": 8,
+  "shuffles_at_or_above": 299,
+  "shuffles": 10000
+ },
+ "full_moon_bright": {
+  "eclipse_table_sum_margin": -65,
+  "pages": 8,
+  "shuffles_at_or_above": 85,
+  "shuffles": 10000
+ },
+ "scotopic_neutral": {
+  "eclipse_table_sum_margin": -167,
+  "pages": 8,
+  "shuffles_at_or_above": 122,
+  "shuffles": 10000
+ }
+}

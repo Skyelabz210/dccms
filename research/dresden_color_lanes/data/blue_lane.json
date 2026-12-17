@@ -1,0 +1,9 @@
+{
+ "calibration_left_column_dots_wdl": 80,
+ "calibration_photo": 57,
+ "B1": {
+  "clusters_tested": 192,
+  "own_register_matches": 66,
+  "expected_matches_x1000": 102904
+ }
+}
