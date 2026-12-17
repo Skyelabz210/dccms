@@ -28,6 +28,15 @@ research/
     *.csv                            per-leaf, per-numeral and per-page tables
     scripts/ checks/ data/           exact-integer and exact-fraction code, 20 checks, JSON results
     sources/                         CIE tables, eclipse and pigment sources, each with its URL
+  universal_transport_2026_11_13/    cross-repository synthesis, 13 Nov 2026
+    README.md                        session synthesis and navigation
+    CLAIM_LEDGER.md                  claim, evidence and status map
+    QUESTION_LEDGER.md               research questions, in priority order
+    MISSED_CONNECTIONS.md            structural links the session exposed
+    IMPLEMENTATION_AUDIT.md          audit of the code as it stood
+    FORMAL_SCOPE.md                  proof inventory
+    SOURCE_MANIFEST.md               pinned sources
+    experiments/, evidence/          verify_transport.py and its record; the shadow and GCD resolution
   dresden_hcrm/                      research-control packet, 16 Jun 2026
     00_project_control/SESSION_INTEGRATION_REPORT_20260616.md
     01_dag/INVESTIGATION_DAG.md      gates G0–G6

@@ -18,6 +18,7 @@ repository is added there.
 | Primary source | [`docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf`](docs/facsimile/) (78 pages) | in use |
 | Current reading | [`research/dresden_theory_of_one_reading/READING.md`](research/dresden_theory_of_one_reading/READING.md) | current, 16 Dec 2026 |
 | Codex pieces of his monograph; chain items and the sled as boundary operations | [`research/dresden_codex_pieces/`](research/dresden_codex_pieces/) | current, 16 Dec 2026 |
+| Cross-repository synthesis, 13 Nov 2026 | [`research/universal_transport_2026_11_13/`](research/universal_transport_2026_11_13/) | record, 13 Nov 2026 |
 | Earlier attempts, dated, with status | [`HISTORY.md`](HISTORY.md) | record |
 | Rust workspace (three crates) | `dresden_codex/`, `prime_hunt/`, `dccms_atlas/` | builds; 676 tests pass (16 Dec 2026) |
 | K-Elimination proof | [`formal/`](formal/) | Lean 4 and Coq sources |
