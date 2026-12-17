@@ -1,0 +1,13 @@
+{"pdf": 68, "f_key": "F64",
+ "shell": [
+  {"pdf": 68, "f_key": "F64", "register": 1, "bbox": [285, 930, 355, 995], "crop": "crops/pdf68_shell_1.png",
+   "form": "red-outlined coiled form standing in a number row: a curved body tapering to an upturned point on the left, swelling on the right into a spiral of about 1 to 1.5 turns; the upper and right outer edge carries small knobs; two short dotted strands hang below the coil, the right one ending in a larger red dot",
+   "divisions": {"spiral turns": "1-1.5", "knobs on outer rim": "3-5", "dots in hanging strands": "about 6 + 6, plus 1 larger end dot"},
+   "colours": "red line only, interior unpainted; strands red dots",
+   "touching": "stands in a number row among black bar-dot numerals (black dots to its left at x ~215-275, y ~945)",
+   "confidence": "low-medium",
+   "reason": "the knobbed outer rim around a spiral and the tapered end resemble a coiled (gastropod) shell drawn in red; it could also be a curl/scroll sign standing in a number position"}
+ ],
+ "ring": [],
+ "zero": [],
+ "notes": "Table page, no horizontal red rule (register 1). Day-sign columns are ordinary solid-line cartouches. Red lens-shaped zeros in the number rows are on the already-counted list and not listed. No dot-ringed icon found. The red coiled sign in the number row (also noted in the survey) is the only shell candidate."}

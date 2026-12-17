@@ -13,6 +13,16 @@ research/
     checks/                          exact-integer scripts and their printed output
     data/                            eclipse stations from his half-cycle audit; Lean declaration catalog
     scripts/                         table writers
+  dresden_codex_pieces/              16 Dec 2026
+    CODEX_PIECES.md                  the codex parts of his monograph, as registers, with status
+    CHAIN_BOUNDARIES.md              chain items and the F27-F28 sled tested at register boundaries
+    chain_items.csv                  one row per item
+    checks/                          exact-integer scripts and their printed output
+  dresden_monuments_registers/       monument number blocks in the codex's registers, 16 Dec 2026
+    PREREGISTRATION.md               predictions written before the scripts
+    REPORT.md                        results with chance levels, in exact integers
+    data/                            every carved value with its source link; codex long numbers
+    scripts/, checks/                the tests and their printed output
   dresden_color_lanes/               color lanes and eclipse light, 16 Dec 2026
     REPORT.md                        predictions (written first), verdict per color lane, eclipse-light model, page map
     *.csv                            per-leaf, per-numeral and per-page tables
@@ -35,6 +45,14 @@ WDL facsimile, **[check]** an exact-integer script in `checks/`,
 **[epigraphic]** a published codex value not re-read from the page, **[mine]**
 Claude's interpretation, never his rule. Summary and status per finding:
 [`../README.md`](../README.md#the-current-reading).
+
+## The monograph's codex pieces and the chain boundaries
+
+[`dresden_codex_pieces/`](dresden_codex_pieces/) holds the codex parts of his
+monograph *The Prime Family as Forced Role Structure*, each with a status
+(checked, open, superseded), and the test of the chain-link items, the F25–F28
+staffs and the F27–F28 sled as operations at register boundaries. Summary:
+[`../README.md`](../README.md#the-codex-pieces-of-his-monograph-and-the-chain-items-at-register-boundaries).
 
 ## The June 2026 packet
 

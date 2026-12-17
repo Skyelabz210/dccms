@@ -1,0 +1,26 @@
+{"pdf": 40, "f_key": "F37",
+ "shell": [
+  {"id": "pdf40_shell_1", "crop": "crops/pdf40_shell_1.png", "register": 3, "bbox": [127, 1235, 235, 1300],
+   "form": "Large rounded form with a flat top edge and a convex lower outline, directly under a seated figure; one curved inner line runs across it; short stub supports or feet below; a small framed box stands at its right. The figure holds a round disc with a face in it at chest height (x 200-233, y 1197-1227).",
+   "divisions": {"inner curved lines": 1, "supports below": "2-3"},
+   "colours": ["black line on bare ground; no paint visible"],
+   "touching": "seated figure on top; framed box at right; turquoise vertical band further right",
+   "confidence": "low", "why": "Faded; the rounded mass reads most easily as the figure's crossed legs or a bowl-like seat. No plates or rim bands."},
+  {"id": "pdf40_shell_2", "crop": "crops/pdf40_shell_2.png", "register": 3, "bbox": [494, 1240, 601, 1300],
+   "form": "Elongated flat oval lying horizontally under a faded seated figure; below it a horizontal band filled with short vertical strokes (a fringe or ribbed strip); at the right a vertical strip divided by horizontal rungs.",
+   "divisions": {"vertical strokes in lower band": "12-16", "rungs in right strip": "6-8"},
+   "colours": ["black line only"],
+   "touching": "faded figure above; red border at right",
+   "confidence": "low", "why": "The oval is most likely the figure's thigh on a fringed cushion; the ribbed band is the only plate-like feature and it is a straight strip, not a carapace."}
+ ],
+ "ring": [
+  {"id": "pdf40_ring_1", "crop": "crops/pdf40_ring_1.png", "register": 1, "bbox": [507, 102, 535, 146],
+   "ring_shape": "rounded square (glyph-block outline)", "rings": 1,
+   "dots_per_ring": [{"count": 15, "uncertain": 5, "gaps": "right side has no dots visible (open); top row about 6, left side about 7, bottom about 2"}],
+   "centre": "a glyph with a B-like body of two stacked loops and a vertical stroke; small marks at its right",
+   "numeral_adjacent": "none immediately adjacent; red numeral bars about 40 px below in the number row (y ~150-160)",
+   "closed": false,
+   "note": "Very worn, top-right text area of the leaf; dots are faint grey. Counts are approximate."}
+ ],
+ "zero": [],
+ "notes": "Registers: rules at y~462 and ~900. Not recorded (excluded by protocol): dotted head outlines on the figures in all three registers (dotted hair/skull lines); sky-band boxes with a dotted X inside (y 200-230 top register; x 361-431, y 1087-1120 bottom); turquoise vertical dotted strands. Middle register right: a very faded figure lying in turquoise water bands (x 447-607, y 740-887) - no shell or vessel visible in it. No red lens/eye signs on this page. Strips at x<60 and x>630 belong to neighbouring leaves and were not read."}
