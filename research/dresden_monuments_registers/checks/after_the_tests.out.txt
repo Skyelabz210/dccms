@@ -1,0 +1,46 @@
+====================================================================================================
+Checks run after the pre-registered tests (exploratory; not predicted in advance)
+====================================================================================================
+
+[E1] Moon age carried from the Coba Stela 1 creation record under each monument lunar rule
+     anchor: Coba St. 1 creation record, n = 0, moon age 23 (carved, Fuls 2007).
+     The anchor's fraction of a day is not carved, so a record agrees when its carved moon age is
+     the whole part of (23 + n) mod L, or one more. Chance for a random carved age: 2/30 = 1/15 per record.
+  Palenque, 2392 days in 81 months (Teeple via Fuls 2007)
+     COB_1_d2    n = 1,382,400  carried age 24 + 5/27  allowed [24, 25]  carved 25  agrees
+     PAL_TS_ecl  n = 1,412,848  carried age 25 + 70/81  allowed [25, 26]  carved 26  agrees
+     TIK_T6_5b   n =   720,000  carried age 1 + 38/81  allowed [1, 2]  carved 5  outside
+     agrees 2 of 3
+  149 months in 4400 days (Wikipedia, Maya calendar)
+     COB_1_d2    n = 1,382,400  carried age 25 + 102/149  allowed [25, 26]  carved 25  agrees
+     PAL_TS_ecl  n = 1,412,848  carried age 28 + 7/149  allowed [28, 29]  carved 26  outside
+     TIK_T6_5b   n =   720,000  carried age 17 + 94/149  allowed [17, 18]  carved 5  outside
+     agrees 1 of 3
+  Coba backward count, 29 1/2 days (Fuls 2007)
+     COB_1_d2    n = 1,382,400  carried age 23 + 1/2  allowed [23, 24]  carved 25  outside
+     PAL_TS_ecl  n = 1,412,848  carried age 27 + 1/2  allowed [27, 28]  carved 26  outside
+     TIK_T6_5b   n =   720,000  carried age 16 + 1/2  allowed [16, 17]  carved 5  outside
+     agrees 0 of 3
+
+[E2] The eclipse total: where 11,958, 11,959 and 11,960 differ
+  his corrected transcription (69 steps): 54 x 177 + 9 x 148 + 6 x 178 = 11,958
+    178-day steps at stations ['6', '14', '29', '37', '52', '60']
+  54 x 177 + 9 x 148 + 6 x 178 = 11,958  (69 steps, 405 months)
+  53 x 177 + 9 x 148 + 7 x 178 = 11,959  (69 steps, 405 months)
+  52 x 177 + 9 x 148 + 8 x 178 = 11,960  (69 steps, 405 months)
+  under the Palenque rule a six-month step is 4784/27 = 177 + 5/27 days; a five-month step is 11960/81 = 147 + 53/81 days
+  with every five-month step written 148, the Palenque total 11,960 leaves 8 days for the 178s among the sixty six-month steps
+
+[E3] The night lane closing with the Calendar Round: lcm(9, 18,980)
+  lcm(9, 18,980) = 170,820 = 2 * 2 * 3 * 3 * 5 * 13 * 73
+  Dresden Venus distance 9.9.16.0.0 (Fuls, Venus page): 1,366,560 = 8 x 170,820 + 0;  mod 7 = 6, mod 584 = 0, mod 819 = 468
+  Xultun Number A (MacLeod and Kinsman 2012): 1,195,740 = 7 x 170,820 + 0;  mod 7 = 0, mod 584 = 292, mod 819 = 0
+  lcm(260, 365, 584) = 37,960; 1,366,560 / 37,960 = 36; with the 9 lane, lcm(260, 365, 584, 9) = 341,640; 1,366,560 / that = 4
+  chance that a whole multiple of 37,960 is also 0 mod 9: 1/9
+
+[E4] The two Tortuguero G7 dates: what their spacing allows the night cycle to be
+  spacing 1,381,138 - 1,360,636 = 20,502 = 2 * 3 * 3 * 17 * 67
+  cycle lengths from 2 to 39 that let both carry the same night: [2, 3, 6, 9, 17, 18, 34]  (13 is not in the list)
+
+[E5] The 5 seam, rescored: among periods already 0 mod 260 (so already holding one 5)
+  chance of exactly one 5, given at least one: 4/5 per period; all six of six: (4/5)^6 = 4096/15625
