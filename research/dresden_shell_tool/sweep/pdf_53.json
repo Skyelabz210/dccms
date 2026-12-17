@@ -1,0 +1,107 @@
+{
+ "pdf": 53,
+ "f_key": "F50",
+ "shell": [
+  {
+   "id": "pdf53_shell_1",
+   "crop": "crops/pdf53_shell_1.png",
+   "register": 3,
+   "bbox": [
+    388,
+    1158,
+    462,
+    1228
+   ],
+   "form": "Round disc behind the reclining figure in the bottom picture: pale round centre, thin rim drawn as a line of small red dots or dashes, outer band split by radial black lines into wedge segments (feather-like fringe). A turquoise oblong with 3-4 dark spots lies over its upper-left part.",
+   "divisions": {
+    "outer radial segments visible": "8-12 (part hidden under the turquoise oblong and the figure)",
+    "rings": "1 pale centre + 1 red dotted rim + 1 segmented outer band"
+   },
+   "colours": [
+    "black line",
+    "red (dotted rim, wash on segments)",
+    "pale/white centre",
+    "turquoise oblong on top"
+   ],
+   "touching": "reclining figure's body and arm; turquoise spotted oblong overlaps it; segmented jaw form below-right",
+   "confidence": "low",
+   "why": "reads as a round shield or back ornament with a feather fringe; the radial divisions make it a divided disc, but no plates or carapace outline"
+  },
+  {
+   "id": "pdf53_shell_2",
+   "crop": "crops/pdf53_shell_2.png",
+   "register": 3,
+   "bbox": [
+    435,
+    1215,
+    535,
+    1280
+   ],
+   "form": "Long curved form under the reclining figure: a row of rounded lobes along its lower edge and two or three parallel curved bands sweeping up to the right; reads as a jaw or scaled body.",
+   "divisions": {
+    "rounded lobes in the lower row": "6-7",
+    "parallel curved bands": "2-3"
+   },
+   "colours": [
+    "black line",
+    "pale fill",
+    "faint red wash"
+   ],
+   "touching": "figure lies on/against it; round disc above-left",
+   "confidence": "low",
+   "why": "segmented and lobed like plates, but the outline is open and curved like a jaw or serpent body, not a shell"
+  }
+ ],
+ "ring": [
+  {
+   "id": "pdf53_ring_1",
+   "crop": "crops/pdf53_ring_1.png",
+   "register": 2,
+   "bbox": [
+    204,
+    760,
+    242,
+    790
+   ],
+   "ring_shape": "circle",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 15,
+     "uncertain": 3,
+     "gaps": "one gap at the top where a short vertical stroke from the upper part of the glyph enters"
+    }
+   ],
+   "centre": "small open circle (a tiny ring) with a short tick above it",
+   "numeral_adjacent": "left: black vertical bar with black dots in the column (bar-dot numeral, 1 bar + 2 dots read on the tile, black)",
+   "closed": false,
+   "note": "lower part of a glyph in the left table; upper part of the glyph is faint"
+  },
+  {
+   "id": "pdf53_ring_2",
+   "crop": "crops/pdf53_ring_2.png",
+   "register": 3,
+   "bbox": [
+    262,
+    1052,
+    298,
+    1080
+   ],
+   "ring_shape": "oval",
+   "rings": 1,
+   "dots_per_ring": [
+    {
+     "count": 18,
+     "uncertain": 2,
+     "gaps": "top edge merges with the solid line of the glyph's upper element"
+    }
+   ],
+   "centre": "small curl or ring mark",
+   "numeral_adjacent": "left: black numeral, 1 vertical bar + 2 dots",
+   "closed": true,
+   "note": "lower part of a glyph whose upper part is a crenellated solid-line element; same build as pdf53_ring_1"
+  }
+ ],
+ "zero": [],
+ "notes": "Registers taken from the red rules of the right column: 1 above y~580 (bottom of the top picture frame), 2 = 580-1012, 3 below y~1012. Red shell-shaped signs at y~920 (turquoise filled) and y~1250 are table zeros on an already-counted page, not listed. Top picture: seated figure has red ring spots with dark centres on the body (solid rings, not dot rings) and sits on a rectangular turquoise-framed bench (not shell-shaped). Excluded: glyph at (486-510,1045-1061) with rows of red dots inside an oval (dots fill, do not ring); glyphs with dotted inner arcs or dotted vertical strands at (527-550,590-630) and (210-240,593-613)."
+}

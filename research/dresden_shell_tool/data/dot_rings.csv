@@ -1,0 +1,57 @@
+pdf,f_key,register,bbox,shape,rings,dots,centre,numeral_before,closed,crop,source
+2,F2,2,"488,496,574,696","other (tall rounded arc hugging the right side of a seated figure, head to feet)",1,"over the head, left of the head ornament: 3 (±0); over the head, right of the head ornament, curving down: 6 (±1); right side, through abraded patch: 9 (±4); around the feet (two short rows and a short vertical run): 14 (±5)",a seated figure with large ear-flare and hands forward (not empty),"black bar-dot numeral above-left of the enclosure: 3 dots over 3 bars (x 367-440, y 465-495), part of the glyph text above the picture",False,,sweep reader
+4,F4,2,"388,505,422,560","other (tall rounded C shape, an affix to the left of a glyph)",2,"outer contour (top, left side, bottom): 28 (±5); inner C-curve: 11 (±2)",empty except one small dot near the top (eye-like),none touching; black bar-dot row about 20 px above (y 480-490) belongs to the text above,False,,sweep reader
+4,F4,1,"150,92,180,112",circle (round head of an affix whose lower half is solid line),1,ring: 16 (±3),one small faint circle,none,False,,sweep reader
+4,F4,2,"303,508,332,530",oval (upper-left element of a glyph),1,ring: 19 (±5),empty,none,False,,sweep reader
+14,F14,2,"435,516,465,540",rounded square,1,ring: 18 (±3),small sign of three or four horizontal wavy strokes,"none touching; the register's numeral row lies about 35 px below: 4 black dots over 1 black bar (x 434-501, y 580-602)",False,,sweep reader
+14,F14,2,"445,660,480,695",other (arc over a rounded cap),1,ring: 16 (±3),rounded cap with a horizontal band and short strokes,none,False,,sweep reader
+14,F14,3,"97,941,119,966",rounded square,1,ring: 14 (±2),faint rounded inner sign with a curve,"none touching; numeral row about 45 px below: 3 black dots (x 110-163, y ~1013)",False,,sweep reader
+14,F14,3,"577,943,613,962",other (arc),1,ring: 15 (±2),small oval sign with upright strokes and a red smudge,none,False,,sweep reader
+15,F15,1,"262,99,287,130",oval,1,ring: 17 (±3),faint inner sign of curved horizontal strokes,none,False,,sweep reader
+15,F15,1,"150,215,185,250",other (arc),1,ring: 15 (±4),a solid black ball sits inside the lower part of the arc,none,False,,sweep reader
+15,F15,2,"517,635,546,664",circle,1,ring: 16 (±6),solid dark grey-black disc,none,True,,sweep reader
+15,F15,3,"276,883,365,916",rounded rectangle (long oval),1,ring: 66 (±8),"small circle a little left of centre with a short mark below it, two short upright strokes at the top, a short paired horizontal stroke near each end",none; a solid-outlined lower element of the same block sits directly below,True,,sweep reader
+15,F15,3,"386,934,418,962",rounded square,1,ring: 21 (±3),three horizontal wavy strokes,none,False,,sweep reader
+15,F15,3,"485,881,552,911",rounded rectangle (long oval),1,ring: 55 (±8),"small circle on a short stem, short paired horizontal strokes at the left and at the right",none; solid lower element of the same block below,True,,sweep reader
+15,F15,3,"557,880,582,920",other (one side),1,ring: 11 (±3),faint inner marks,none,False,,sweep reader
+15,F15,3,"404,1138,444,1168",circle,1,ring: 12 (±4),an upright stroke and red wash,none,False,,sweep reader
+16,F16,3,"461,874,507,914",circle,1,ring: 28 (±4),"one small dark grey blob a little right of centre, otherwise empty",none,True,,sweep reader
+16,F16,3,"503,895,525,914",circle,1,ring: 13 (±3),one small dot,none,True,,sweep reader
+16,F16,3,"300,894,339,922",rounded square,1,ring: 24 (±4),"faint solid-line rounded square, empty inside",none,False,,sweep reader
+16,F16,3,"339,894,381,922",rounded square,1,ring: 25 (±4),"faint solid-line rounded square, empty inside",none,False,,sweep reader
+17,F17,2,"71,448,98,472",oval,1,ring: 19 (±2),inner sign of curved horizontal strokes,none,False,,sweep reader
+17,F17,1,"197,205,230,240",circle,1,ring: 16 (±5),one small black mark (eye-like) and short strokes,none,False,,sweep reader
+17,F17,3,"272,1035,314,1060",other (arc),1,ring: 14 (±2),inverted U-shaped solid element holding a small sign,none; a small circle with a centre dot stands at the left end,False,,sweep reader
+18,F18,,"440,960,490,990",,,not counted,small hollow dotted outline near a numeral,,,,first survey
+19,F19,,"505,580,580,625",,,not counted,glyph with a dotted rounded-rectangle outline,,,,first survey
+25,F25,1 (top text),"405,168,462,221",round,1,30-35 (25 sure),two facing crescents joined by a short double bar; otherwise empty,"9 (4 dots, 1 bar)",true,crops/ring_PDF25_cartouche_dots.png,Claude: integer detector vetted by eye
+26,F26,1 (top text),"393,219,466,268",rounded rectangle,1,"42-44 (native 40-44, 34 sure; his screenshot 42-46)",two facing crescents joined by a short double bar; otherwise empty,"7 (2 dots, 1 bar)",true,crops/ring_PDF26_cartouche_dots.png,Claude: integer detector vetted by eye
+27,F27,1 (top text),"538,160,602,213",rounded square,1,31-35 (31 sure),two facing crescents joined by a short double bar; otherwise empty,"11 (1 dot, 2 bars)",true,crops/ring_PDF27_cartouche_dots.png,Claude: integer detector vetted by eye
+27,F27,1,"537,158,602,213","rounded square / oval, slightly flattened and pulled in at the lower right",1,ring: 33 (±4),"two thin curved arcs with their convex sides facing each other, joined at mid-height by a short horizontal stroke (a ')-(' figure); otherwise empty","{'side': 'left', 'dots': 1, 'bars': 2, 'ink': 'black', 'note': 'the 2 bars stand vertical, the single dot sits left of them at mid-height (value 11)'}",True,,sweep reader
+27,F27,1,"215,606,250,645","other: open arch of dots following the top and left outline of a small oval glyph element, with a second straight column of dots parallel to it on the left",1,ring: 11 (±2); ring: None (±2),small upright oval with inner lines and a small curl,none,False,,sweep reader
+28,F28,1 (top text),"427,214,494,266",rounded rectangle,1,37-42 (37 sure),two facing crescents joined by a short double bar; otherwise empty,"6 (1 dot, 1 bar)",true,crops/ring_PDF28_cartouche_dots.png,Claude: integer detector vetted by eye
+28,F28,1,"426,213,494,267",rounded square (slightly wider than tall),1,ring: 42 (±2),"two curved arcs with their convex sides facing each other, joined at mid-height by a short double horizontal stroke (a ')=(' figure); otherwise empty","{'left': {'dots': 1, 'bars': 1, 'ink': 'black', 'note': 'dot then a vertical bar (value 6)'}, 'right': {'dots': 1, 'bars': 1, 'ink': 'black', 'note': 'dot then a vertical bar (value 6), followed by a glyph'}}",True,,sweep reader
+40,F37,1,"507,102,535,146",rounded square (glyph-block outline),1,ring: 15 (±5),a glyph with a B-like body of two stacked loops and a vertical stroke; small marks at its right,none immediately adjacent; red numeral bars about 40 px below in the number row (y ~150-160),False,,sweep reader
+41,F38,1,"468,40,512,72",oval,1,ring: 20 (±4),"two curled elements side by side (a scroll with a dark core at left, a ring-like eye at right)","directly below: three larger black dots with smaller dots between them (probably the glyph's own subfix row, not a numeral); a black vertical 3-dot numeral sits at right in the next row (x ~524, y 90-127)",True,,sweep reader
+42,F39,1,"96,248,118,273",circle,1,ring: 10 (±2),a solid-line curl (scroll),none,False,,sweep reader
+53,F50,2,"204,760,242,790",circle,1,ring: 15 (±3),small open circle (a tiny ring) with a short tick above it,"left: black vertical bar with black dots in the column (bar-dot numeral, 1 bar + 2 dots read on the tile, black)",False,,sweep reader
+53,F50,3,"262,1052,298,1080",oval,1,ring: 18 (±2),small curl or ring mark,"left: black numeral, 1 vertical bar + 2 dots",True,,sweep reader
+54,F51,1,"195,138,231,193","other (C-shape, open to the right)",2,outer: 20 (±3); inner: 14 (±3),"empty pale space between the inner C and the solid-outlined glyph to its right (head-like glyph with eye, lower element with vertical strokes)","above: faint, worn black numeral strokes (vertical bar and dots); below: the number column starts with one black dot",False,,sweep reader
+54,F51,2,"406,703,431,755","other (tall C-shape, open to the right)",1,ring: 15 (±3),faint narrow grey element like a comb or E-shape,none adjacent; bar-dot numerals start two rows below,False,,sweep reader
+54,F51,2,"88,692,112,704",other (arc over a small dark cap),1,ring: 10 (±4),small solid black cap on top of a small rounded element (first glyph of the lower heading row),none,False,,sweep reader
+55,F52,2,"123,697,200,739",oval,1,ring: 32 (±3),"one bold black S-shaped double curl (scroll at each end), filling the oval",left: two black C-shaped hooks stacked (not bar-dot); below: a row of small black dots and tiny marks (about 5) under the oval,True,,sweep reader
+55,F52,2,"94,823,145,856","other (stepped rounded rectangle, open below)",1,ring: 18 (±4),left compartment faint vertical lines; right compartment one small open circle,none,False,,sweep reader
+55,F52,2,"208,824,242,847","other (dome, open below)",1,ring: 12 (±2),small dark oval mark with a dot,none,False,,sweep reader
+56,F53,2,"305,879,347,926","other (double C-shape, open to the right)",2,outer arc: 12 (±3); inner arc: 10 (±3),empty pale band between the arcs and the solid-outlined glyph (rounded top element over a small curl circle and two leg strokes),"none immediately; a looser dotted strand runs outside on the left (about 10 dots, not counted as a ring)",False,,sweep reader
+56,F53,2,"92,750,112,800","other (narrow arch, open below)",2,outer: 12 (±2); inner: 8 (±2),narrow empty strip,none,False,,sweep reader
+57,F54,1,"377,167,401,220","other (double C-shape, open to the right)",2,outer: 13 (±3); inner: 9 (±2),empty strip; a solid-outlined face glyph sits to the right,below: black bar-dot numeral row starts (1 bar),False,,sweep reader
+57,F54,1,"532,167,574,200","other (dome, open below)",1,ring: 13 (±2),one small open ring (eye-like),"below: black numeral, 1 dot over 1 bar",False,,sweep reader
+57,F54,2,"157,757,177,803","other (narrow double arch, open below)",2,outer: 13 (±3); inner: 10 (±3),narrow empty strip,none,False,,sweep reader
+59,F56,,"95,895,160,940",,,not counted,dotted circle with an X,,,,first survey
+66,F62,1,"252,105,330,170",oval (around a rounded-square glyph),1,ring: 16 (±4),a glyph in a black solid-line rounded-square cartouche with faint curved inner marks (worn),none immediately adjacent; glyph blocks right and below,True,,sweep reader
+66,F62,1,"419,274,437,316",other (narrow U-loop on the left side of a glyph),1,ring: 20 (±3),empty (pale strip),none,False,,sweep reader
+66,F62,1,"503,272,518,316",other (narrow U-loop on the left side of a glyph),1,ring: 18 (±4),empty,none,False,,sweep reader
+66,F62,1,"228,1250,280,1297",rounded square (left half of a bottom-row glyph block),1,ring: 13 (±3),"an inner curved arc of about 7 dots, otherwise empty","a single black dot about 30 px above-left (x ~235, y ~1220) in the glyph row above; not clearly attached",False,,sweep reader
+67,F63,1,"190,276,210,318",other (narrow U-loop on the left side of a glyph),1,ring: 15 (±3),empty,none,False,,sweep reader
+67,F63,1,"293,278,316,320","other (narrow U-loop on the left side of a glyph, inner column hooks back up at the bottom)",1,ring: 20 (±3),empty,none,False,,sweep reader
+69,F65,2,"264,1203,420,1248",other (long low rectangle: platform under the feet of the middle bottom figure),1,"ring: top edge about 30 dashes/dots, bottom edge about 35 (±high (worn, partly dashes))",empty (pale),none,False,,sweep reader

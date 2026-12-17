@@ -1,0 +1,31 @@
+{"pdf": 67, "f_key": "F63",
+ "shell": [
+  {"pdf": 67, "f_key": "F63", "register": 1, "bbox": [534, 912, 602, 972], "crop": "crops/pdf67_shell_1.png",
+   "form": "red-outlined curled motif standing in a number row: a large open C-curve on the left with a small loop at its upper end, a rounded central hump with a pale (unpainted) interior, and on the right a rounded part with 2-3 small curls and a small circle",
+   "divisions": {"curls": "3-4", "small circles": 1},
+   "colours": "red line only, unfilled",
+   "touching": "stands in the right-hand column of a number row (black numerals left of it at x ~385-525, y ~915-930)",
+   "confidence": "low",
+   "reason": "spiral/curl motif that could be read as a coiled shell, but it reads equally as a scroll or creature-head motif; no plates or rim"}
+ ],
+ "ring": [
+  {"pdf": 67, "f_key": "F63", "register": 1, "bbox": [190, 276, 210, 318], "crop": "crops/pdf67_ring_1.png",
+   "ring_shape": "other (narrow U-loop on the left side of a glyph)", "rings": 1,
+   "dots_per_ring": [{"count": 15, "uncertain": 3, "note": "outer column about 7, inner column about 5, bottom about 3"}],
+   "centre": "empty",
+   "numeral_adjacent": "none",
+   "closed": false},
+  {"pdf": 67, "f_key": "F63", "register": 1, "bbox": [293, 278, 316, 320], "crop": "crops/pdf67_ring_2.png",
+   "ring_shape": "other (narrow U-loop on the left side of a glyph, inner column hooks back up at the bottom)", "rings": 1,
+   "dots_per_ring": [{"count": 20, "uncertain": 3, "note": "outer column about 7, bottom row about 4, inner column about 9 ending in a small upward hook"}],
+   "centre": "empty",
+   "numeral_adjacent": "none",
+   "closed": false}
+ ],
+ "zero": [],
+ "also_seen": [
+  {"kind": "solid red double-ring cartouche with number inside (not dotted)", "bbox": [80, 1095, 175, 1190], "number": "3 bars (15), black", "crest": "red curled crest on top"},
+  {"kind": "solid red double-ring cartouche with number inside (not dotted)", "bbox": [175, 1095, 270, 1190], "number": "2 dots over 3 bars (17), black", "crest": "red curled crest on top"},
+  {"kind": "solid red double-ring cartouche with number inside (not dotted)", "bbox": [270, 1095, 370, 1190], "number": "4 dots over 3 bars (19), black", "crest": "red curled crest on top"}
+ ],
+ "notes": "Table page, no pictures and no horizontal red rule (register 1). Red lens-shaped zeros in the number rows are on the already-counted list and not listed. No shell, carapace, seat or vessel. Two dotted U-loop glyph side elements in the top glyph block. The three red cartouches at the foot have SOLID double red rims, no dots; recorded under also_seen."}
