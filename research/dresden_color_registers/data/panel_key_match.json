@@ -1,0 +1,197 @@
+[
+ {
+  "picture": "F46 top",
+  "ground": "white",
+  "rgb": [
+   225,
+   217,
+   206
+  ],
+  "nearest": "white_pale",
+  "dist": 30,
+  "radius": 60,
+  "inside": true
+ },
+ {
+  "picture": "F46 middle",
+  "ground": "red",
+  "rgb": [
+   159,
+   113,
+   97
+  ],
+  "nearest": "orange_core",
+  "dist": 22,
+  "radius": 63,
+  "inside": true
+ },
+ {
+  "picture": "F46 bottom",
+  "ground": "red",
+  "rgb": [
+   153,
+   113,
+   96
+  ],
+  "nearest": "orange_core",
+  "dist": 19,
+  "radius": 63,
+  "inside": true
+ },
+ {
+  "picture": "F47 top",
+  "ground": "red",
+  "rgb": [
+   162,
+   111,
+   98
+  ],
+  "nearest": "orange_core",
+  "dist": 23,
+  "radius": 63,
+  "inside": true
+ },
+ {
+  "picture": "F47 middle",
+  "ground": "white",
+  "rgb": [
+   223,
+   207,
+   192
+  ],
+  "nearest": "white_pale",
+  "dist": 16,
+  "radius": 60,
+  "inside": true
+ },
+ {
+  "picture": "F47 bottom",
+  "ground": "blue",
+  "rgb": [
+   65,
+   91,
+   105
+  ],
+  "nearest": "turq_dark",
+  "dist": 20,
+  "radius": 32,
+  "inside": true
+ },
+ {
+  "picture": "F48 top",
+  "ground": "blue",
+  "rgb": [
+   75,
+   100,
+   116
+  ],
+  "nearest": "turq_dark",
+  "dist": 4,
+  "radius": 32,
+  "inside": true
+ },
+ {
+  "picture": "F48 middle",
+  "ground": "white",
+  "rgb": [
+   223,
+   205,
+   192
+  ],
+  "nearest": "white_pale",
+  "dist": 16,
+  "radius": 60,
+  "inside": true
+ },
+ {
+  "picture": "F48 bottom",
+  "ground": "red",
+  "rgb": [
+   136,
+   93,
+   85
+  ],
+  "nearest": "orange_core",
+  "dist": 15,
+  "radius": 63,
+  "inside": true
+ },
+ {
+  "picture": "F49 top",
+  "ground": "white",
+  "rgb": [
+   226,
+   213,
+   199
+  ],
+  "nearest": "white_pale",
+  "dist": 25,
+  "radius": 60,
+  "inside": true
+ },
+ {
+  "picture": "F49 middle",
+  "ground": "red",
+  "rgb": [
+   121,
+   76,
+   71
+  ],
+  "nearest": "maroon",
+  "dist": 19,
+  "radius": 32,
+  "inside": true
+ },
+ {
+  "picture": "F49 bottom",
+  "ground": "blue",
+  "rgb": [
+   71,
+   94,
+   106
+  ],
+  "nearest": "turq_dark",
+  "dist": 15,
+  "radius": 32,
+  "inside": true
+ },
+ {
+  "picture": "F50 top",
+  "ground": "blue",
+  "rgb": [
+   87,
+   116,
+   124
+  ],
+  "nearest": "turq_dark",
+  "dist": 18,
+  "radius": 32,
+  "inside": true
+ },
+ {
+  "picture": "F50 middle",
+  "ground": "white",
+  "rgb": [
+   221,
+   203,
+   189
+  ],
+  "nearest": "white_pale",
+  "dist": 12,
+  "radius": 60,
+  "inside": true
+ },
+ {
+  "picture": "F50 bottom",
+  "ground": "white",
+  "rgb": [
+   220,
+   205,
+   193
+  ],
+  "nearest": "white_pale",
+  "dist": 13,
+  "radius": 60,
+  "inside": true
+ }
+]

@@ -1,0 +1,571 @@
+{
+ "page": 69,
+ "legibility": "partly legible",
+ "auto_rules_confirmed": [
+  1879
+ ],
+ "auto_rules_rejected": [],
+ "rules_added": [
+  {
+   "y": 3385,
+   "x_from": 270,
+   "x_to": 1340,
+   "kind": "partial"
+  }
+ ],
+ "registers": [
+  {
+   "id": "1",
+   "y_top": 160,
+   "y_bottom": 1879,
+   "bounded_by": "page edge (top, fibre damage) / red rule y 1879",
+   "zones": [
+    "number_band",
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "1-01",
+     "x": 790,
+     "y": 265,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      10,
+      0
+     ],
+     "reason": "fibre damage; may be one or two bars, or not a numeral",
+     "note": "broken black bar fragments x 690-880 at y 255-275 in the damaged top strip"
+    },
+    {
+     "id": "1-02",
+     "x": 985,
+     "y": 258,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      4,
+      5
+     ],
+     "reason": "neighbouring marks lost",
+     "note": "three red discs x 940, 985, 1030 in the damaged top strip"
+    },
+    {
+     "id": "1-03",
+     "x": 1400,
+     "y": 240,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      1,
+      0
+     ],
+     "reason": "shape indeterminate; heavy damage",
+     "note": "single red smear x 1375-1430, y 230-250"
+    },
+    {
+     "id": "1-04",
+     "x": 920,
+     "y": 365,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      8
+     ],
+     "reason": "top disc flattened",
+     "note": "glyph block row 1; discs x 913 (y 325, 350, 375, 405), bar x 940"
+    },
+    {
+     "id": "1-05",
+     "x": 1025,
+     "y": 318,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      0
+     ],
+     "reason": "could be the glyph's own top elements rather than a coefficient",
+     "note": "three half-discs directly on top of the glyph at x 950-1090, y 335-420"
+    },
+    {
+     "id": "1-06",
+     "x": 400,
+     "y": 488,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      2,
+      4,
+      5,
+      0
+     ],
+     "reason": "may be paint flakes; area heavily worn",
+     "note": "scattered eroded marks x 390-410, y 445-530, left of glyph row 2"
+    },
+    {
+     "id": "1-07",
+     "x": 366,
+     "y": 778,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row under the glyph block"
+    },
+    {
+     "id": "1-08",
+     "x": 533,
+     "y": 777,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "1-09",
+     "x": 770,
+     "y": 770,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "1-10",
+     "x": 992,
+     "y": 762,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "1-11",
+     "x": 1210,
+     "y": 770,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "1-12",
+     "x": 1400,
+     "y": 765,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      6
+     ],
+     "reason": "second bar faint",
+     "note": "number row; disc x 1381, upper bar solid, lower bar (y ~790) flaked"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "bottom",
+     "hpos": "left",
+     "bbox": [
+      215,
+      945,
+      655,
+      1860
+     ],
+     "shape": "vertical band of turquoise drip-like strips (x ~250-275, ~330-400, ~525-575, ~600-645) and a dotted top edge, framing/behind the left standing figure; spans the middle and bottom thirds"
+    }
+   ],
+   "figure_animal": [
+    {
+     "figure_rel": "under",
+     "animal_facing": "right",
+     "form": "spotted head-and-neck shape with open jaws at its top, rising behind the head (x 480-600, y 1060-1260)",
+     "note": "headdress element of the left standing figure; animal-likeness uncertain"
+    },
+    {
+     "figure_rel": "beside",
+     "animal_facing": "right",
+     "form": "crouching limbed form with curled-ornament head, a large ring at its front and clawed lower limbs (x 1100-1300, y 1330-1800)",
+     "note": "right panel: the standing figure (x 1300-1550) holds a stick pointed at the form's head; the form may be a second human-like figure with an animal-like head"
+    }
+   ],
+   "chains": []
+  },
+  {
+   "id": "2",
+   "y_top": 1879,
+   "y_bottom": 3385,
+   "bounded_by": "red rule y 1879 / flaked partial red rule y ~3385 x 270..1340",
+   "zones": [
+    "number_band",
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "2-01",
+     "x": 340,
+     "y": 1950,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row directly under the red rule"
+    },
+    {
+     "id": "2-02",
+     "x": 548,
+     "y": 1945,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "2-03",
+     "x": 760,
+     "y": 1950,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "2-04",
+     "x": 985,
+     "y": 1945,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "2-05",
+     "x": 1218,
+     "y": 1950,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row; bars run together at their ends"
+    },
+    {
+     "id": "2-06",
+     "x": 1447,
+     "y": 1950,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "2-07",
+     "x": 425,
+     "y": 2165,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "glyph block row 2, between glyphs; discs x 425 (y 2135, 2165, 2195)"
+    },
+    {
+     "id": "2-08",
+     "x": 270,
+     "y": 2290,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      3,
+      8
+     ],
+     "reason": "top disc partly cut by the glyph above",
+     "note": "glyph block row 3, left edge; discs x 262 (y 2255, 2270, 2290, 2320), bar x 285"
+    },
+    {
+     "id": "2-09",
+     "x": 331,
+     "y": 2405,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row under the glyph block"
+    },
+    {
+     "id": "2-10",
+     "x": 537,
+     "y": 2400,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "2-11",
+     "x": 745,
+     "y": 2413,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row; single bar"
+    },
+    {
+     "id": "2-12",
+     "x": 985,
+     "y": 2401,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "2-13",
+     "x": 1227,
+     "y": 2416,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    },
+    {
+     "id": "2-14",
+     "x": 1422,
+     "y": 2405,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "bottom",
+     "hpos": "left",
+     "bbox": [
+      245,
+      3170,
+      690,
+      3365
+     ],
+     "shape": "patch under the left seated figure's spotted seat, partly flaked, with dark shapes inside"
+    }
+   ],
+   "figure_animal": [],
+   "chains": []
+  }
+ ],
+ "oval_columns": [],
+ "page_notes": "Two registers split by a strong full-width red rule at y ~1879 (x 175-1605). Register 1: damaged top strip (y 160-300) with fragmentary numerals; a glyph block of 3 rows (y 300-690, x 220-1560; left part of row 1 heavily worn); a number row (y 720-810) of 6 groups alternating black/red; three figures walking left in three panels separated by faint thin red vertical guide lines at x ~650 and ~1095 (y 900-1860). Register 2: number row of 6 groups alternating black/red (y 1900-1980); a glyph block of 3 rows (y 2000-2350) whose bracket-shaped prefixes with small rings at x ~440, ~885, ~1370 (y 2250-2340) and a dotted line at x ~665 are glyph parts, not numerals; a second number row (y 2380-2430); three figures (left seated on a large ring-spotted seat, middle seated on a dashed-outline platform holding a looped implement, right standing with a tall curved staff on a box decorated with black scrolls and dotted lines x 1090-1545, y 3230-3335); dots inside the box and on the seat are decoration, not counted. Red vertical bands along both edges (auto vrules x 176-223, x 1568-1604). Bottom red line only as flaked remnants at y ~3385.",
+ "inventory_check": {
+  "A": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "B": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "C": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "D": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "E": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "I": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "page": 1,
+ "legibility": "partly legible",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [
+  {"id": "1", "y_top": 363, "y_bottom": 3345, "bounded_by": "page edge (torn, diagonal top edge from about y 230 at right to y 650 at left) / page edge",
+   "zones": ["faded_marks", "number_band", "glyph_band", "number_band", "scene"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id":"1-01","x":505,"y":2142,"dots":0,"bars":2,"shell":false,"value":10,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[11,12,13,14,5],"reason":"two short red horizontal strokes stacked (y 2130 and 2153, x 450-560), worn; dots above could be lost, or the upper stroke may not be a bar","note":"faded middle zone; no rule survives, band assignment is relative to the only surviving pictures at the page foot"},
+    {"id":"1-02","x":888,"y":2150,"dots":1,"bars":0,"shell":false,"value":1,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[2,3,6],"reason":"single isolated red disc; neighbours could be lost to abrasion","note":"same row baseline as 1-01"},
+    {"id":"1-03","x":990,"y":2097,"dots":2,"bars":0,"shell":false,"value":2,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[7,12],"reason":"two red discs at y 2097 (x 958 and 1022); a faint dark horizontal stroke at y about 2132 below them may be a lost bar","note":"discs sit 50 px higher than 1-02"},
+    {"id":"1-04","x":495,"y":2855,"dots":0,"bars":1,"shell":false,"value":5,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[6,7,8,9],"reason":"thin black horizontal stroke x 440-555 on the numeral row; any dots above are lost; may also be part of a glyph outline","note":"uncertain whether a numeral"},
+    {"id":"1-05","x":752,"y":2845,"dots":2,"bars":1,"shell":false,"value":7,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[6],"reason":"left disc (x 707) is clear; right mark (x 812) is a smaller blob over the bar end","note":"bar x 675-830 y 2852-2862; clearest numeral on the page"},
+    {"id":"1-06","x":1160,"y":2840,"dots":0,"bars":1,"shell":false,"value":5,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[6,7,8,9,10],"reason":"long thin black horizontal stroke x 1065-1255 (190 px, longer than the red bar) on the numeral row; dots lost; could be two bars end to end or a glyph stroke","note":"uncertain whether a numeral"},
+    {"id":"1-07","x":1328,"y":2832,"dots":1,"bars":1,"shell":false,"value":6,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[7,8],"reason":"one red disc at x 1310 y 2810 sits left of the bar centre; a second disc may be lost; bar (x 1287-1370) fades at right","note":"worn"}
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []
+  }
+ ],
+ "oval_columns": [],
+ "page_notes": "Severely faded page with torn diagonal top edge. No red rules (auto none; a row-by-row red scan finds no rule). Upper two thirds (y 400-1750) hold scattered black stroke fragments (glyph-like dashes at top, a rounded outline about x 700-1000 y 950-1100) with no readable layout. A row of glyph-block outlines at y 2690-2800 sits above the numeral row at y 2810-2865; figures at the page foot (y 2950-3330): left a standing/seated figure x 560-820 with a rectangular frame x 330-500; right a larger figure x 980-1300 with a curved form and a row of short vertical strokes at y 3200-3270 (identity unclear, not counted as animal). A short dark stroke x 940-1000 y 2858 on the numeral row was not transcribed (too small to call). A dashed red vertical mark runs near the right margin at x 1535-1561, y 2660-2810. No turquoise, no ovals, no chains.",
+ "inventory_check": {
+  "A": {"verdict":"agrees","quote":"One broad pale field","pixels":"no rules; single page-edge-bounded zone"},
+  "B": {"verdict":"agrees","quote":"","pixels":"no turquoise; inventory mentions none"},
+  "C": {"verdict":"silent","quote":"","pixels":"no oval columns"},
+  "D": {"verdict":"silent","quote":"","pixels":"no chains"},
+  "E": {"verdict":"agrees","quote":"lower-edge contours may be animal-like, figures, or objects","pixels":"foot-of-page contours are figures plus an unclear curved form; no figure-animal case confirmed"},
+  "I": {"verdict":"differs","quote":"scattered faint dark and reddish marks","pixels":"the reddish marks include a row of numerals at y 2810-2865 (one clear red 1 bar + 2 dots) and red numeral fragments at y 2090-2160"},
+  "J": {"verdict":"silent","quote":"","pixels":"no oval columns"}
+ }
+}

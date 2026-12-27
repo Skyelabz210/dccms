@@ -1,0 +1,225 @@
+{
+ "page": 78,
+ "legibility": "legible",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [
+  {
+   "id": "1",
+   "y_top": 147,
+   "y_bottom": 3424,
+   "bounded_by": "page edge / page edge (no red horizontal rule on the page)",
+   "zones": [
+    "glyph_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "1-01",
+     "x": 680,
+     "y": 1930,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "mixed",
+     "orient": "upright",
+     "pos": "in_scene",
+     "beside_oval": false,
+     "possible": [
+      0
+     ],
+     "reason": "may be decoration of the painted column rather than a numeral",
+     "note": "black dot (x ~665, y ~1895) over an orange-red flat bar (x 610-750, y 1945-1975) on the turquoise column under the white bowl; a small rounded sign with interior strokes sits just below (x 640-770, y 2010-2100)"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "top",
+     "hpos": "center",
+     "bbox": [
+      340,
+      750,
+      1500,
+      985
+     ],
+     "shape": "horizontal rectangular band framed in turquoise with spots, divided into panels holding signs (orange rings, crossed bars, dot rosette)"
+    },
+    {
+     "vpos": "top",
+     "hpos": "left",
+     "bbox": [
+      340,
+      760,
+      540,
+      1200
+     ],
+     "shape": "scaled turquoise head-like block at the left end of the band, with a white curl"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "left",
+     "bbox": [
+      220,
+      1250,
+      610,
+      3265
+     ],
+     "shape": "tall spotted turquoise long-bodied form with branching side projections, head-like top with scaled turquoise and orange hanging element (y 1250-1510)"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "center",
+     "bbox": [
+      600,
+      990,
+      900,
+      1610
+     ],
+     "shape": "spotted turquoise long form hanging from the band, with side projections"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "right",
+     "bbox": [
+      1100,
+      990,
+      1510,
+      1800
+     ],
+     "shape": "spotted turquoise long form hanging from the band, with side projections, partly behind the upper figure"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "center",
+     "bbox": [
+      640,
+      1260,
+      1130,
+      1460
+     ],
+     "shape": "coiled turquoise long-bodied form forming the upper figure's headdress"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "center",
+     "bbox": [
+      600,
+      1830,
+      770,
+      2120
+     ],
+     "shape": "turquoise column under a white bowl, with dot rows and signs"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "center",
+     "bbox": [
+      800,
+      1430,
+      1300,
+      1760
+     ],
+     "shape": "figure details of the upper figure: face/ear patch, wrist band, cape trim and shoulder"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "left",
+     "bbox": [
+      480,
+      2460,
+      585,
+      2860
+     ],
+     "shape": "turquoise rods of the vertical implement held by the lower figure"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "center",
+     "bbox": [
+      580,
+      2600,
+      1180,
+      3200
+     ],
+     "shape": "figure details of the lower figure: sleeve, arm bands, chest, knee and ankle bands"
+    }
+   ],
+   "figure_animal": [
+    {
+     "figure_rel": "under",
+     "animal_facing": "left",
+     "form": "long-bodied, coiled (turquoise), head end at x ~640-710 y ~1350-1420",
+     "note": "upper figure (x ~760-1330, y ~1270-2250): the coiled form rests on its head as a headdress; the figure's own head has animal-like open jaws with teeth facing left, and its feet are clawed"
+    },
+    {
+     "figure_rel": "beside",
+     "animal_facing": "unclear",
+     "form": "long-bodied, spotted, with side projections (limb-like), hanging from the top band; dark and white blocks at its top end",
+     "note": "upper figure stands in front of the right hanging form (overlap at x ~1150-1330, y ~1600-1800)"
+    },
+    {
+     "figure_rel": "beside",
+     "animal_facing": "unclear",
+     "form": "long-bodied, spotted, with side projections, hanging from the top band",
+     "note": "upper figure's headdress and extended arm reach into the area of the left hanging form (x 600-900)"
+    },
+    {
+     "figure_rel": "under",
+     "animal_facing": "left",
+     "form": "winged, hooked beak, spotted body (x ~610-1060, y ~2190-2560)",
+     "note": "lower figure (x ~600-1320, y ~2190-3330): the winged form sits on its head/back as a headdress"
+    },
+    {
+     "figure_rel": "beside",
+     "animal_facing": "unclear",
+     "form": "tall long-bodied form, spotted, with branching side projections (left form x 220-610)",
+     "note": "the lower figure holds a vertical implement directly against the right edge of the left form"
+    }
+   ],
+   "chains": []
+  }
+ ],
+ "oval_columns": [],
+ "page_notes": "No red horizontal rule; one register. Glyph band of two rows y ~330-720 (x ~220-1250; right side worn away). Below it a large picture on a dark red painted field x ~200-1500, y ~750-3340 (white margins around it). If the top edge of the red field (y ~750) is counted as a boundary, the page splits into a glyph register (147-750) and a picture register (750-3424). Picture: a turquoise-framed panel band across the top (y 750-985) from which two spotted long forms hang; a tall spotted long form fills the left side (x 220-610) from y 1250 to 3265; an upper figure (y 1270-2250) with animal-like jaws and clawed feet reaches left toward a white bowl set on a turquoise column; a lower crouching figure (y 2190-3330) in black clothing with a winged hooked-beak form on its head holds a long diagonal white staff with a forked top (x 700-1160, y 2420-3240) and, with its extended arm, a vertical composite implement (x 470-585, y 2390-3130: blocks, rods, striped knob, disc, two hanging prongs); it is segmented but not made of repeated links, so it was not recorded as a chain. Auto vertical rule x 1132-1147 (y 986-1431) is an outline inside the right hanging form, not a rule. Dots inside glyph blocks and the rows of dark dots on the turquoise forms are decoration and were not counted. The single in-scene group (black dot over orange-red bar on the column) is uncertain; if it is decoration the register is scene_only. No oval columns.",
+ "inventory_check": {
+  "A": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "B": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "C": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "D": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "E": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "I": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "page": "r140/pg-67.jpg",
+ "gutter_left": 135,
+ "gutter_right": 1624,
+ "x0": 147,
+ "x1": 1612,
+ "y0": 160,
+ "y1": 3434,
+ "hrules": [],
+ "vrules": [
+  {
+   "x0": 1563,
+   "x1": 1599,
+   "run_px": 633,
+   "y_start": 2114,
+   "y_end": 2746
+  }
+ ],
+ "turq_components": [],
+ "turq_pixels": 0,
+ "red_pixels": 181467,
+ "page_pixels": 4801150
+}

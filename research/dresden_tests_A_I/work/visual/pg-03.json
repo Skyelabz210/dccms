@@ -1,0 +1,68 @@
+{
+ "page": 3,
+ "legibility": "partly legible",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [
+  {"y":1746,"x_from":140,"x_to":1560,"kind":"faded"},
+  {"y":1835,"x_from":140,"x_to":450,"kind":"partial"},
+  {"y":2658,"x_from":110,"x_to":1420,"kind":"faded"}
+ ],
+ "registers": [
+  {"id":"1","y_top":62,"y_bottom":1746,"bounded_by":"page edge / faded rule","zones":["glyph_band","number_band","scene"],
+   "number_only":false,"scene_only":false,
+   "groups":[
+    {"id":"1-01","x":797,"y":415,"dots":3,"bars":1,"shell":false,"value":8,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[9],"reason":"a small dark splinter at x 833 y 392 after the third disc may be a fourth disc","note":"discs x 726, 760, 794 (third bluish-grey); faint grey bar x 714-877 y 427-444"},
+    {"id":"1-02","x":885,"y":393,"dots":1,"bars":0,"shell":false,"value":1,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[5],"reason":"short red patch (x 866-906, y 387-399) is wider than a disc; could be a bar stub","note":"worn"},
+    {"id":"1-03","x":1250,"y":395,"dots":0,"bars":3,"shell":false,"value":15,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[16],"reason":"a black disc at x 1302 y 428 sits just below the bars, between this group and 1-07","note":"bars x 1153-1347 at y 377, 395, 412"},
+    {"id":"1-04","x":420,"y":520,"dots":0,"bars":2,"shell":false,"value":10,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[15,11],"reason":"a third curved red stroke (x 340-395, y 540-570) may be a deformed bar; a black disc at x 349 y 585 directly below may belong to the numeral or to the headdress of the figure below","note":"outlined red bars x 375-480 y 490-507 and x 342-450 y 515-537"},
+    {"id":"1-05","x":710,"y":476,"dots":4,"bars":0,"shell":false,"value":4,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[1,2,3],"reason":"first three marks (x 654, 687, 731) are faint grey rings that may be glyph detail; only x 766 is a solid disc","note":"row just under a long scrolled glyph outline"},
+    {"id":"1-06","x":850,"y":477,"dots":0,"bars":1,"shell":false,"value":5,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[6,7,8,9],"reason":"worn red bar x 797-906 y 465-490; discs above would fall in the area of 1-02 and are lost","note":"worn"},
+    {"id":"1-07","x":1180,"y":482,"dots":0,"bars":3,"shell":false,"value":15,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[16],"reason":"disc at x 1302 y 428 lies above-right of the stack, outside its width","note":"bars x 1090-1270 at y 460, 482, 500; top bar only right half"},
+    {"id":"1-08","x":1395,"y":500,"dots":3,"bars":2,"shell":false,"value":13,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 1360, 1398, 1442 y 470; bars x 1327-1450 y 502, 530; a red-and-black glyph-like element sits directly above (x 1337-1480, y 407-447), not counted"},
+    {"id":"1-09","x":1518,"y":1000,"dots":1,"bars":0,"shell":false,"value":1,"ink":"red","orient":"upright","pos":"in_scene","beside_oval":false,"possible":[5],"reason":"short thick red mark (33 x 21 px) could be a bar stub","note":"right of the glyph panel, near the red right border"},
+    {"id":"1-10","x":455,"y":1222,"dots":0,"bars":2,"shell":false,"value":10,"ink":"red","orient":"upright","pos":"in_scene","beside_oval":false,"possible":[13],"reason":"three red curl-like marks above (x 432, 484, 524; y 1184-1192) may be worn discs","note":"faint red strokes x 404-500 y 1225 and 1245, in the left part of the scene"},
+    {"id":"1-11","x":1167,"y":1300,"dots":2,"bars":2,"shell":false,"value":12,"ink":"black","orient":"upright","pos":"in_scene","beside_oval":false,"possible":[13,14],"reason":"discs at x 1200 and 1233 are hollow rings; small marks at x 1097 and 1170 may be further worn discs","note":"bars x 1080-1253 y 1298 and 1320, under the right glyph panel"},
+    {"id":"1-12","x":225,"y":1278,"dots":3,"bars":0,"shell":false,"value":3,"ink":"black","orient":"upright","pos":"in_scene","beside_oval":false,"possible":[1],"reason":"only the left disc (x 180) is dark; x 228 and 268 are grey and faint","note":"left part of the scene"}
+   ],
+   "turquoise":[],
+   "figure_animal":[],
+   "chains":[]
+  },
+  {"id":"2","y_top":1746,"y_bottom":1835,"bounded_by":"faded rule / partial rule x 140-450","zones":["scene_overlap"],
+   "number_only":false,"scene_only":true,
+   "groups":[],
+   "turquoise":[],
+   "figure_animal":[],
+   "chains":[]
+  },
+  {"id":"3","y_top":1835,"y_bottom":2658,"bounded_by":"partial rule x 140-450 / faded rule","zones":["faded_blank"],
+   "number_only":false,"scene_only":false,
+   "groups":[],
+   "turquoise":[],
+   "figure_animal":[],
+   "chains":[]
+  },
+  {"id":"4","y_top":2658,"y_bottom":3388,"bounded_by":"faded rule / page edge","zones":["faded_blank"],
+   "number_only":false,"scene_only":false,
+   "groups":[],
+   "turquoise":[],
+   "figure_animal":[],
+   "chains":[]
+  }
+ ],
+ "oval_columns":[
+  {"register":"3","x_center":170,"y_top":1950,"y_bottom":2630,"count":6,"at_left_margin":true,"y_centers":[1990,2080,2210,2340,2465,2590],"paired_ovals":0,"pair_detail":"none; outlines only, interiors blank or faded; top oval faint and offset right (x 185-295); left edges touch the dark gutter line"},
+  {"register":"4","x_center":165,"y_top":2845,"y_bottom":3300,"count":4,"at_left_margin":true,"y_centers":[2882,3010,3142,3262],"paired_ovals":0,"pair_detail":"none; outlines only, interiors blank"}
+ ],
+ "page_notes":"Upper part legible but faded under a pink wash; lower half (y 1840-3390) is blank except the left-margin oval columns. Rules: a faded red rule at y 1746 (clear x 140-1100, hidden behind the lower body of the right-hand figure, visible again x 1450-1560); a fainter partial red line at y 1835 only at x 140-450; the band between holds only the overlapping lower part of the right-hand figure and some scrolls (recorded as a thin register 2). Rule at y 2658. A thick dark-red vertical band runs along the right edge (x 1570-1620, y 900-3300), straddling the page edge at x 1596. Register 1: two faded glyph rows (y 150-450, tilted), number band (y 375-570), then a scene with a very large faint standing figure (x 560-1030, y 560-1740), smaller figures bottom left and bottom right, glyph blocks at x 360-560 y 900-1020 and a glyph panel x 1060-1470 y 880-1250, and a curled ornate form with a row of about 7 small rings (x 1110-1480, y 580-860; not counted as a chain or animal). A large red filled disc (about 45 px, x 1333-1380 y 1280-1320) right of group 1-11 is twice numeral-disc size; not transcribed. A stack of rounded segments at the upper left edge (x 125-265, y 960-1250) may be a damaged oval column; not counted. Black discs at (300,815) inside the left figure are ornaments. No turquoise.",
+ "inventory_check":{
+  "A":{"verdict":"differs","quote":"Rows of glyph-like marks above a heavily faded pictorial zone.","pixels":"rules at y 1746 (plus partial y 1835) and y 2658; below the pictorial zone the lower half is two blank registers holding only left-margin oval columns"},
+  "B":{"verdict":"silent","quote":"","pixels":"no turquoise"},
+  "C":{"verdict":"silent","quote":"","pixels":"left-margin oval columns of 6 and 4 outline ovals in the blank lower registers"},
+  "D":{"verdict":"silent","quote":"","pixels":"no chain; a beaded band of small rings in the curled form is not held as a chain"},
+  "E":{"verdict":"agrees","quote":"Indistinct figure-like contours and a curled form at upper right ... Possible serpent-like form","pixels":"curled ornate form at upper right confirmed; no figure-animal contact can be confirmed"},
+  "I":{"verdict":"silent","quote":"","pixels":"register 1 mixes numbers and pictures; the blank registers have neither"},
+  "J":{"verdict":"silent","quote":"","pixels":"no oval has a group beside or above"}
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "page": 25,
+ "legibility": "partly legible",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [
+  {
+   "id": "1",
+   "y_top": 97,
+   "y_bottom": 3407,
+   "bounded_by": "page edge / page edge (no red rules on the page)",
+   "zones": [
+    "glyph_band (y 260-700)",
+    "scene (y 700-1510)",
+    "glyph_band (y 1540-1660)",
+    "scene (y 1690-2330)",
+    "glyph_band (y 2360-2510)",
+    "scene (y 2540-3340)"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "1-01",
+     "x": 1010,
+     "y": 500,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "four dots in a vertical column x 995 y 454-550 beside a vertical bar x 1019-1037 y 433-563, between sign blocks of the top glyph band"
+    },
+    {
+     "id": "1-02",
+     "x": 1330,
+     "y": 495,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 1313 y 446 and 537, vertical bar x 1341-1357 y 425-563 (bar has faint cross-texture); in the top glyph band"
+    },
+    {
+     "id": "1-03",
+     "x": 503,
+     "y": 845,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "in_scene",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 433 (partly cut, irregular), 508, 568 y 830, bar x 418-588 y 860; above a short stack of two sign blocks (x 430-600 y 880-1080) at the left of the first picture zone, level with the standing figure's raised hand"
+    },
+    {
+     "id": "1-04",
+     "x": 478,
+     "y": 1122,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      8
+     ],
+     "reason": "fourth dot (x 538) is worn",
+     "note": "dots x 418-538 y 1110, bar x 400-555 y 1135 (left half faint); 20 px right of the second oval of the left column"
+    },
+    {
+     "id": "1-05",
+     "x": 868,
+     "y": 2945,
+     "dots": 4,
+     "bars": 3,
+     "shell": false,
+     "value": 19,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "in_scene",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 810-940 y 2905, bars x 785-950 y 2930, 2955, 2980; sits on top of the box-shaped object between the two lower figures"
+    }
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": [
+    {
+     "links": 2,
+     "possible": [
+      3,
+      4
+     ],
+     "held_by_figure": true,
+     "x": 610,
+     "y": 1160,
+     "note": "long staff held in the standing figure's left hand, running diagonally from x 715 y 830 to x 520 y 1495; counted as 2 bulbous hexagonal swellings with slots (y 1140-1230 and 1310-1400); a banded top section and a plain lower tip could count as further segments. It is a segmented staff, not a chain of separate links"
+    }
+   ]
+  }
+ ],
+ "oval_columns": [
+  {
+   "register": "1",
+   "x_center": 315,
+   "y_top": 975,
+   "y_bottom": 3290,
+   "count": 19,
+   "at_left_margin": true,
+   "y_centers": [
+    1025,
+    1120,
+    1245,
+    1365,
+    1482,
+    1602,
+    1715,
+    1827,
+    1952,
+    2065,
+    2187,
+    2312,
+    2435,
+    2562,
+    2692,
+    2822,
+    2955,
+    3092,
+    3240
+   ],
+   "paired_ovals": 1,
+   "pair_detail": "oval 2 (y 1120) has black 4 dots + 1 bar (1-04) directly to its right; no other oval has a group beside or above it",
+   "note": "ovals hold short interior bars and strokes; spacing about 120-135 px; two short side strokes at y 890-950 probably remain from a 20th oval at the top (not counted)"
+  }
+ ],
+ "page_notes": "No red rules anywhere (the page has almost no red pigment), so the page is one register; three glyph rows divide it into three picture zones. Top 97-260 is abraded. The left-margin oval column runs the full height of the three picture zones. Picture zone 1: a standing figure with a long open-jawed toothed snout as its own head (composite figure, no separate animal form) holds a segmented staff; to its right a smaller bent figure with curled projections and a large scroll form. Picture zone 2: a stand with plant-like curled forms, a small footed pot holding a spiked form, a figure with a curled snout-like profile, a tall rectangular object with a chevron-banded top. Picture zone 3: two figures facing inward around a box-shaped object topped by the 19 group; the right figure raises a fan-like object on a pole. A black L-shaped mark with five small dots (x 450-530, y 2900-3030) on the left figure's garment reads as a footprint-like motif, not a numeral. Faint reddish speckles at x 1440-1520 y 1050-1150 not counted. Dotted lines and bracket elements in the glyph rows are sign elements. No turquoise.",
+ "inventory_check": {
+  "A": {
+   "verdict": "differs",
+   "quote": "a narrow upper band of glyph-like blocks; a large central pictorial scene; a horizontal glyph-like row; a second pictorial register",
+   "pixels": "No red rules: by the rule definition the page is a single register; the inventory's bands are separated only by glyph rows."
+  },
+  "B": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "No turquoise."
+  },
+  "C": {
+   "verdict": "agrees",
+   "quote": "A vertical sequence of small, divided oval forms runs down the left side of the central and lower areas.",
+   "pixels": "One left-margin column of 19 ovals, x 250-380, y 975-3290."
+  },
+  "D": {
+   "verdict": "agrees",
+   "quote": "another hand appears to hold a long upright segmented implement",
+   "pixels": "One segmented staff held by the standing figure, 2 bulbous swellings (possible 3-4 segments)."
+  },
+  "E": {
+   "verdict": "differs",
+   "quote": "The prominent upper figure's long, tapering, open toothed snout gives it an animal-like head.",
+   "pixels": "The snouted head is the figure's own head (composite); no separate animal-like form touches or stands near a figure, so no figure-animal case is recorded."
+  },
+  "I": {
+   "verdict": "agrees",
+   "quote": "To the left of the upper scene is a clear dark horizontal bar with two round dots above it and a small irregular mark at its left.",
+   "pixels": "Numbers and pictures share the one register. The group the inventory describes is 3 dots (the left one irregular) + 1 bar."
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "1 of 19 ovals paired."
+  }
+ }
+}

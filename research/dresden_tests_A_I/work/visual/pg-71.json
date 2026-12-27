@@ -1,0 +1,474 @@
+{
+ "page": 71,
+ "legibility": "partly legible",
+ "auto_rules_confirmed": [
+  1852
+ ],
+ "auto_rules_rejected": [],
+ "rules_added": [
+  {
+   "y": 3365,
+   "x_from": 260,
+   "x_to": 1230,
+   "kind": "partial"
+  }
+ ],
+ "registers": [
+  {
+   "id": "1",
+   "y_top": 100,
+   "y_bottom": 1852,
+   "bounded_by": "page edge (top margin abraded) / rule",
+   "zones": [
+    "number_band",
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "1-01",
+     "x": 1000,
+     "y": 210,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "reason": "two faint red traces (x ~963 and ~1040) on the abraded top margin; rest of group lost",
+     "note": "further faint pink flecks at x ~485 and ~1365 (y ~200) are too faint to count"
+    },
+    {
+     "id": "1-02",
+     "x": 310,
+     "y": 715,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "four black dots in a row; clean plaster below, no bar seen"
+    },
+    {
+     "id": "1-03",
+     "x": 545,
+     "y": 725,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      6,
+      7,
+      8
+     ],
+     "reason": "left part of the bar (x ~447-520) is flaked; dots above may be lost",
+     "note": "bar x ~447-640"
+    },
+    {
+     "id": "1-04",
+     "x": 758,
+     "y": 718,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "1-05",
+     "x": 1015,
+     "y": 700,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      6,
+      7
+     ],
+     "reason": "the three dots (x ~935, ~990, ~1075, y ~670-680) are faint and partly flaked; bar left end also flaked",
+     "note": ""
+    },
+    {
+     "id": "1-06",
+     "x": 1237,
+     "y": 700,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      8
+     ],
+     "reason": "the second (lower) bar is lighter and partly smeared",
+     "note": ""
+    },
+    {
+     "id": "1-07",
+     "x": 1440,
+     "y": 715,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      8
+     ],
+     "reason": "dots at x ~1367 and ~1497 are widely spaced; a middle dot may be lost in the worn plaster",
+     "note": ""
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "middle",
+     "hpos": "left",
+     "bbox": [
+      290,
+      1025,
+      525,
+      1075
+     ],
+     "shape": "row of turquoise blobs just under the framed post structure at top left"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "left",
+     "bbox": [
+      220,
+      1140,
+      410,
+      1840
+     ],
+     "shape": "vertical turquoise area with wavy/blotched edges at the left of the red-bodied left figure, running down to the rule"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "right",
+     "bbox": [
+      1160,
+      1330,
+      1325,
+      1835
+     ],
+     "shape": "turquoise crook-shaped line: hook at top, vertical down the left side, short base along the rule, framing a small figure"
+    }
+   ],
+   "figure_animal": [],
+   "chains": []
+  },
+  {
+   "id": "2",
+   "y_top": 1852,
+   "y_bottom": 3365,
+   "bounded_by": "rule / partial rule x 260..1230 (flaked)",
+   "zones": [
+    "number_band",
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "2-01",
+     "x": 307,
+     "y": 1950,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-02",
+     "x": 528,
+     "y": 1945,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-03",
+     "x": 762,
+     "y": 1945,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-04",
+     "x": 998,
+     "y": 1935,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-05",
+     "x": 1236,
+     "y": 1935,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-06",
+     "x": 1442,
+     "y": 1940,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-07",
+     "x": 315,
+     "y": 2390,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row under the glyph band, above the pictures"
+    },
+    {
+     "id": "2-08",
+     "x": 523,
+     "y": 2395,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-09",
+     "x": 737,
+     "y": 2400,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-10",
+     "x": 998,
+     "y": 2385,
+     "dots": 2,
+     "bars": 2,
+     "shell": false,
+     "value": 12,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-11",
+     "x": 1227,
+     "y": 2405,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-12",
+     "x": 1455,
+     "y": 2395,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "bottom",
+     "hpos": "right",
+     "bbox": [
+      1095,
+      3150,
+      1515,
+      3365
+     ],
+     "shape": "turquoise fill of a box under the right figure (box top drawn as a black line at y ~3100 with small hooks below it), with rounded forms drawn inside; lower right lost"
+    }
+   ],
+   "figure_animal": [
+    {
+     "figure_rel": "above",
+     "animal_facing": "left",
+     "form": "large rounded head-like form with a dark-rimmed eye at its left end and a curled mouth line (x 640-960, y 3150-3330), under the kneeling central figure inside the tall rounded enclosure",
+     "note": "uncertain whether animal-like; no legs visible"
+    },
+    {
+     "figure_rel": "above",
+     "animal_facing": "unclear",
+     "form": "rounded forms with open jaw-like outlines inside the turquoise-filled box (x 1110-1500, y 3120-3330); the right figure stands on the box's top line",
+     "note": "shapes only; lower right of box lost"
+    }
+   ],
+   "chains": []
+  }
+ ],
+ "oval_columns": [],
+ "page_notes": "Two registers split by a full-width red rule at y ~1852 (x ~200-1600). Flaked red bottom rule at y ~3355-3390 (x ~260-1230; to the right the turquoise box and abraded plaster). Red vertical margin bands left (x ~150-205) and right (x ~1560-1600). Upper glyph block (y ~250-610) is abraded on its left half. Top margin traces of a number row at y ~200 (red only). Register 1: framed post structure top left (x 290-620, y 900-1000); red-bodied left figure; central figure with a tall spear-topped staff (x ~670-720, y ~900-1840); right figure with a staff (x ~1190-1250) and a small figure inside the turquoise crook. Staffs are not segmented into links. Register 2: central kneeling figure inside a tall rounded enclosure (x 760-1085, y 2560-3330) whose right band holds a vertical series of black-dot-and-curl motifs (decorative, not counted). Small open circles beside hollow vertical glyph prefixes in the glyph bands are sign elements, not counted.",
+ "inventory_check": {
+  "A": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "B": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "C": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "D": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "E": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "I": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  }
+ }
+}

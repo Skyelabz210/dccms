@@ -1,0 +1,12 @@
+pdf_page,f_page,picture,x0,y0,x1,y1,width_px,height_px,crop_file,source
+55,52,lower_left,80,965,305,1300,225,335,crops/eclipse_pictures/PDF55_F52_lower_left.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 55, native pixels"
+56,53,upper_mid,245,350,425,670,180,320,crops/eclipse_pictures/PDF56_F53_upper_mid.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 56, native pixels"
+56,53,lower_mid,210,935,405,1295,195,360,crops/eclipse_pictures/PDF56_F53_lower_mid.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 56, native pixels"
+57,54,lower_right,330,950,540,1270,210,320,crops/eclipse_pictures/PDF57_F54_lower_right.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 57, native pixels"
+58,55,upper_left,80,355,270,680,190,325,crops/eclipse_pictures/PDF58_F55_upper_left.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 58, native pixels"
+59,56,upper_left,145,355,365,660,220,305,crops/eclipse_pictures/PDF59_F56_upper_left.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 59, native pixels"
+59,56,lower_left,70,970,270,1305,200,335,crops/eclipse_pictures/PDF59_F56_lower_left.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 59, native pixels"
+60,57,upper_right,375,350,590,675,215,325,crops/eclipse_pictures/PDF60_F57_upper_right.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 60, native pixels"
+60,57,lower_mid,290,925,470,1295,180,370,crops/eclipse_pictures/PDF60_F57_lower_mid.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 60, native pixels"
+61,58,lower_left,190,985,375,1295,185,310,crops/eclipse_pictures/PDF61_F58_lower_left.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 61, native pixels"
+61,58,blue_panel,392,1145,602,1295,210,150,crops/eclipse_pictures/PDF61_F58_blue_panel.png,"WDL facsimile (docs/facsimile/Dresden_Codex_Facsimile_WDL_11621.pdf), PDF page 61, native pixels"

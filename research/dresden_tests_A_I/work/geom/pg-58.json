@@ -1,0 +1,74 @@
+{
+ "page": "r140/pg-58.jpg",
+ "gutter_left": 81,
+ "gutter_right": 1616,
+ "x0": 93,
+ "x1": 1604,
+ "y0": 170,
+ "y1": 3412,
+ "hrules": [
+  {
+   "y0": 1527,
+   "y1": 1538,
+   "y_mid": 1532,
+   "run_px": 658,
+   "run_of_width": "658/1511",
+   "x_start": 679,
+   "x_end": 1336
+  },
+  {
+   "y0": 1765,
+   "y1": 1808,
+   "y_mid": 1786,
+   "run_px": 1403,
+   "run_of_width": "1403/1511",
+   "x_start": 168,
+   "x_end": 1556
+  },
+  {
+   "y0": 3119,
+   "y1": 3132,
+   "y_mid": 3125,
+   "run_px": 688,
+   "run_of_width": "688/1511",
+   "x_start": 874,
+   "x_end": 1536
+  },
+  {
+   "y0": 3136,
+   "y1": 3139,
+   "y_mid": 3137,
+   "run_px": 532,
+   "run_of_width": "532/1511",
+   "x_start": 1061,
+   "x_end": 1591
+  }
+ ],
+ "vrules": [
+  {
+   "x0": 93,
+   "x1": 102,
+   "run_px": 863,
+   "y_start": 1553,
+   "y_end": 2415
+  },
+  {
+   "x0": 190,
+   "x1": 210,
+   "run_px": 712,
+   "y_start": 1255,
+   "y_end": 1966
+  },
+  {
+   "x0": 1544,
+   "x1": 1590,
+   "run_px": 1404,
+   "y_start": 1747,
+   "y_end": 3150
+  }
+ ],
+ "turq_components": [],
+ "turq_pixels": 0,
+ "red_pixels": 242638,
+ "page_pixels": 4903416
+}

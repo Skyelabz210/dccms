@@ -1,0 +1,269 @@
+{
+ "page": 26,
+ "legibility": "partly legible",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [
+  {
+   "id": "1",
+   "y_top": 88,
+   "y_bottom": 3391,
+   "bounded_by": "page edge / page edge (no red rules on the page)",
+   "zones": [
+    "glyph_band (y 290-700)",
+    "scene (y 700-1510)",
+    "glyph_band (y 1540-1660)",
+    "scene (y 1690-2330)",
+    "glyph_band (y 2360-2500)",
+    "scene (y 2520-3330)"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "1-01",
+     "x": 952,
+     "y": 625,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 935 y 595 and 660, vertical bar x 960-975 y 560-690; second row of the top glyph band, left of a dotted-outline sign block"
+    },
+    {
+     "id": "1-02",
+     "x": 1290,
+     "y": 625,
+     "dots": 1,
+     "bars": 3,
+     "shell": false,
+     "value": 16,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "worn dot x 1242 y 615, vertical bars x 1265-1285, 1295-1312, 1322-1345 y 560-700; second row of the top glyph band"
+    },
+    {
+     "id": "1-03",
+     "x": 465,
+     "y": 780,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 405, 465, 527 y 757, bars x 390-540 y 787 and 812 (upper bar has a pale break at x 480); about 45 px right of the oval at y 805 of the left column, above a stack of four sign blocks (x 380-550 y 820-960)"
+    },
+    {
+     "id": "1-04",
+     "x": 1007,
+     "y": 1605,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      8
+     ],
+     "reason": "a grey striated vertical stroke at x 960-985 y 1540-1660 just left of the dots may be a faint bar, but it reads as the right edge of the faint sign block beside it",
+     "note": "dots x 1007 y 1560, 1605, 1650 in the glyph row above picture zone 2"
+    },
+    {
+     "id": "1-05",
+     "x": 640,
+     "y": 2085,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "in_scene",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 625 y 2055 and 2110, vertical bar x 645-660 y 2045-2120; beside a small seated form in picture zone 2"
+    },
+    {
+     "id": "1-06",
+     "x": 597,
+     "y": 2422,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      null
+     ],
+     "reason": "two dots set close together (25 px apart) between two sign blocks; could be a sign element",
+     "note": "in the glyph row above picture zone 3"
+    },
+    {
+     "id": "1-07",
+     "x": 985,
+     "y": 2437,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      3,
+      null
+     ],
+     "reason": "the marks are small dashes rather than discs (y 2395, 2424, 2450, 2478); could be a dotted sign element",
+     "note": "between two sign blocks in the glyph row above picture zone 3"
+    },
+    {
+     "id": "1-08",
+     "x": 720,
+     "y": 2540,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "in_scene",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 660-780 y 2525, bar x 645-795 y 2550; at the top of picture zone 3, above two small sign blocks (x 640-800 y 2590-2690)"
+    }
+   ],
+   "turquoise": [],
+   "figure_animal": [
+    {
+     "figure_rel": "beside",
+     "animal_facing": "unclear",
+     "form": "four-legged, spotted body, limbs spread",
+     "note": "picture zone 1: form x 1160-1540 y 760-1150 lies against the back of the standing figure (whose own head is a long-snouted profile, composite, not counted separately); it overlaps the figure's fan-shaped back ornament"
+    },
+    {
+     "figure_rel": "beside",
+     "animal_facing": "up",
+     "form": "winged, beaked, feathered body with hanging clawed feet",
+     "note": "picture zone 3: form x 790-1060 y 2580-2960 at upper left of the large figure (x 1060-1520), which faces left toward it with an arm extended toward the hanging feet"
+    }
+   ],
+   "chains": [
+    {
+     "links": 5,
+     "possible": [
+      3,
+      6
+     ],
+     "held_by_figure": true,
+     "x": 575,
+     "y": 1200,
+     "note": "vertical linked implement held in the standing figure's hand at y 880-960, hanging to a crossbar end at y 1440-1470: three slotted rounded-rectangular links (y 990-1070, 1160-1250, 1340-1430) alternate with two narrow edge-on links (y 1070-1160, 1250-1340); counting only slotted links gives 3, adding the short end piece gives 6"
+    }
+   ]
+  }
+ ],
+ "oval_columns": [
+  {
+   "register": "1",
+   "x_center": 295,
+   "y_top": 165,
+   "y_bottom": 3295,
+   "count": 26,
+   "at_left_margin": true,
+   "y_centers": [
+    200,
+    300,
+    435,
+    560,
+    700,
+    805,
+    930,
+    1045,
+    1160,
+    1275,
+    1378,
+    1495,
+    1600,
+    1722,
+    1860,
+    1995,
+    2125,
+    2250,
+    2360,
+    2478,
+    2610,
+    2735,
+    2858,
+    2985,
+    3112,
+    3245
+   ],
+   "paired_ovals": 1,
+   "pair_detail": "oval at y 805 has black 3 dots + 2 bars (1-03) about 45 px to its right; no other oval has a group beside or above it",
+   "note": "the top 9 ovals (y 165-1200) survive only as right-half curved outlines and fragments in the abraded upper area (count of that part could be 8-10); the 17 ovals from y 1230 down are complete, many with a cross-shaped interior stroke pattern"
+  }
+ ],
+ "page_notes": "No red rules and almost no red pigment; the reddish tone is staining. One register with three glyph rows dividing three picture zones. Top area y 88-420 is abraded. Picture zone 1: standing figure with a long-snouted head, fan of bands behind the head, holding a linked implement; spotted four-legged form at its back. Picture zone 2: a two-part rounded object on a footed stand, a tall waisted stand, small stacked rounded forms, a seated figure with ray-like outline, a tall object with chevron-banded top at right. Four faint short parallel strokes at x 790-865 y 2048-2085 read as fingers of a hand, not counted as bars (if they were bars they would form a 4-bar group). Picture zone 3: a tall flared object with five flame-shaped tips and an open-jawed head attached at its right (head only, no figure contact), a hanging band with dot rows (ornament, not numerals), a winged form on a footed platform (x 570-820 y 3050-3310), a bird-shaped form and a large standing figure. Small dot pairs inside the top glyph band (x 670 y 605 and 680; x 490 and 548 y 690) and small open rings near the vessel at x 1000-1080 y 3060-3110 are treated as sign or picture elements. No turquoise.",
+ "inventory_check": {
+  "A": {
+   "verdict": "silent",
+   "quote": "three broad horizontal picture areas separated and accompanied by bands of compact glyph-like forms",
+   "pixels": "The inventory names no rules; there are none, so the page is one register."
+  },
+  "B": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "No turquoise."
+  },
+  "C": {
+   "verdict": "agrees",
+   "quote": "Repeated oval/leaf-shaped marks form a vertical column down the left side, beside the picture areas.",
+   "pixels": "One left-margin column of 26 ovals (9 partial at the top)."
+  },
+  "D": {
+   "verdict": "agrees",
+   "quote": "One arm is raised beside a vertical linked or segmented object",
+   "pixels": "Linked implement held by the figure: 5 links (3 slotted + 2 narrow), possible 3 or 6."
+  },
+  "E": {
+   "verdict": "differs",
+   "quote": "a small four-legged, long-tailed figure near the bottom",
+   "pixels": "No four-legged form found near the bottom of picture zone 3 (the bottom holds a winged form on a platform); the bird-shaped form beside the large figure is confirmed; a spotted four-legged form against the back of the upper standing figure is not mentioned by the inventory."
+  },
+  "I": {
+   "verdict": "agrees",
+   "quote": "Dot groups and horizontal bars occur near picture areas, along with other small marks.",
+   "pixels": "Numbers and pictures share the one register."
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "1 of 26 ovals paired."
+  }
+ }
+}

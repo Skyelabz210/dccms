@@ -1,0 +1,163 @@
+{
+ "IMG_2190": {
+  "rect": [
+   105,
+   2373,
+   155,
+   4830
+  ],
+  "streams": [
+   {
+    "x_pm": 800,
+    "y0_pm": 185,
+    "y1_pm": 225,
+    "height_pm": 40,
+    "segments": 2,
+    "median_segment_px": 75,
+    "median_gap_px": 7,
+    "median_width_px": 16,
+    "width_pm_of_leaf_w": 7,
+    "mean_rgb": [
+     88,
+     111,
+     118
+    ],
+    "px": 1575,
+    "bbox": [
+     1802,
+     866,
+     1830,
+     1055
+    ]
+   },
+   {
+    "x_pm": 716,
+    "y0_pm": 191,
+    "y1_pm": 249,
+    "height_pm": 57,
+    "segments": 3,
+    "median_segment_px": 36,
+    "median_gap_px": 52,
+    "median_width_px": 10,
+    "width_pm_of_leaf_w": 4,
+    "mean_rgb": [
+     83,
+     99,
+     105
+    ],
+    "px": 1485,
+    "bbox": [
+     1614,
+     896,
+     1638,
+     1167
+    ]
+   },
+   {
+    "x_pm": 699,
+    "y0_pm": 813,
+    "y1_pm": 855,
+    "height_pm": 41,
+    "segments": 4,
+    "median_segment_px": 29,
+    "median_gap_px": 2,
+    "median_width_px": 12,
+    "width_pm_of_leaf_w": 5,
+    "mean_rgb": [
+     98,
+     122,
+     122
+    ],
+    "px": 961,
+    "bbox": [
+     1573,
+     3805,
+     1602,
+     3999
+    ]
+   },
+   {
+    "x_pm": 693,
+    "y0_pm": 853,
+    "y1_pm": 910,
+    "height_pm": 56,
+    "segments": 3,
+    "median_segment_px": 26,
+    "median_gap_px": 28,
+    "median_width_px": 23,
+    "width_pm_of_leaf_w": 10,
+    "mean_rgb": [
+     103,
+     134,
+     138
+    ],
+    "px": 2933,
+    "bbox": [
+     1555,
+     3991,
+     1592,
+     4256
+    ]
+   }
+  ]
+ },
+ "IMG_2189": {
+  "rect": [
+   259,
+   2318,
+   206,
+   4889
+  ],
+  "streams": []
+ },
+ "IMG_2187_columns": [
+  {
+   "x_pm": 787,
+   "y0_pm": 324,
+   "y1_pm": 476,
+   "median_width_px": 100,
+   "width_pm_of_leaf_w": 48,
+   "dark_dots_150_3000px": 4,
+   "light_rgb": [
+    115,
+    150,
+    160
+   ],
+   "dark_rgb": [
+    74,
+    101,
+    113
+   ],
+   "bbox": [
+    1395,
+    1522,
+    1883,
+    2231
+   ]
+  },
+  {
+   "x_pm": 170,
+   "y0_pm": 421,
+   "y1_pm": 942,
+   "median_width_px": 145,
+   "width_pm_of_leaf_w": 69,
+   "dark_dots_150_3000px": 57,
+   "light_rgb": [
+    112,
+    149,
+    158
+   ],
+   "dark_rgb": [
+    76,
+    106,
+    118
+   ],
+   "bbox": [
+    112,
+    1974,
+    597,
+    4415
+   ]
+  }
+ ]
+}

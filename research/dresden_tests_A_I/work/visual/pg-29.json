@@ -1,0 +1,19 @@
+{
+ "page": 29,
+ "legibility": "faded/blank",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [],
+ "oval_columns": [],
+ "page_notes": "Registers = []: the surface (x 128-1619) is almost entirely abraded or washed out; no red horizontal rule survives as a continuous line (row scan for red runs >=250 px found none), no dot/bar numerals, no oval columns, no figure outlines. Top third (y 60-560) grey and soiled with flaking; an irregular band of flaked loss with grey exposed patches crosses y ~1750-2200. Faint traces recorded: (1) red smears aligned horizontally at y ~360-400, x ~975-1215 (three blobs; could be the remnant of a red bar or of a rule, not resolvable); (2) short red vertical marks at (497, 490-545) and (708, 550-585), and thin short red vertical strokes at x ~735, ~785 and ~865 near y 2020-2110 with a red wash at y ~2040-2060 (x 650-900); (3) a straight grey vertical stroke at x ~865-890, y ~340-540, continuing faintly at y ~760-930 (possible faded vertical guide line or crease); (4) a faint speckled red horizontal streak at y ~2715-2740, x ~860-1350 (not a clean rule); (5) red patches at x 1300-1380 y 650-710, x 1300-1360 y 815-855, x 1370-1500 y 1150-1300, x 340-390 y 1130-1240; (6) diffuse red staining all down the left margin x ~140-300 (possible remnant of a red border, not resolvable as a line). Isolated dark specks (e.g. a cluster at (1200,1278), (775,2690), (727,2793), (1110,3185)) are irregular and not dot/bar numerals. No turquoise.",
+ "inventory_check": {
+  "A": {"verdict": "agrees", "quote": "No clear register divisions, panels, or ruled compartments can be made out.", "pixels": "No continuous red rule; only fragmentary red smears (y ~375, x 975-1215; y ~2725, x 860-1350) and a faint grey vertical stroke at x ~870."},
+  "B": {"verdict": "silent", "quote": "", "pixels": "No turquoise (auto turq_pixels 0; none seen)."},
+  "C": {"verdict": "agrees", "quote": "No glyph-like sign or numeral is legible on the main leaf.", "pixels": "No oval columns."},
+  "D": {"verdict": "agrees", "quote": "No object is confidently identifiable.", "pixels": "No chains."},
+  "E": {"verdict": "agrees", "quote": "No animal is identifiable.", "pixels": "No figure or animal forms."},
+  "I": {"verdict": "agrees", "quote": "No scene or action is confidently visible.", "pixels": "No registers, numerals or pictures legible."},
+  "J": {"verdict": "silent", "quote": "", "pixels": "No oval columns, so no pairing."}
+ }
+}

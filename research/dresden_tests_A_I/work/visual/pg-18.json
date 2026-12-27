@@ -1,0 +1,100 @@
+{
+ "page": 18,
+ "legibility": "partly legible",
+ "auto_rules_confirmed": [1229, 2292],
+ "auto_rules_rejected": [],
+ "rules_added": [{"y": 3305, "x_from": 380, "x_to": 1630, "kind": "faded"}],
+ "registers": [
+  {"id": "1", "y_top": 80, "y_bottom": 1229, "bounded_by": "page edge (top abraded) / rule 1229",
+   "zones": ["glyph_band", "number_band", "scene"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id": "1-01", "x": 480, "y": 427, "dots": 2, "bars": 2, "shell": false, "value": 12, "ink": "black", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [11], "reason": "right dot clear (x 514-537, y 394-416); at the left dot position only a worn dark smear (x 385-410, y 395-410); bars faded at their left ends",
+     "note": "first of a row of six alternating black/red groups under the worn glyph row"},
+    {"id": "1-02", "x": 690, "y": 430, "dots": 2, "bars": 1, "shell": false, "value": 7, "ink": "red", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "red dots at x 612-630 and 740-765 over a red bar broken in the middle"},
+    {"id": "1-03", "x": 916, "y": 447, "dots": 2, "bars": 2, "shell": false, "value": 12, "ink": "black", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dots at x 838-858 and 963-988 over two bars x 826-1006"},
+    {"id": "1-04", "x": 1115, "y": 445, "dots": 1, "bars": 1, "shell": false, "value": 6, "ink": "red", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "red dot x 1121-1142 over a faded broken red bar x 1030-1198"},
+    {"id": "1-05", "x": 1317, "y": 448, "dots": 2, "bars": 1, "shell": false, "value": 7, "ink": "black", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [8, 9], "reason": "two dots crowded at the left end (x 1230-1300) of a bar x 1227-1408; a speck at x 1322 and the empty right half could be worn further dots",
+     "note": ""},
+    {"id": "1-06", "x": 1525, "y": 436, "dots": 2, "bars": 0, "shell": false, "value": 2, "ink": "red", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [7], "reason": "two faded red blobs (x 1480-1500 and 1535-1565, y 425-445); no bar visible beneath but every other group in the row has bars, so a bar may be lost; right edge of page dark/damaged",
+     "note": "last group of the row"}
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []},
+  {"id": "2", "y_top": 1229, "y_bottom": 2292, "bounded_by": "rule / rule",
+   "zones": ["glyph_band", "number_band", "scene"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id": "2-01", "x": 1230, "y": 1310, "dots": 3, "bars": 2, "shell": false, "value": 13, "ink": "black", "orient": "sideways",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "",
+     "note": "three dots in a column (x ~1205, y 1262/1307/1352) left of two vertical bars (x 1227-1260, y 1250-1372), prefixed to a glyph block in the first glyph row"},
+    {"id": "2-02", "x": 358, "y": 1575, "dots": 1, "bars": 3, "shell": false, "value": 16, "ink": "black", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dot x 338-361 over three bars x 280-437, y 1555-1622; row under the glyph band"},
+    {"id": "2-03", "x": 814, "y": 1580, "dots": 3, "bars": 1, "shell": false, "value": 8, "ink": "black", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dots x 732-891 over one bar x 721-907"},
+    {"id": "2-04", "x": 1303, "y": 1590, "dots": 4, "bars": 0, "shell": false, "value": 4, "ink": "black", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "four dots in a row x 1219-1388, y 1575-1606"}
+   ],
+   "turquoise": [],
+   "figure_animal": [
+    {"figure_rel": "under", "animal_facing": "left",
+     "form": "winged/feathered form with round ring eye and long open notched snout, fan-shaped feathered tail, black spots along its back edge; stands on the right figure's head and its body hangs down behind the figure (x 1270-1690, y 1660-1960)",
+     "note": "right-hand seated figure of register 2"}
+   ],
+   "chains": []},
+  {"id": "3", "y_top": 2292, "y_bottom": 3305, "bounded_by": "rule / faded red bottom border band (top edge ~y 3305)",
+   "zones": ["glyph_band", "number_band", "scene"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id": "3-01", "x": 1225, "y": 2465, "dots": 3, "bars": 2, "shell": false, "value": 13, "ink": "red", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "",
+     "note": "red dots x 1171-1282 over two red bars x 1166-1281, y 2456-2506, in a gap between glyph columns of the second glyph row"},
+    {"id": "3-02", "x": 1220, "y": 2562, "dots": 3, "bars": 2, "shell": false, "value": 13, "ink": "black", "orient": "upright",
+     "pos": "oval_column", "beside_oval": true, "possible": [8], "reason": "drawn in outline only: three small open rings (x ~1183/1218/1258, y ~2543) over two thin horizontal lines (y ~2565 and ~2582, x 1180-1262); the two lines could be the upper and lower edges of a single unfilled bar",
+     "note": "unfilled grey-black outline group directly under 3-01 and directly above the top oval of the column"},
+    {"id": "3-03", "x": 475, "y": 2602, "dots": 3, "bars": 2, "shell": false, "value": 13, "ink": "black", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "",
+     "note": "small faint dots x 431-520 over two thin bars x 410-540, y 2598-2627; first group of the number row, right of a single horizontal cartouche (x 285-400, y 2575-2660)"},
+    {"id": "3-04", "x": 613, "y": 2607, "dots": 3, "bars": 2, "shell": false, "value": 13, "ink": "red", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "red dots x 552-679 over two red bars x 549-677, y 2597-2646"},
+    {"id": "3-05", "x": 796, "y": 2625, "dots": 4, "bars": 0, "shell": false, "value": 4, "ink": "black", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "four dots x 712-881; the right three fainter"},
+    {"id": "3-06", "x": 1031, "y": 2630, "dots": 4, "bars": 0, "shell": false, "value": 4, "ink": "red", "orient": "upright",
+     "pos": "top_band", "beside_oval": true, "possible": [], "reason": "", "note": "four red dots x 954-1108, y 2615-2644; 42 px left of the top oval of the column, level with it"},
+    {"id": "3-07", "x": 1488, "y": 2644, "dots": 2, "bars": 2, "shell": false, "value": 12, "ink": "black", "orient": "sideways",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "",
+     "note": "two vertical bars (x 1453-1486, y 2599-2689) with two dots in a column to their right (x 1503-1523, y 2608-2678); right of a single horizontal cartouche (x 1300-1440, y 2595-2680)"},
+    {"id": "3-08", "x": 1576, "y": 2635, "dots": 1, "bars": 1, "shell": false, "value": 6, "ink": "red", "orient": "upright",
+     "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "red dot x 1574-1595 over red bar x 1530-1621, y 2610-2659; last group of the row, against the right border"}
+   ],
+   "turquoise": [],
+   "figure_animal": [
+    {"figure_rel": "beside", "animal_facing": "left",
+     "form": "small seated form with round dark-rimmed head, ring eye, radiating hair crest and segmented back, carried on the back of the middle figure (x 1030-1180, y 2790-3100)",
+     "note": "carried on the back; its face is profile-like, so it may be a small human-like being rather than an animal (uncertain)"}
+   ],
+   "chains": []}
+ ],
+ "oval_columns": [
+  {"register": "3", "x_center": 1203, "y_top": 2615, "y_bottom": 3305, "count": 4, "at_left_margin": false,
+   "y_centers": [2655, 2812, 2962, 3265], "paired_ovals": 1,
+   "pair_detail": "oval 1 has the outline group 3-02 directly above it and the red 4-dot group 3-06 directly to its left; ovals 2-4 have nothing beside them. Spacing (157, 150, then 303) shows a fifth oval at ~y 3113 is probably lost under an abraded white patch (x 1130-1300, y 3080-3200), so the column likely held 5"}
+ ],
+ "page_notes": "Three registers, each with a glyph band, a row of dot/bar groups under it, and three seated or kneeling figures facing left. Top of page abraded (register 1 glyph row y 280-370 mostly lost). Left edge of the painted surface is damaged (dark background visible x <220); red vertical border lines at left (x ~270-285) and right (x ~1635-1690) in registers 2-3; faded patchy red bottom border band y ~3300-3350. Not counted as numerals: decorative spots on the left figure's garment in register 1 (two triangles of three dots, x 600-750, y 1000-1045); a 'dot X dot' element above the object held by the middle figure of register 1 (x 830-915, y 755-775); clusters of dots and rings under glyph blocks (x 590-720 y 1490-1510; x 1520-1610 y 2555-2565); dot+scroll glyph prefixes. Head-only zoomorphic headdress elements not entered as figure-animal cases: register 2 left figure wears a toothed-jaw creature head on top of its head with a second toothed face behind its head (x 400-760, y 1630-2000); register 3 right figure wears a beaked head with feather fan (x 1340-1600, y 2750-2860) and has a round face-bearing disk behind it. Single horizontal cartouches (not columns) at the left and middle of register 3's number row. Position rule used: a group that is part of a horizontal row takes the row's band (beside_oval marked when level with an oval within one oval width); an isolated group next to an oval column is pos oval_column.",
+ "inventory_check": {
+  "A": {"verdict": "agrees", "quote": "Three pictorial registers interleaved with glyph-like dot/bar bands.", "pixels": "rules at 1229 and 2292 plus the faded bottom border give three registers, each with glyph band + dot/bar row + scene"},
+  "B": {"verdict": "silent", "quote": "", "pixels": "no turquoise"},
+  "C": {"verdict": "silent", "quote": "", "pixels": "one oval column (4 visible, likely 5) in register 3, right of centre"},
+  "D": {"verdict": "silent", "quote": "", "pixels": "no chains"},
+  "E": {"verdict": "differs", "quote": "a large animal-like form appears behind a middle-register figure", "pixels": "agrees for register 2 (form with ring eye, notched open snout and feathered back standing on the right figure's head and hanging behind it); pixels add a second, uncertain case in register 3: a small seated creature-like form carried on the middle figure's back"},
+  "I": {"verdict": "silent", "quote": "", "pixels": "no number-only or scene-only register"},
+  "J": {"verdict": "silent", "quote": "", "pixels": "1 of 4 visible ovals has groups directly beside/above it (the top oval)"}
+ }
+}

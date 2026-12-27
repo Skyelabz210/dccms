@@ -1,0 +1,19 @@
+{
+ "page": 31,
+ "legibility": "faded/blank",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [],
+ "oval_columns": [],
+ "page_notes": "Registers = []: the surface is faded and abraded; no continuous red rule, no dot/bar numerals, no oval columns, no figure outlines. Page surface spans about x 150-1620 (dark gutter/backing x ~1620-1700 is not page). The top-right corner is lost along a diagonal from about (1270,70) to (1640,370), showing dark backing; top band y 50-350 grey and soiled. Faint traces recorded: (1) a mottled red vertical band at x ~195-240 from y ~380 to ~2580, clearest at y 1550-2300 (possible remnant of a red left border line); red blotches at x 150-450, y 380-1250; (2) red blotches on the right at x 1420-1500, y 880-960 and 1040-1130, and x 1440-1480, y 1100-1160; (3) a thin dark curl at x 1190-1255, y 1480-1510 (possibly a fibre on the scan); (4) a wavy band of tiny dark specks at y ~2550-2630, x ~460-1100 (possible remnant of a black painted line, not resolvable); (5) a black blob at x 230-275, y 3030-3110 (hole/loss showing dark backing); (6) a pale vertical surface-layer step at x ~1170-1190, y ~2650-3200; (7) diffuse reddish-brown tint hugging the bottom loss edge at y ~3385-3420, x ~280-920 (follows the irregular edge; read as staining, not as a rule). No turquoise.",
+ "inventory_check": {
+  "A": {"verdict": "agrees", "quote": "No clear panel divisions, registers, or scene compartments can be made out", "pixels": "No continuous red rule; a possible red left border remnant at x ~195-240 and reddish tint along the bottom loss edge only."},
+  "B": {"verdict": "silent", "quote": "", "pixels": "No turquoise (auto turq_pixels 0; none seen)."},
+  "C": {"verdict": "agrees", "quote": "No glyph-like sign or numeral can be confidently isolated or transcribed.", "pixels": "No oval columns."},
+  "D": {"verdict": "agrees", "quote": "No object is identifiable.", "pixels": "No chains."},
+  "E": {"verdict": "agrees", "quote": "No animal is visually identifiable.", "pixels": "No figure or animal forms."},
+  "I": {"verdict": "agrees", "quote": "No scene or action is discernible in the supplied image.", "pixels": "No registers, numerals or pictures legible."},
+  "J": {"verdict": "silent", "quote": "", "pixels": "No oval columns, so no pairing."}
+ }
+}

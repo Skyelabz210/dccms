@@ -1,0 +1,76 @@
+{
+ "page": 11,
+ "legibility": "legible",
+ "auto_rules_confirmed": [1221, 2321],
+ "auto_rules_rejected": [],
+ "rules_added": [
+  {"y": 128, "x_from": 1198, "x_to": 1522, "kind": "partial"},
+  {"y": 3385, "x_from": 210, "x_to": 1500, "kind": "partial"}
+ ],
+ "registers": [
+  {"id": "1", "y_top": 128, "y_bottom": 1221,
+   "bounded_by": "top: partial rule x 1198..1522 at y 128 (red top border trace; upper-left of the page abraded, paper edge near y 90); bottom: rule y 1221",
+   "zones": ["glyph_band", "number_band", "scene"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id": "1-01", "x": 890, "y": 350, "dots": 3, "bars": 0, "shell": false, "value": 3, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "column of three dots (y 300, 353, 393) between glyph blocks of the lower glyph row; lowest dot speckled"},
+    {"id": "1-02", "x": 300, "y": 470, "dots": 2, "bars": 1, "shell": false, "value": 7, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [6, 8, 9], "reason": "group lies in the abraded upper-left area: the bar (x 202..396, y 477..496) is broken into three pieces, one dot survives at x 230, y 445 and a small dot fragment at x 292, y 456; further dots to the right (x 330..390) may be lost and the fragment may not be a dot", "note": "first group of the number row"},
+    {"id": "1-03", "x": 505, "y": 481, "dots": 0, "bars": 1, "shell": false, "value": 5, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "x 419..590; clean surface above"},
+    {"id": "1-04", "x": 750, "y": 485, "dots": 2, "bars": 2, "shell": false, "value": 12, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dots far apart at the bar ends (x 682, 824)"},
+    {"id": "1-05", "x": 960, "y": 498, "dots": 4, "bars": 0, "shell": false, "value": 4, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "1-06", "x": 1165, "y": 492, "dots": 3, "bars": 1, "shell": false, "value": 8, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "1-07", "x": 1400, "y": 492, "dots": 1, "bars": 2, "shell": false, "value": 11, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [12], "reason": "one clear dot at x 1325, y 465; a faint red speck at x 1477, y 463 could be a second dot at the other bar end; both bars (x 1313..1490) are flaked", "note": ""}
+   ],
+   "turquoise": [
+    {"vpos": "bottom", "hpos": "right", "bbox": [1085, 545, 1520, 1210], "shape": "large rectangular blue-green background panel filling the right picture cell behind the right seated figure (spans the middle and bottom thirds of the register)"}
+   ],
+   "figure_animal": [],
+   "chains": []
+  },
+  {"id": "2", "y_top": 1221, "y_bottom": 2321, "bounded_by": "rule y 1221 / rule y 2321 (tilted: y 2328 at left, y 2298 at right)",
+   "zones": ["glyph_band", "number_band", "scene (left two thirds)", "right block: glyph column over a 2x2 number table"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id": "2-01", "x": 293, "y": 1570, "dots": 4, "bars": 1, "shell": false, "value": 9, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "2-02", "x": 540, "y": 1555, "dots": 2, "bars": 2, "shell": false, "value": 12, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [11], "reason": "the right dot (x 610, y 1522) is clear; the left 'dot' (x 460, y 1535) is only a faint red outline, and the left halves of both bars (x 445..520) are faded", "note": "bars y 1545..1562 and 1570..1587; a red branching drawn form (not a numeral) lies just below at x 535..620, y 1605..1650"},
+    {"id": "2-03", "x": 781, "y": 1535, "dots": 4, "bars": 1, "shell": false, "value": 9, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "2-04", "x": 998, "y": 1522, "dots": 3, "bars": 1, "shell": false, "value": 8, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dots far apart (x 917, 998, 1077)"},
+    {"id": "2-05", "x": 1360, "y": 1737, "dots": 3, "bars": 0, "shell": false, "value": 3, "ink": "black", "orient": "sideways", "pos": "table", "beside_oval": false, "possible": [], "reason": "", "note": "column of three dots (y 1690, 1737, 1783) between two glyph blocks of the right-hand glyph column (picture-less zone x 1120..1530)"},
+    {"id": "2-06", "x": 1230, "y": 1933, "dots": 0, "bars": 1, "shell": false, "value": 5, "ink": "red", "orient": "upright", "pos": "table", "beside_oval": false, "possible": [], "reason": "", "note": "2x2 number table under the right glyph column: top-left cell"},
+    {"id": "2-07", "x": 1428, "y": 1925, "dots": 3, "bars": 1, "shell": false, "value": 8, "ink": "red", "orient": "upright", "pos": "table", "beside_oval": false, "possible": [], "reason": "", "note": "table top-right cell"},
+    {"id": "2-08", "x": 1235, "y": 2102, "dots": 0, "bars": 2, "shell": false, "value": 10, "ink": "black", "orient": "upright", "pos": "table", "beside_oval": false, "possible": [], "reason": "", "note": "table bottom-left cell"},
+    {"id": "2-09", "x": 1442, "y": 2108, "dots": 0, "bars": 3, "shell": false, "value": 15, "ink": "black", "orient": "upright", "pos": "table", "beside_oval": false, "possible": [], "reason": "", "note": "table bottom-right cell"}
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []
+  },
+  {"id": "3", "y_top": 2321, "y_bottom": 3385, "bounded_by": "rule y 2321 / partial bottom border rule y 3385 (dark red band y 3355..3420)",
+   "zones": ["glyph_band", "number_band", "scene"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id": "3-01", "x": 427, "y": 2510, "dots": 3, "bars": 0, "shell": false, "value": 3, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "column of three dots (y 2475, 2508, 2548) between glyph blocks of the lower glyph row"},
+    {"id": "3-02", "x": 313, "y": 2630, "dots": 3, "bars": 2, "shell": false, "value": 13, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "3-03", "x": 483, "y": 2612, "dots": 3, "bars": 0, "shell": false, "value": 3, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "3-04", "x": 752, "y": 2622, "dots": 0, "bars": 3, "shell": false, "value": 15, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "3-05", "x": 971, "y": 2630, "dots": 0, "bars": 1, "shell": false, "value": 5, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "3-06", "x": 1203, "y": 2638, "dots": 4, "bars": 1, "shell": false, "value": 9, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "3-07", "x": 1410, "y": 2640, "dots": 3, "bars": 2, "shell": false, "value": 13, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dots far apart (x 1330, 1410, 1490)"}
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []
+  }
+ ],
+ "oval_columns": [],
+ "page_notes": "Red vertical side borders: left x about 160..175, right x about 1530..1560. Register 1: glyph rows (upper-left quarter of the page abraded, x 150..560, y 90..430), number row of six groups, three picture cells (left and middle red-brown, right blue-green). Register 2: glyph rows and a four-group number row over a two-figure picture on the left two thirds; the right third (x 1120..1530) is picture-less: a column of glyph blocks (y 1430..1810) with a sideways 3, then a 2x2 grid of numbers (red 5 | red 8 over black 10 | black 15). Register 3: glyph rows, six-group number row, three figures; the lower part of the scene (y 3150..3350) is heavily abraded to grey. Excluded: outlined rings with centre dots beside/under glyph blocks (x 1150, y 397; x 1267, y 400; x 1330, y 303 and 397; x 537 and 647, y 1470), bracket-like affixes with small dots in all glyph bands, a red branching drawn form at x 535..620, y 1605..1650, three small outlined rings floating near the right figure's head in register 3 (x 1190..1220, y 2770..2830), and a single black disc at x 1027, y 3343 that sits among faint outlines in the abraded lower scene of register 3 (read as part of a picture; if free-standing it would be a black 1). Figures in registers 1 and 3 carry bird-like or long-snouted faces and zoomorphic headdress parts but no separate animal form; no oval columns; no chains (register 3 left figure holds a plain long staff).",
+ "inventory_check": {
+  "A": {"verdict": "agrees", "quote": "Glyph-like blocks and dot/bar rows alternate with several profile figures.", "pixels": "three registers (rules y 1221 and 2321, top trace y 128, bottom band y 3385), each glyph rows then a dot/bar row then figures; the inventory gives no register count"},
+  "B": {"verdict": "silent", "quote": "", "pixels": "one blue-green background panel behind the right figure of register 1, bbox [1085,545,1520,1210]"},
+  "C": {"verdict": "silent", "quote": "", "pixels": "no oval columns"},
+  "D": {"verdict": "silent", "quote": "", "pixels": "no chains; the 'long forms' are plain staffs or cords"},
+  "E": {"verdict": "agrees", "quote": "Projecting faces might be broad-snout or beak-like, but stylized/masked human faces are also possible.", "pixels": "beak-like faces belong to the figures themselves; no separate animal form in contact with a figure"},
+  "I": {"verdict": "silent", "quote": "", "pixels": "all registers have numbers and pictures"},
+  "J": {"verdict": "silent", "quote": "", "pixels": "no oval columns"}
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "page": 28,
+ "legibility": "partly legible",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [
+  {"id": "1", "y_top": 75, "y_bottom": 3402, "bounded_by": "page edge / page edge (no red horizontal rule anywhere; auto red_pixels 0)",
+   "zones": ["glyph_band", "scene", "glyph_band", "scene", "glyph_band", "scene"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id": "1-01", "x": 1005, "y": 355, "dots": 1, "bars": 0, "shell": false, "value": 1, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "single free-standing dot left of a worn sign (x 1040-1200, y 320-410) in the upper glyph rows; orientation cannot be told from one dot (recorded sideways to match the dot-before-bar groups in the next row); no bar visible beside it"},
+    {"id": "1-02", "x": 1050, "y": 645, "dots": 1, "bars": 1, "shell": false, "value": 6, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dot at (1025,610); vertical bar x 1060-1075, y 580-710; left of a ring-of-dots sign (x 1105-1280, y 570-705)"},
+    {"id": "1-03", "x": 1335, "y": 645, "dots": 1, "bars": 1, "shell": false, "value": 6, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [11], "reason": "a thin, broken, mottled dark-reddish vertical stroke at x 1365-1385 just right of the bar is most likely the left edge of the next sign; if it is a second worn bar the value is 11", "note": "dot at (1310,610); vertical bar x 1345-1360, y 580-710; right of the ring-of-dots sign"},
+    {"id": "1-04", "x": 510, "y": 1300, "dots": 2, "bars": 2, "shell": false, "value": 12, "ink": "black", "orient": "upright", "pos": "in_scene", "beside_oval": true, "possible": [7, 2], "reason": "two faint grey dots at (510,1283) and (562,1285) over two broken grey horizontal strokes at y ~1305 and ~1322 (x 450-573); the strokes may be one bar, two bars, or the worn top edge of the compound sign below", "note": "above a compound sign of three ovals (x 420-610, y 1340-1460; one above, two side by side below), left of the staff; 90 px right of the margin oval column, overlapping the span of the oval centred y 1245 by about 20 px"},
+    {"id": "1-05", "x": 631, "y": 1830, "dots": 2, "bars": 0, "shell": false, "value": 2, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [3], "reason": "a third, about half-size dot at (664,1807) touches the next sign and is read as part of it", "note": "grey worn dots in a column at (631,1812) and (631,1847) inside the middle glyph row (y 1700-1860), left of a sign"},
+    {"id": "1-06", "x": 820, "y": 1950, "dots": 1, "bars": 1, "shell": false, "value": 6, "ink": "black", "orient": "upright", "pos": "in_scene", "beside_oval": false, "possible": [], "reason": "", "note": "dot at (820,1920) over a horizontal bar x 730-910, y 1965-1975; just below the middle glyph row, above a pair of side-by-side oval signs (x 720-920, y 2000-2060)"}
+   ],
+   "turquoise": [],
+   "figure_animal": [
+    {"figure_rel": "beside", "animal_facing": "left", "form": "beaked head with large round eye on a neck (bird-like), x 760-940, y 2900-3100, set on a low stand (x 800-940, y 3090-3200)", "note": "lower scene; the left of the two right-hand standing figures (x 960-1180) faces it and holds curling forms toward it; the beak points left, away from the figures"}
+   ],
+   "chains": [
+    {"links": 3, "possible": [4], "held_by_figure": true, "x": 660, "y": 1330, "note": "upright staff held by the upper standing figure (grip x ~640-700, y 1040-1100), forked top x ~600-720, y 900-1000; slotted oval bulges at y 1125-1200, 1290-1375, 1440-1520; shaft continues to y ~1620 (4 if the bottom end is counted)"}
+   ]
+  }
+ ],
+ "oval_columns": [
+  {"register": "1", "x_center": 300, "y_top": 120, "y_bottom": 3310, "count": 24, "at_left_margin": true,
+   "y_centers": [160, 280, 395, 510, 640, 750, 870, 985, 1110, 1245, 1375, 1500, 1625, 1745, 1890, 2015, 2150, 2265, 2385, 2510, 2640, 2750, 3160, 3280],
+   "paired_ovals": 1, "pair_detail": "oval centred y 1245: worn group 1-04 lies 90 px to its right and overlaps its vertical span by about 20 px (within one oval width, ~120 px); it sits directly over a separate compound sign of three ovals, so the pairing is by the distance rule only. No other group within one oval width. Ovals at y 160 and 280 are faint (outlines visible only with contrast stretch); the oval at 2750 has its lower half lost; the column is interrupted by the diagonal abraded band y ~2790-3100, where one or two ovals may be lost (very faint specks near y ~3020)."}
+ ],
+ "page_notes": "No red horizontal rule on the page (auto red_pixels 0; none seen), so the whole page is one register bounded by the page edges; divisions are glyph rows only: upper glyph rows y ~200-710 (left half x 400-1000 legible; right half x 1100-1600, y 180-560 abraded grey), upper scene y ~720-1640 (standing figure facing left with long-snouted head, holding the slotted-bulge staff; double-outlined frame with curled-up ends x 700-1490, y 1450-1640 underfoot, with knobs and a dotted inner line but no head or legs; round handled object with knobs x 760-920, y 1180-1420; curling tail-like band behind), middle glyph row y 1700-1860 (x 400-990, worn at left), middle scene y 1880-2470 (branching stems, tall open-topped vessel with an oval on its front, stacked rounded forms on a small stand, seated figure facing left, squared structure top right), lower glyph row y 2490-2660 (left x 400-1000; right x 1280-1590 only sign bottoms), lower scene y 2800-3400 (stacked upright form with an attached open-jawed animal-like head facing right at x 620-760, y 2920-3040 and a band with black C-shaped marks bending down-right; beaked head on a stand; two standing figures facing left, the right one holding a cup, with a spray of about 15 tiny dots x 1080-1160, y 3120-3260). A broad pale diagonal abraded band runs from about (450,2750) up to (1600,2480) and across the lower left margin. Excluded from numerals: hatched and dark outlined vertical sign pieces at x 710-750 (y 290-400, 430-560); tiny dots under signs (e.g. (575,670), (595,670)); fringe strokes under the lower glyph row at x 410-505, y 2620-2710; three short dark vertical strokes at x 645-700, y 2640-2690 hanging from the base of a worn sign (if read as a numeral they would be 15 sideways with no dot); a 'u u u' fringe at x 700-900, y 740-790; the dot sprays by the figures' hands; an arch-shaped sign with dark interior at x 420-560, y 3250-3330. Faint grey script-like marks at x 980-1140, y 3310-3340 (possibly a later annotation). No turquoise.",
+ "inventory_check": {
+  "A": {"verdict": "agrees", "quote": "A tall, single-page image with several dense pictorial and glyph-like zones.", "pixels": "No red rules; one register (page edge to page edge) with three pictorial zones separated by glyph rows; diagonal abraded band across the lower-middle."},
+  "B": {"verdict": "silent", "quote": "", "pixels": "No turquoise (auto turq_pixels 0; none seen)."},
+  "C": {"verdict": "agrees", "quote": "A vertical run of repeated oval/cartouche-shaped marks occupies much of the left margin.", "pixels": "One left-margin column of 24 ovals (2 faint at the top) at x ~300, y 120-3310, broken by the abraded band y ~2790-3100."},
+  "D": {"verdict": "silent", "quote": "", "pixels": "The inventory does not mention it; pixels show an upright staff held by the upper figure with 3 slotted oval bulges (4 with the bottom end)."},
+  "E": {"verdict": "differs", "quote": "The figure stands over a long horizontal, narrow creature- or border-like form with upturned curled ends, round spots, and a dotted/short-marked lower edge.", "pixels": "The form underfoot is a double-outlined rectangular frame with curled-up ends, small knobs and a dotted inner line; no head, eye or legs (same construction as the platform on page 27). The lower beaked bird-like head the inventory notes is present and recorded as a figure-animal case; an open-jawed head attached to the stacked form (x 620-760, y 2920-3040) has no figure in contact."},
+  "I": {"verdict": "agrees", "quote": "Numerous compact outlined signs ... isolated dark dots and bars", "pixels": "Single register holding both pictures and six dot/bar groups (values 1, 6, 6, 12, 2, 6)."},
+  "J": {"verdict": "silent", "quote": "", "pixels": "One oval (centred y 1245) has a worn group within one oval width by the distance rule; the rest have none."}
+ }
+}

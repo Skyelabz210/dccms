@@ -1,0 +1,19 @@
+{
+ "page": 30,
+ "legibility": "faded/blank",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [],
+ "oval_columns": [],
+ "page_notes": "Registers = []: the surface (x 142-1614) is faded and abraded; no continuous red rule, no dot/bar numerals, no oval columns, no figure outlines. Top band y 50-450 dark grey and soiled with flaking. Faint traces recorded: (1) a diffuse red smear at y ~1080-1130, x ~600-1100 (red-run scan found a 450-px run at y 1104-1128; under magnification it is a mottled, slightly diagonal wash, not a ruled line; possible remnant of a rule, not confirmed); (2) large red blotches at x 160-300 y 280-650 and x 320-440 y 880-1280; (3) heavy red mottling on the right, x ~1230-1600, y ~450-2850, with a near-vertical red-brown band along x ~1560-1600 (y ~1350-2850) just inside the right gutter (possible remnant of a red right border line); (4) two thin grey vertical strokes at x ~1495-1525, y ~2350-2780, and two thin grey near-vertical strokes at x ~230-260, y ~870-1120 (faint lines or scratches); (5) a darker vertical tonal band at x ~1230-1390, y ~400-1300 (soiling); (6) a pale vertical loss streak at x ~1420-1470, y ~1880-2700; (7) a grey ridge forming an L (y ~2130-2160 from x 160 to 600, and x ~230-250 from y 2150 to 3300) marking a surface-layer loss edge, not a rule; (8) lower third y ~2950-3300: grey curved vertical streaks at x ~280, 460, 620, 740, 870-1000, 1100-1300 (abrasion/water marks, no legible forms). Isolated dark specks (e.g. (800,1715), (1150,2310)) are not numerals. No turquoise.",
+ "inventory_check": {
+  "A": {"verdict": "agrees", "quote": "No internal register divisions or panel borders are discernible in the central field.", "pixels": "No continuous red rule; only a diffuse red smear near y 1080-1130 (x 600-1100) and a possible red border remnant along x ~1560-1600."},
+  "B": {"verdict": "silent", "quote": "", "pixels": "No turquoise (auto turq_pixels 0; none seen)."},
+  "C": {"verdict": "agrees", "quote": "No glyph-like sign or numeral is legible with confidence.", "pixels": "No oval columns."},
+  "D": {"verdict": "agrees", "quote": "No object is identifiable.", "pixels": "No chains."},
+  "E": {"verdict": "agrees", "quote": "No animal is confidently visible.", "pixels": "No figure or animal forms."},
+  "I": {"verdict": "agrees", "quote": "No scene or action can be reliably read from the surviving visible marks.", "pixels": "No registers, numerals or pictures legible."},
+  "J": {"verdict": "silent", "quote": "", "pixels": "No oval columns, so no pairing."}
+ }
+}

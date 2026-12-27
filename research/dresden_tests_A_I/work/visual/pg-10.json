@@ -1,0 +1,101 @@
+{
+ "page": 10,
+ "legibility": "legible",
+ "auto_rules_confirmed": [1200, 2318],
+ "auto_rules_rejected": [],
+ "rules_added": [
+  {"y": 130, "x_from": 210, "x_to": 770, "kind": "partial"},
+  {"y": 3400, "x_from": 374, "x_to": 1559, "kind": "partial"}
+ ],
+ "registers": [
+  {"id": "1", "y_top": 130, "y_bottom": 1200,
+   "bounded_by": "top: partial rule x 210..770 at y 130 (red top border; right part abraded, paper edge near y 90); bottom: rule y 1200 (tilted: y 1180 at left, y 1220 at right)",
+   "zones": ["glyph_band", "number_band", "scene (with a 3-oval column between the middle and right pictures)"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id": "1-01", "x": 1105, "y": 240, "dots": 0, "bars": 2, "shell": false, "value": 10, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "at the right end of the top glyph row (x 1047..1162, y 225..257)"},
+    {"id": "1-02", "x": 258, "y": 345, "dots": 3, "bars": 2, "shell": false, "value": 13, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "column of three dots (x 237, y 302/347/387) left of two vertical bars (x 260, 282, y 290..397); first item of the middle glyph row"},
+    {"id": "1-03", "x": 873, "y": 336, "dots": 1, "bars": 1, "shell": false, "value": 6, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dot (x 857, y 330) left of one vertical bar (x 880..893, y 277..395), left of a glyph block"},
+    {"id": "1-04", "x": 966, "y": 292, "dots": 1, "bars": 1, "shell": false, "value": 6, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dot (x 957, y 281) over one horizontal bar (x 905..1028, y 292..303) sitting directly on top of the same glyph block that 1-03 stands beside; could be read as the block's top element, but it is a filled dot over a filled bar"},
+    {"id": "1-05", "x": 1285, "y": 480, "dots": 2, "bars": 2, "shell": false, "value": 12, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "end of the lowest glyph row; dots far apart (x 1217, 1355) over two bars (x 1195..1375)"},
+    {"id": "1-06", "x": 291, "y": 560, "dots": 2, "bars": 0, "shell": false, "value": 2, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "1-07", "x": 482, "y": 558, "dots": 3, "bars": 1, "shell": false, "value": 8, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [7], "reason": "the middle dot (x 480) is flaked to a small irregular mark", "note": "dots at x 418, 480, 546; bar x 390..574"},
+    {"id": "1-08", "x": 700, "y": 568, "dots": 2, "bars": 0, "shell": false, "value": 2, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "1-09", "x": 890, "y": 568, "dots": 0, "bars": 2, "shell": false, "value": 10, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""}
+   ],
+   "turquoise": [],
+   "figure_animal": [
+    {"figure_rel": "under", "animal_facing": "left", "form": "long-bodied form with spotted back and a dotted line along its body, arching over the figure's head from a crested head end at left (x 320..390, y 610..680) to a tapering pointed end at right (x 580, y 700)", "note": "left picture (x 230..620). The figure under it has a snouted animal-like face with protruding tongue and large black half-disc spots down its back; the arching form may be part of the headdress"}
+   ],
+   "chains": []
+  },
+  {"id": "2", "y_top": 1200, "y_bottom": 2318, "bounded_by": "rule y 1200 / rule y 2318",
+   "zones": ["glyph_band (with sideways numerals)", "oval_column (left edge)", "scene (two figures)", "oval_column (right of scene)", "glyph_column (far right edge, upper half)"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id": "2-01", "x": 281, "y": 1300, "dots": 3, "bars": 2, "shell": false, "value": 13, "ink": "red", "orient": "upright", "pos": "oval_column", "beside_oval": true, "possible": [], "reason": "", "note": "directly above the top oval of the left oval column; lower bar partly flaked"},
+    {"id": "2-02", "x": 1252, "y": 1320, "dots": 3, "bars": 1, "shell": false, "value": 8, "ink": "red", "orient": "upright", "pos": "oval_column", "beside_oval": true, "possible": [], "reason": "", "note": "directly above the top oval of the right oval column (x 1182..1320); a faint thin grey line under it at y 1360"},
+    {"id": "2-03", "x": 547, "y": 1395, "dots": 3, "bars": 0, "shell": false, "value": 3, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "column of three dots between glyph blocks of the second glyph row"},
+    {"id": "2-04", "x": 777, "y": 1420, "dots": 1, "bars": 2, "shell": false, "value": 11, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [10], "reason": "the 'dot' above the two vertical bars is a small open ring (x 777, y 1357) rather than a filled disc", "note": "two vertical bars x 757..797, y 1377..1470, left of a glyph block"},
+    {"id": "2-05", "x": 512, "y": 1513, "dots": 2, "bars": 0, "shell": false, "value": 2, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "two dots in a column (y 1490, 1537) right of a glyph block"},
+    {"id": "2-06", "x": 637, "y": 1517, "dots": 3, "bars": 0, "shell": false, "value": 3, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dots x 587, 635, 687"},
+    {"id": "2-07", "x": 932, "y": 1523, "dots": 2, "bars": 0, "shell": false, "value": 2, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "two dots in a column (y 1505, 1542) right of a glyph block"},
+    {"id": "2-08", "x": 1350, "y": 1571, "dots": 3, "bars": 0, "shell": false, "value": 3, "ink": "black", "orient": "sideways", "pos": "oval_column", "beside_oval": true, "possible": [], "reason": "", "note": "column of three dots (y 1530, 1573, 1610) directly right of oval 2 of the right oval column and directly left of a glyph block of the far-right glyph column, to which it may belong"},
+    {"id": "2-09", "x": 1453, "y": 1947, "dots": 3, "bars": 0, "shell": false, "value": 3, "ink": "red", "orient": "upright", "pos": "oval_column", "beside_oval": true, "possible": [], "reason": "", "note": "to the upper right of oval 4 of the right oval column (dots y 1935..1960, oval y 1953..2046)"},
+    {"id": "2-10", "x": 1445, "y": 2238, "dots": 3, "bars": 1, "shell": false, "value": 8, "ink": "black", "orient": "upright", "pos": "oval_column", "beside_oval": true, "possible": [], "reason": "", "note": "right of oval 5 of the right oval column"}
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []
+  },
+  {"id": "3", "y_top": 2318, "y_bottom": 3400, "bounded_by": "rule y 2318 / partial bottom border rule y 3400 (red band y 3387..3423)",
+   "zones": ["glyph_band", "number_band", "oval_columns (two, left edge)", "scene"],
+   "number_only": false, "scene_only": false,
+   "groups": [
+    {"id": "3-01", "x": 274, "y": 2431, "dots": 1, "bars": 0, "shell": false, "value": 1, "ink": "red", "orient": "upright", "pos": "oval_column", "beside_oval": true, "possible": [], "reason": "", "note": "directly above the top oval of the left oval column"},
+    {"id": "3-02", "x": 390, "y": 2435, "dots": 3, "bars": 2, "shell": false, "value": 13, "ink": "red", "orient": "upright", "pos": "oval_column", "beside_oval": true, "possible": [], "reason": "", "note": "directly above the top oval of the second oval column; 44 px gap from 3-01"},
+    {"id": "3-03", "x": 1415, "y": 2405, "dots": 1, "bars": 2, "shell": false, "value": 11, "ink": "black", "orient": "sideways", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": "dot (x 1410, y 2356) above two vertical bars (x 1399..1430, y 2372..2455), left of a glyph block in the upper glyph row"},
+    {"id": "3-04", "x": 539, "y": 2622, "dots": 1, "bars": 0, "shell": false, "value": 1, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "3-05", "x": 615, "y": 2622, "dots": 1, "bars": 0, "shell": false, "value": 1, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "3-06", "x": 918, "y": 2628, "dots": 0, "bars": 2, "shell": false, "value": 10, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [5], "reason": "one solid black band (x 823..1012, y 2613..2642) as tall as the two-bar group at x 1198..1376, with a notch at mid-height of its left end where the gap between two bars would be; read as two bars painted together, but it could be one thick bar", "note": ""},
+    {"id": "3-07", "x": 1098, "y": 2625, "dots": 1, "bars": 1, "shell": false, "value": 6, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "3-08", "x": 1287, "y": 2627, "dots": 0, "bars": 2, "shell": false, "value": 10, "ink": "black", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""},
+    {"id": "3-09", "x": 1474, "y": 2630, "dots": 3, "bars": 0, "shell": false, "value": 3, "ink": "red", "orient": "upright", "pos": "top_band", "beside_oval": false, "possible": [], "reason": "", "note": ""}
+   ],
+   "turquoise": [],
+   "figure_animal": [
+    {"figure_rel": "beside", "animal_facing": "left", "form": "upright seated form with a long-snouted crested animal-like head, four large black discs on its body and human-like feet; holds a diagonal staff from which a strand of links hangs", "note": "left picture (x 480..800). The human-like middle figure (x 830..1180) faces left toward it and points a short rod at it, no contact. Whether this snouted figure counts as an animal form is uncertain (body and feet are human-like)"}
+   ],
+   "chains": [
+    {"links": 18, "possible": [17, 19], "held_by_figure": true, "x": 742, "y": 3165, "note": "strand of small oval links hanging from the right end of the staff held by the left figure (top at x 720, y 2988) down to a round terminal knot near the bottom rule (x 745, y 3335..3360; knot not counted); link pitch about 20 px over y 2988..3340; middle stretch y 3110..3230 faded"}
+   ]
+  }
+ ],
+ "oval_columns": [
+  {"register": "1", "x_center": 1100, "y_top": 609, "y_bottom": 993, "count": 3, "at_left_margin": false,
+   "y_centers": [648, 797, 958], "paired_ovals": 0,
+   "pair_detail": "column stands in the picture zone between the middle and right figures; nothing beside or directly above any oval (red 10 of the number row is up-left, black 12 of the glyph band is up-right)"},
+  {"register": "2", "x_center": 275, "y_top": 1351, "y_bottom": 2114, "count": 5, "at_left_margin": true,
+   "y_centers": [1395, 1557, 1721, 1893, 2072], "paired_ovals": 1,
+   "pair_detail": "oval 1 has red 13 (2-01) directly above; ovals 2-5 have only glyph blocks or empty background beside them"},
+  {"register": "2", "x_center": 1245, "y_top": 1397, "y_bottom": 2256, "count": 5, "at_left_margin": false,
+   "y_centers": [1440, 1617, 1816, 2000, 2206], "paired_ovals": 4,
+   "pair_detail": "oval 1: red 8 directly above (2-02); oval 2: sideways black 3 directly right (2-08, also touching a far-right glyph block); oval 3: none; oval 4: red 3 to its upper right (2-09); oval 5: black 8 directly right (2-10)"},
+  {"register": "3", "x_center": 272, "y_top": 2490, "y_bottom": 3280, "count": 5, "at_left_margin": true,
+   "y_centers": [2533, 2712, 2878, 3053, 3236], "paired_ovals": 1,
+   "pair_detail": "left of two side-by-side columns; oval 1 has red 1 (3-01) directly above; nothing else beside"},
+  {"register": "3", "x_center": 397, "y_top": 2495, "y_bottom": 3277, "count": 5, "at_left_margin": false,
+   "y_centers": [2533, 2712, 2876, 3056, 3233], "paired_ovals": 1,
+   "pair_detail": "second column; oval 1 has red 13 (3-02) directly above; the number row groups to the right (from x 525) sit between oval rows 1 and 2 with no vertical overlap; nothing else beside"}
+ ],
+ "page_notes": "Red vertical side borders: left x about 180..200 (full height), right x about 1560..1600 (clear in registers 2 and 3). Register 1: glyph rows (x 230..1380) with numerals among them, number row, then left picture (red-brown background), middle picture (light), a 3-oval column (x 1045..1155), right picture (faded red-brown). Register 2: left oval column, two-figure picture, right oval column (x 1182..1310), and a far-right glyph column (x 1340..1560, y 1240..1760) whose lower part is empty to the rule except numerals 2-09, 2-10. Register 3: two side-by-side oval columns of five (aligned rows) at the left, glyph rows and number row over three figures. Excluded as not free-standing numerals: subfix rows of small dots flanked by rings under glyphs (x 700..820, y 500; x 1040..1155, y 1445..1477; x 520..640, y 2560..2575; x 1460..1555, y 2580..2595); bracket-like affixes with small dots (x 225..245, y 410..520; x 848..880, y 410..520; x 545..575, y 1215..1310; x 990..1015 y 1215..1320; x 1215..1240 and x 1400..1420 in register 3 glyph rows); two black discs inside the lower outline of the register 1 middle figure (x 800, 893, y 1140); four black discs on the body of the register 3 left figure and two small grey circles near its hand (x 555, y 3120..3160). A tiny teal speck at x 690, y 660 is too small to enter as turquoise. Hanging tassel strands on register 2 figures (x 380..470, y 2060..2120; x 800..870, y 2100..2170) are short fringes, not chains.",
+ "inventory_check": {
+  "A": {"verdict": "agrees", "quote": "Three stacked registers with glyph-like bands and decorated profile figures.", "pixels": "rules y 1200 and 2318, top trace y 130, bottom band y 3400"},
+  "B": {"verdict": "silent", "quote": "", "pixels": "no turquoise area of real size"},
+  "C": {"verdict": "silent", "quote": "", "pixels": "five oval columns: 3 ovals in register 1 (mid-picture), 5+5 in register 2 (left edge and right of the picture), 5+5 side by side in register 3"},
+  "D": {"verdict": "silent", "quote": "", "pixels": "one strand of about 18 links hanging from a staff held by the register 3 left figure"},
+  "E": {"verdict": "differs", "quote": "No distinct animal identified; profile faces may be human, masked, or ornamental.", "pixels": "register 1 left figure has a long-bodied spotted form arching over its head (possibly headdress); register 3 left figure has a long-snouted crested head and a spotted body, with a human-like figure beside it; both identifications as animal forms are uncertain"},
+  "I": {"verdict": "silent", "quote": "", "pixels": "all registers have numbers and pictures"},
+  "J": {"verdict": "silent", "quote": "", "pixels": "pairing per column: 0/3, 1/5, 4/5, 1/5, 1/5"}
+ }
+}

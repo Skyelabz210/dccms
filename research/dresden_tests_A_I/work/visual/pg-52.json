@@ -1,0 +1,1847 @@
+{
+ "page": 52,
+ "legibility": "partly legible",
+ "auto_rules_confirmed": [
+  1507,
+  2595
+ ],
+ "auto_rules_rejected": [
+  1904
+ ],
+ "rules_added": [
+  {
+   "y": 1612,
+   "x_from": 190,
+   "x_to": 845,
+   "kind": "faint"
+  },
+  {
+   "y": 3385,
+   "x_from": 200,
+   "x_to": 1540,
+   "kind": "partial"
+  }
+ ],
+ "registers": [
+  {
+   "id": "L1",
+   "y_top": 122,
+   "y_bottom": 1612,
+   "bounded_by": "page edge (top, rubbed blank above y 280) / faint thin red line y 1612 (left section only)",
+   "zones": [
+    "table"
+   ],
+   "number_only": true,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "L1-01",
+     "x": 555,
+     "y": 325,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      1,
+      5
+     ],
+     "reason": "two red blobs only, worn; could be remnants of one bar",
+     "note": "row 1, slot C"
+    },
+    {
+     "id": "L1-02",
+     "x": 722,
+     "y": 335,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      1,
+      3,
+      5
+     ],
+     "reason": "only faint red specks remain",
+     "note": "row 1, slot D"
+    },
+    {
+     "id": "L1-03",
+     "x": 397,
+     "y": 410,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      2,
+      3
+     ],
+     "reason": "one dark-red blob at top, rest of slot rubbed",
+     "note": "row 2, slot B"
+    },
+    {
+     "id": "L1-04",
+     "x": 560,
+     "y": 425,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      6,
+      8
+     ],
+     "reason": "dot column worn",
+     "note": "row 2, slot C"
+    },
+    {
+     "id": "L1-05",
+     "x": 722,
+     "y": 422,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      3
+     ],
+     "reason": "segmented red stroke could be stacked dots",
+     "note": "row 2, slot D"
+    },
+    {
+     "id": "L1-06",
+     "x": 415,
+     "y": 535,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      2
+     ],
+     "reason": "faint smear below the dot",
+     "note": "row 3, slot B"
+    },
+    {
+     "id": "L1-07",
+     "x": 560,
+     "y": 558,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      1,
+      2,
+      6
+     ],
+     "reason": "single worn red column, top part detached",
+     "note": "row 3, slot C"
+    },
+    {
+     "id": "L1-08",
+     "x": 722,
+     "y": 555,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      8
+     ],
+     "reason": "middle stroke worn, may not be a bar",
+     "note": "row 3, slot D"
+    },
+    {
+     "id": "L1-09",
+     "x": 410,
+     "y": 670,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      7
+     ],
+     "reason": "upper part of left stroke faint, may be two dots",
+     "note": "row 4, slot B"
+    },
+    {
+     "id": "L1-10",
+     "x": 560,
+     "y": 672,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 4, slot C"
+    },
+    {
+     "id": "L1-11",
+     "x": 712,
+     "y": 672,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 4, slot D (lowest dot drawn as a ring)"
+    },
+    {
+     "id": "L1-12",
+     "x": 262,
+     "y": 790,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      3,
+      4
+     ],
+     "reason": "speckled narrow column near rubbed left edge; bar or 3-4 dots",
+     "note": "row 5, slot A"
+    },
+    {
+     "id": "L1-13",
+     "x": 410,
+     "y": 772,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 5, slot B"
+    },
+    {
+     "id": "L1-14",
+     "x": 560,
+     "y": 775,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      2,
+      4
+     ],
+     "reason": "three faint dots not in one column",
+     "note": "row 5, slot C"
+    },
+    {
+     "id": "L1-15",
+     "x": 712,
+     "y": 770,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 5, slot D"
+    },
+    {
+     "id": "L1-16",
+     "x": 415,
+     "y": 873,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 6, slot B"
+    },
+    {
+     "id": "L1-17",
+     "x": 566,
+     "y": 875,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      4
+     ],
+     "reason": "lowest blob large, may be two dots",
+     "note": "row 6, slot C"
+    },
+    {
+     "id": "L1-18",
+     "x": 715,
+     "y": 885,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      5,
+      7
+     ],
+     "reason": "top of bar faint; dot dark-red",
+     "note": "row 6, slot D"
+    },
+    {
+     "id": "L1-19",
+     "x": 248,
+     "y": 962,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      6,
+      10
+     ],
+     "reason": "mottled worn strip near left border; dot column could be a bar",
+     "note": "row 7, slot A"
+    },
+    {
+     "id": "L1-20",
+     "x": 405,
+     "y": 970,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      4,
+      5,
+      6
+     ],
+     "reason": "segmented column; may be dots rather than a bar",
+     "note": "row 7, slot B"
+    },
+    {
+     "id": "L1-21",
+     "x": 565,
+     "y": 967,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      12
+     ],
+     "reason": "faint mark under the dot",
+     "note": "row 7, slot C"
+    },
+    {
+     "id": "L1-22",
+     "x": 715,
+     "y": 970,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 7, slot D"
+    },
+    {
+     "id": "L1-23",
+     "x": 245,
+     "y": 1080,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      2,
+      4
+     ],
+     "reason": "blotchy worn strip near left border",
+     "note": "row 8, slot A"
+    },
+    {
+     "id": "L1-24",
+     "x": 410,
+     "y": 1065,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 8, slot B"
+    },
+    {
+     "id": "L1-25",
+     "x": 558,
+     "y": 1072,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 8, slot C"
+    },
+    {
+     "id": "L1-26",
+     "x": 715,
+     "y": 1065,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 8, slot D (one large dot)"
+    },
+    {
+     "id": "L1-27",
+     "x": 252,
+     "y": 1178,
+     "dots": 2,
+     "bars": 2,
+     "shell": false,
+     "value": 12,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      7,
+      11
+     ],
+     "reason": "mottled worn strip; second bar uncertain",
+     "note": "row 9, slot A"
+    },
+    {
+     "id": "L1-28",
+     "x": 412,
+     "y": 1178,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 9, slot B"
+    },
+    {
+     "id": "L1-29",
+     "x": 555,
+     "y": 1175,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 9, slot C"
+    },
+    {
+     "id": "L1-30",
+     "x": 708,
+     "y": 1180,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 9, slot D"
+    },
+    {
+     "id": "L1-31",
+     "x": 245,
+     "y": 1278,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      8
+     ],
+     "reason": "third dot faint",
+     "note": "row 10, slot A"
+    },
+    {
+     "id": "L1-32",
+     "x": 400,
+     "y": 1268,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      3
+     ],
+     "reason": "right column broken in middle; could be dots",
+     "note": "row 10, slot B"
+    },
+    {
+     "id": "L1-33",
+     "x": 552,
+     "y": 1270,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      8
+     ],
+     "reason": "third dot small/irregular",
+     "note": "row 10, slot C"
+    },
+    {
+     "id": "L1-34",
+     "x": 712,
+     "y": 1278,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      3
+     ],
+     "reason": "lower blob may be one dot or two merged",
+     "note": "row 10, slot D"
+    },
+    {
+     "id": "L1-35",
+     "x": 245,
+     "y": 1367,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 11, slot A"
+    },
+    {
+     "id": "L1-36",
+     "x": 395,
+     "y": 1355,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 11, slot B"
+    },
+    {
+     "id": "L1-37",
+     "x": 555,
+     "y": 1368,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 11, slot C"
+    },
+    {
+     "id": "L1-38",
+     "x": 710,
+     "y": 1377,
+     "dots": 2,
+     "bars": 2,
+     "shell": false,
+     "value": 12,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      7,
+      9
+     ],
+     "reason": "middle column segmented; bar or dots",
+     "note": "row 11, slot D"
+    },
+    {
+     "id": "L1-39",
+     "x": 245,
+     "y": 1465,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 12, slot A"
+    },
+    {
+     "id": "L1-40",
+     "x": 395,
+     "y": 1462,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      8,
+      10
+     ],
+     "reason": "left column blotchy; dots or a worn bar",
+     "note": "row 12, slot B"
+    },
+    {
+     "id": "L1-41",
+     "x": 552,
+     "y": 1465,
+     "dots": 2,
+     "bars": 2,
+     "shell": false,
+     "value": 12,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      7,
+      13
+     ],
+     "reason": "middle column segmented",
+     "note": "row 12, slot C"
+    },
+    {
+     "id": "L1-42",
+     "x": 712,
+     "y": 1465,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 12, slot D"
+    },
+    {
+     "id": "L1-43",
+     "x": 237,
+     "y": 1560,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [
+      5
+     ],
+     "reason": "thin red stroke above the dot may be a worn bar or a guide line",
+     "note": "row 13, slot A"
+    },
+    {
+     "id": "L1-44",
+     "x": 395,
+     "y": 1550,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 13, slot B (dots in a 2x2 block)"
+    },
+    {
+     "id": "L1-45",
+     "x": 555,
+     "y": 1555,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 13, slot C"
+    },
+    {
+     "id": "L1-46",
+     "x": 707,
+     "y": 1553,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "row 13, slot D"
+    }
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []
+  },
+  {
+   "id": "L2",
+   "y_top": 1612,
+   "y_bottom": 3385,
+   "bounded_by": "faint thin red line y 1612 / red bottom rule y 3385",
+   "zones": [
+    "table",
+    "glyph_band",
+    "table",
+    "table",
+    "glyph_band",
+    "table",
+    "table"
+   ],
+   "number_only": true,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "L2-01",
+     "x": 240,
+     "y": 1665,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "numeral+sign row y 1615-1720"
+    },
+    {
+     "id": "L2-02",
+     "x": 388,
+     "y": 1655,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "single dark dot left of the sign ringed with small dots (ring dots not counted)"
+    },
+    {
+     "id": "L2-03",
+     "x": 545,
+     "y": 1665,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-04",
+     "x": 710,
+     "y": 1665,
+     "dots": 4,
+     "bars": 2,
+     "shell": false,
+     "value": 14,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-05",
+     "x": 275,
+     "y": 2200,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "bar/dot grid, row 1"
+    },
+    {
+     "id": "L2-06",
+     "x": 435,
+     "y": 2200,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-07",
+     "x": 578,
+     "y": 2200,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-08",
+     "x": 745,
+     "y": 2200,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-09",
+     "x": 270,
+     "y": 2275,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "grid row 2"
+    },
+    {
+     "id": "L2-10",
+     "x": 440,
+     "y": 2290,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "leftmost dot faint"
+    },
+    {
+     "id": "L2-11",
+     "x": 590,
+     "y": 2295,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-12",
+     "x": 755,
+     "y": 2295,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-13",
+     "x": 250,
+     "y": 2400,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "grid row 3; bar short, paper loss just right of it"
+    },
+    {
+     "id": "L2-14",
+     "x": 450,
+     "y": 2380,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [
+      8,
+      12
+     ],
+     "reason": "paper loss to the left and below; a third dot or second bar may be lost",
+     "note": ""
+    },
+    {
+     "id": "L2-15",
+     "x": 610,
+     "y": 2400,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-16",
+     "x": 755,
+     "y": 2410,
+     "dots": 1,
+     "bars": 3,
+     "shell": false,
+     "value": 16,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [
+      15
+     ],
+     "reason": "top dot is a small worn ring",
+     "note": ""
+    },
+    {
+     "id": "L2-17",
+     "x": 230,
+     "y": 2520,
+     "dots": 1,
+     "bars": 3,
+     "shell": false,
+     "value": 16,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [
+      11
+     ],
+     "reason": "third stroke could belong to the next sign",
+     "note": "numeral+sign row y 2460-2580"
+    },
+    {
+     "id": "L2-18",
+     "x": 540,
+     "y": 2520,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-19",
+     "x": 700,
+     "y": 2525,
+     "dots": 4,
+     "bars": 3,
+     "shell": false,
+     "value": 19,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-20",
+     "x": 228,
+     "y": 3135,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [
+      2,
+      7
+     ],
+     "reason": "bar faded to grey with only its dark lower end clear",
+     "note": "numeral+sign row y 3060-3175"
+    },
+    {
+     "id": "L2-21",
+     "x": 385,
+     "y": 3115,
+     "dots": 1,
+     "bars": 3,
+     "shell": false,
+     "value": 16,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-22",
+     "x": 533,
+     "y": 3115,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [
+      2
+     ],
+     "reason": "small dark mark at x 505 may be a second dot or the sign outline",
+     "note": ""
+    },
+    {
+     "id": "L2-23",
+     "x": 684,
+     "y": 3120,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [
+      4,
+      5
+     ],
+     "reason": "bar faded to grey; only its dark lower end clear",
+     "note": ""
+    },
+    {
+     "id": "L2-24",
+     "x": 285,
+     "y": 3230,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [
+      12
+     ],
+     "reason": "smaller red mark at x 218 y 3210 may be a second dot",
+     "note": "red grid row 1"
+    },
+    {
+     "id": "L2-25",
+     "x": 440,
+     "y": 3220,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [
+      9
+     ],
+     "reason": "pale loss under the dots where a bar could have been",
+     "note": ""
+    },
+    {
+     "id": "L2-26",
+     "x": 580,
+     "y": 3230,
+     "dots": 2,
+     "bars": 2,
+     "shell": false,
+     "value": 12,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-27",
+     "x": 750,
+     "y": 3240,
+     "dots": 0,
+     "bars": 0,
+     "shell": true,
+     "value": null,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "red horizontal oval with interior strokes standing in a numeral slot of the red grid; recorded as shell-shaped sign 'S'"
+    },
+    {
+     "id": "L2-28",
+     "x": 295,
+     "y": 3315,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [
+      6
+     ],
+     "reason": "bars speckled/worn; second bar uncertain",
+     "note": "red grid row 2"
+    },
+    {
+     "id": "L2-29",
+     "x": 440,
+     "y": 3320,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [
+      6,
+      7
+     ],
+     "reason": "upper bar speckled, may be a bar end plus dot",
+     "note": ""
+    },
+    {
+     "id": "L2-30",
+     "x": 580,
+     "y": 3322,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "L2-31",
+     "x": 745,
+     "y": 3320,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "table",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    }
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []
+  },
+  {
+   "id": "R1",
+   "y_top": 122,
+   "y_bottom": 1507,
+   "bounded_by": "page edge (top, rubbed) / red rule y 1507 (bottom line of picture frame)",
+   "zones": [
+    "glyph_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": true,
+   "groups": [],
+   "turquoise": [
+    {
+     "vpos": "middle",
+     "hpos": "center",
+     "bbox": [
+      920,
+      770,
+      1060,
+      1110
+     ],
+     "shape": "pale blue-green upright plant-like form with red inner marks, left of the seated figure"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "right",
+     "bbox": [
+      1072,
+      790,
+      1280,
+      937
+     ],
+     "shape": "long sinuous band (body of the creature-like form) above the figure's head"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "right",
+     "bbox": [
+      1302,
+      788,
+      1526,
+      1050
+     ],
+     "shape": "striped plume/band block behind and right of the head"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "right",
+     "bbox": [
+      1198,
+      982,
+      1271,
+      1096
+     ],
+     "shape": "diagonal rod at the face"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "center",
+     "bbox": [
+      901,
+      1216,
+      983,
+      1300
+     ],
+     "shape": "curved band low at left"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "right",
+     "bbox": [
+      1430,
+      1090,
+      1530,
+      1340
+     ],
+     "shape": "dotted outline of tall rounded upright object behind the figure"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "right",
+     "bbox": [
+      960,
+      1270,
+      1534,
+      1497
+     ],
+     "shape": "frame bars of the bench/platform under the figure (spans center and right thirds)"
+    }
+   ],
+   "figure_animal": [
+    {
+     "figure_rel": "under",
+     "animal_facing": "left",
+     "form": "long-bodied sinuous blue-green form with a red-ringed eye, open snout-like head end at x 1170-1260 y 740-840 and curled projections; sits over the figure's head",
+     "note": "may be a headdress element; figure seated below it"
+    }
+   ],
+   "chains": []
+  },
+  {
+   "id": "R2",
+   "y_top": 1507,
+   "y_bottom": 2595,
+   "bounded_by": "red rule y 1507 / red rule y 2595 (bottom line of picture 2 frame)",
+   "zones": [
+    "glyph_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "R2-01",
+     "x": 1395,
+     "y": 1820,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "in glyph band between pictures 1 and 2, third glyph row"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "middle",
+     "hpos": "center",
+     "bbox": [
+      905,
+      1935,
+      1085,
+      2075
+     ],
+     "shape": "blue bands at the tops of the held shafts and a small blue head-like form with an eye beside them"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "right",
+     "bbox": [
+      1209,
+      1945,
+      1510,
+      2190
+     ],
+     "shape": "small pieces in the headdress and a hooked element at upper right"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "right",
+     "bbox": [
+      1216,
+      2209,
+      1293,
+      2280
+     ],
+     "shape": "collar/chest band"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "right",
+     "bbox": [
+      1090,
+      2355,
+      1364,
+      2479
+     ],
+     "shape": "belt and sash bands on the body"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "right",
+     "bbox": [
+      1016,
+      2485,
+      1425,
+      2571
+     ],
+     "shape": "bands on legs and ankles"
+    }
+   ],
+   "figure_animal": [
+    {
+     "figure_rel": "under",
+     "animal_facing": "unclear",
+     "form": "small blue head-like form with an eye (x 1010-1085, y 2015-2075) inside the red curling mass at the front of the headdress",
+     "note": "a darker red patch with a small ring mark lies in front of the face (x 1040-1110, y 2085-2140), possibly a faded head; a long thin curling tail-like form hangs from the figure's back at right (x 1430-1550, y 2300-2470)"
+    }
+   ],
+   "chains": []
+  },
+  {
+   "id": "R3",
+   "y_top": 2595,
+   "y_bottom": 3385,
+   "bounded_by": "red rule y 2595 / red bottom rule y 3385",
+   "zones": [
+    "glyph_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "R3-01",
+     "x": 862,
+     "y": 2685,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots at top and bottom of the bar's left side"
+    },
+    {
+     "id": "R3-02",
+     "x": 1052,
+     "y": 2680,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "R3-03",
+     "x": 1033,
+     "y": 2810,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      3
+     ],
+     "reason": "dots rubbed; third/fourth blobs faint",
+     "note": "free-standing column of dots between two signs"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "bottom",
+     "hpos": "right",
+     "bbox": [
+      842,
+      2876,
+      1541,
+      3377
+     ],
+     "shape": "blue-green ground filling the whole picture frame (spans middle and bottom thirds; frame has no red top line)"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "right",
+     "bbox": [
+      1250,
+      2990,
+      1460,
+      3350
+     ],
+     "shape": "pale blue-green body/leg colour and bands of the figure at right"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "center",
+     "bbox": [
+      1030,
+      3100,
+      1220,
+      3225
+     ],
+     "shape": "string of round blue-green beads across the figures"
+    }
+   ],
+   "figure_animal": [
+    {
+     "figure_rel": "above",
+     "animal_facing": "left",
+     "form": "long pale form along the bottom of the picture with a head at its left end (x 940-1000, y 3290-3340) showing an eye and a long snout/beak-like contour",
+     "note": "overlapping pale figures lie over it; may instead be a human profile with long nose"
+    }
+   ],
+   "chains": [
+    {
+     "links": 5,
+     "possible": [
+      4,
+      6
+     ],
+     "held_by_figure": true,
+     "x": 1120,
+     "y": 3195,
+     "note": "row of round blue-green beads (x 1015-1185) with a sixth bead at x 1190 y 3120 joined by a dotted cord; attached to/worn by the figures, not gripped; a bead string rather than a link chain"
+    }
+   ]
+  }
+ ],
+ "oval_columns": [
+  {
+   "register": "L1",
+   "x_center": 335,
+   "y_top": 390,
+   "y_bottom": 1600,
+   "count": 12,
+   "at_left_margin": true,
+   "y_centers": [
+    430,
+    548,
+    665,
+    765,
+    878,
+    975,
+    1080,
+    1178,
+    1282,
+    1375,
+    1465,
+    1560
+   ],
+   "paired_ovals": 12,
+   "pair_detail": "every oval has a red group directly left (slot A, rows 5,7-13) and/or right (slot B, rows 2-13); row-1 oval of this column is rubbed away; only the narrow red numeral slot A (x 230-262) lies between it and the left border"
+  },
+  {
+   "register": "L1",
+   "x_center": 485,
+   "y_top": 290,
+   "y_bottom": 1600,
+   "count": 13,
+   "y_centers": [
+    322,
+    432,
+    553,
+    668,
+    765,
+    870,
+    965,
+    1075,
+    1172,
+    1265,
+    1370,
+    1460,
+    1558
+   ],
+   "paired_ovals": 13,
+   "at_left_margin": false,
+   "pair_detail": "each oval has a red group left (slot B) and/or right (slot C) in every row"
+  },
+  {
+   "register": "L1",
+   "x_center": 640,
+   "y_top": 295,
+   "y_bottom": 1600,
+   "count": 13,
+   "at_left_margin": false,
+   "y_centers": [
+    327,
+    432,
+    555,
+    668,
+    770,
+    875,
+    968,
+    1075,
+    1172,
+    1270,
+    1375,
+    1462,
+    1560
+   ],
+   "paired_ovals": 13,
+   "pair_detail": "each oval has a red group left (slot C) and right (slot D) in every row"
+  },
+  {
+   "register": "L1",
+   "x_center": 792,
+   "y_top": 290,
+   "y_bottom": 1600,
+   "count": 13,
+   "at_left_margin": false,
+   "y_centers": [
+    330,
+    430,
+    550,
+    665,
+    770,
+    870,
+    968,
+    1075,
+    1172,
+    1268,
+    1375,
+    1462,
+    1560
+   ],
+   "paired_ovals": 13,
+   "pair_detail": "each oval has a red group directly left (slot D); row-1 group only faint specks; nothing to the right"
+  }
+ ],
+ "page_notes": "Page is split into a left section (x 190-845) and a right section (x 845-1540) with different horizontal structure; ids L* and R*. Left L1: cartouche table, 13 rows x 4 oval columns, each oval preceded on its left by a red sideways group (slots A x~245, B x~405, C x~558, D x~715): 46 groups recorded; no legible group in slot A rows 1-4 and 6 or slot B row 1 (only red specks); top-left area above y 280 and the row-1 oval of column 1 are rubbed away. L1/L2 divide is a thin pale-red line at y 1612; thin pale guide lines also show at y ~1815 and ~2165 inside L2 (cell lines, not treated as register rules). L2 content top to bottom: numeral+sign row (y 1615-1720), three glyph rows (1720-2160; repeated left elements with small dots inside the signs not counted), black upright bar/dot grid 4 x 3 (2180-2440), numeral+sign row (2460-2580; a numeral slot at x ~365-395 lies in a paper loss), glyph rows (2590-3050; vertical dotted lines between blocks are sign parts, not counted), numeral+sign row (3060-3175), red upright grid 4 x 2 (3190-3350) whose fourth slot in row 1 holds a red oval sign. Paper loss x 260-460 y 2330-2570. Right section: three units, each a glyph band over a framed picture; picture 1 has a red top frame line at y ~675 (x 870-1360, fading right), picture 2's top edge is the edge of its red-painted ground at y ~1895 (the auto rule 1904, rejected as a register divide), picture 3 has no red top line (blue ground starts at y 2885). Strict alternative reading using every red line would give right-hand zones 122-675, 675-1507, 1507-1895, 1895-2595, 2595-3385. Red vertical borders at x ~165-200 (left) and ~1540-1590 (right); a thin red vertical at x ~850 separates the sections. R2 scene: figure grips a bundle of banded shafts with pointed lower ends (x 900-1000, y 1910-2470) - not made of repeated links, not recorded as a chain.",
+ "inventory_check": {
+  "A": {
+   "verdict": "agrees",
+   "quote": "broad left field of stacked glyph-like blocks arranged in several vertical lanes ... right half contains three painted rectangular scenes stacked vertically, separated and bordered by horizontal bands of glyph-like blocks",
+   "pixels": "left/right split confirmed; right = three glyph-band+picture units; left divided once by a faint line at y 1612"
+  },
+  "B": {
+   "verdict": "agrees",
+   "quote": "blue-green and red curving, appendage-like shapes ... tall elaborate blue, red, and pale headdress ... bottom compartment has a blue ground",
+   "pixels": "turquoise in all three pictures; picture 3 ground is blue-green; none in the left section"
+  },
+  "C": {
+   "verdict": "agrees",
+   "quote": "repeated vertical lanes of outlined signs interspersed with red dots and short red bars",
+   "pixels": "4 oval columns of 12/13/13/13 ovals, x 335/485/640/792, y 290-1600"
+  },
+  "D": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "one bead string of ~5 round beads in picture 3; held shafts in picture 2 are not linked"
+  },
+  "E": {
+   "verdict": "differs",
+   "quote": "A long reddish animal-like form extends across the left/middle area beneath or in front of the figure",
+   "pixels": "no distinct long reddish animal outline found in picture 2; only a small blue head with eye in the headdress and a darker red patch with a ring mark in front of the face; upper (sinuous creature form over the head) and lower (snouted head at lower left) descriptions agree"
+  },
+  "I": {
+   "verdict": "agrees",
+   "quote": "columns of dot- and bar-like marks among them ... lower rows include black dot and bar groups",
+   "pixels": "left section L1/L2 are number tables without pictures; R1 has pictures and no groups; R2/R3 groups lie only in the glyph bands"
+  },
+  "J": {
+   "verdict": "agrees",
+   "quote": "vertical lanes of outlined signs interspersed with red dots and short red bars",
+   "pixels": "every oval in the 4 columns has a red group beside it (groups sit between ovals)"
+  }
+ }
+}

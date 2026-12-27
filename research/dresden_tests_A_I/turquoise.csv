@@ -1,0 +1,146 @@
+pdf_page,f_key,register,vpos,hpos,bbox,shape
+4,F4,1,bottom,center,776 571 1229 1176,"vertical rectangle behind the central figure (spans middle and bottom thirds), speckled with losses"
+4,F4,2,middle,right,760 1680 1545 2000,long horizontal patterned band (body of the long form) with red vertical posts along its top
+4,F4,2,middle,center,460 1430 840 2250,"curving neck/head part of the same form, blue-green mixed with red"
+4,F4,3,middle,right,1134 2645 1337 2705,small turquoise patch under/over the bars of numeral 3-07
+4,F4,3,bottom,right,1114 2730 1525 3392,vertical rectangle behind a seated figure (spans middle and bottom thirds)
+5,F5,1,bottom,right,1063 594 1530 1203,vertical rectangle behind the right-hand figure (spans middle and bottom thirds)
+5,F5,2,bottom,left,125 1680 500 2240,scale-patterned body colour of the large form at left (spans middle and bottom thirds); a small turquoise curl at x 520-560 y 1560-1640 belongs to the same form
+5,F5,3,middle,right,1069 2649 1503 3341,vertical rectangle behind the right-hand seated figure (spans middle and bottom thirds)
+6,F6,1,bottom,center,679 558 1143 1150,vertical rectangle behind the centre seated figure (spans middle and bottom thirds)
+6,F6,2,middle,right,1195 1500 1572 2214,"vertical rectangle behind the right-hand figure, flaked (spans middle and bottom thirds)"
+6,F6,3,middle,center,641 2590 1035 3330,vertical rectangle behind the centre figure holding a looped staff (spans middle and bottom thirds)
+7,F7,1,bottom,right,1090 585 1520 1140,"large rectangular dark blue-green background panel filling the right picture cell behind the right-hand seated figure (spans the middle and bottom thirds of the register; colour reads dark teal/blue, about rgb 63,86,94)"
+9,F9,1,bottom,left,180 565 625 1205,"large rectangular blue-green background panel filling the left picture cell behind the left seated figure (spans the middle and bottom thirds of the register; colour about rgb 90,125,127)"
+11,F11,1,bottom,right,1085 545 1520 1210,large rectangular blue-green background panel filling the right picture cell behind the right seated figure (spans the middle and bottom thirds of the register)
+33,F30,1,bottom,right,1110 790 1440 945,"pale blue-green wash filling the upper tiers of a stepped flat-topped form (red disc on top tier, black disc lower); detector missed it because the wash is pale"
+36,F33,2,bottom,left,329 2057 565 2199,fill of a rounded rectangle (bordered by small circles) that holds a black numeral of 4 dots + 3 bars; dark vertical streaks in the fill
+36,F33,3,bottom,left,302 3180 526 3282,"patch with dark round spots under an oblong animal-like form, inside the left scene's scalloped frame"
+37,F34,2,middle,left,240 1426 766 2349,"tall rectangular panel of turquoise paint filling the left third of the register behind a pale outlined figure, with a striped rounded frame at its foot"
+37,F34,3,bottom,center,620 3228 808 3379,turquoise horizontal stripes filling a U-shaped vessel-like form
+37,F34,3,bottom,right,1244 2793 1369 3424,teardrop outline at the top over a long vertical band of turquoise dots/strokes at the left of the right-hand standing figure
+37,F34,3,middle,right,1486 2805 1571 3316,teardrop outline and a dotted vertical turquoise band at the right edge beside the standing figure
+38,F35,2,bottom,left,309 2089 578 2265,"rounded-rectangle patch with darker vertical blue stripes, inside an outlined rounded body; holds the dot/bar group 2-05"
+38,F35,2,bottom,right,1010 1955 1495 2310,horizontal wavy stripes/patches forming a ground behind the winding long body
+38,F35,3,middle,right,1150 2870 1480 3195,dull grey-blue vertical stripes flanking the figure inside the right compartment frame (low saturation; missed by the auto detector)
+39,F36,1,bottom,left,244 537 746 1177,"six vertical bands (x about 250, 325, 405, 575, 650, 725) with dotted columns, framing a left-hand panel; spans middle and bottom thirds"
+39,F36,2,middle,left,222 1607 710 2312,vertical bands and patches filling a left-hand panel behind a figure (rectangular blue-green field)
+39,F36,2,bottom,center,744 2188 1112 2320,horizontal stripes (with red stripes) forming a strip under the seated figure's form
+39,F36,3,middle,center,770 2750 890 2830,small dull blue-green touches around a figure's head (low saturation; missed by the auto detector)
+39,F36,3,bottom,center,800 3120 1070 3350,"dotted blue vertical line (x 805, y 3120..3210) and small patches inside the long curved object at the bottom (low saturation)"
+40,F37,1,bottom,center,688 615 1063 1182,"vertical bands (x about 700, 765, 865, 955, 1045) flanking the central figure, below the rectangular framed motif; spans middle and bottom thirds"
+40,F37,2,bottom,right,1169 1972 1578 2322,horizontal stripes and patches around an abraded crouching figure group at right
+40,F37,3,bottom,center,721 2936 1070 3444,vertical bands flanking the central seated figure (x 721..762 and 1038..1070) with dotted blue columns between
+41,F38,2,bottom,left,388 1661 719 2216,"vertical bands and dotted columns behind the left figure, under a rectangular framed sign panel (spans middle and bottom thirds)"
+41,F38,2,middle,center,791 1577 1145 2092,wavy vertical lines flanking the centre figure
+41,F38,3,middle,left,237 2680 661 3150,thin wavy and dotted vertical lines framing the left compartment around the standing figure
+41,F38,3,bottom,left,320 3195 610 3275,basin-shaped fill inside an outlined rimmed form under the left figure
+42,F39,1,middle,center,672 482 1032 1140,"vertical bands (left band straight, right band wavy) with dotted columns flanking the centre figure; spans middle and bottom thirds"
+42,F39,2,bottom,left,259 1942 360 2209,wavy vertical band and dotted column behind the left figure
+42,F39,2,bottom,right,1151 1679 1479 2122,"vertical bands and dotted columns flanking the right figure, under a rectangular framed sign panel (spans middle and bottom thirds)"
+42,F39,3,bottom,left,232 2876 590 3323,"vertical bands (left straight, right wavy) with dotted columns flanking the left figure, under a framed sign panel"
+42,F39,3,bottom,right,1269 3211 1394 3275,fill inside an oval rimmed form under the seated right figure
+43,F40,1,bottom,center,471 1014 815 1166,wavy-banded rectangular patch under the left figure's boat-like form (straddles the left/center third boundary; centre x 643)
+43,F40,3,bottom,left,338 3163 713 3368,"wavy-banded patch under the left figure's boat-like form, enclosing a rounded sign"
+44,F41,1,middle,left,347 596 591 928,"figure body colour (left seated figure, face, torso and legs)"
+44,F41,2,top,center,761 1361 809 1468,small fill inside one glyph block of the second glyph row
+44,F41,2,bottom,left,208 1595 628 2281,tall vertical background band with wavy strokes and dotted rows behind the left figure (spans the middle and bottom thirds; bbox centre at the boundary)
+44,F41,2,middle,center,677 1595 1068 2244,"tall vertical background band with wavy strokes and dotted rows behind the middle figure, drawn as strips at both sides"
+44,F41,3,middle,center,762 2811 1013 3124,figure body colour (middle seated figure)
+49,F46,R1,middle,right,1067 668 1145 714,patch on the head ornament above the face
+49,F46,R1,middle,center,1030 990 1100 1050,band on the forearm/wrist reaching to the vessel
+49,F46,R1,bottom,center,943 1266 994 1337,curled scroll patch at the lower left of the seated figure
+49,F46,R3,middle,center,863 2158 1089 2453,alternating turquoise segments around a large ring/disc held at left
+49,F46,R3,top,right,1217 1984 1272 2131,patches on the head ornament
+49,F46,R3,middle,right,1214 2336 1366 2387,horizontal band across the waist of the crouching figure
+49,F46,R3,middle,right,1088 2383 1398 2508,small patches on garment and limbs
+49,F46,R4,top,right,1010 2930 1470 3060,"scattered patches in the worn red-ground scene, including a round turquoise disc at ~(1205,3030)"
+49,F46,R4,middle,right,1090 3100 1350 3200,scattered patches
+49,F46,R4,bottom,right,1080 3220 1430 3305,scattered patches
+50,F47,R2,top,right,1169 680 1478 926,patches on the head ornament and headdress of the seated figure
+50,F47,R2,middle,center,961 882 1038 1115,bands on a tall flared vessel at left
+50,F47,R2,middle,right,1068 957 1441 1146,"patches on forearm, chest and back"
+50,F47,R2,middle,right,1180 1000 1460 1380,pale blue-green wash on the figure's body and legs (weak hue)
+50,F47,R2,bottom,right,1256 1176 1396 1233,band across the knee/thigh
+50,F47,R2,bottom,right,995 1276 1491 1459,patches on a scroll at lower left and on the bench/seat
+50,F47,R4,top,center,880 1860 1050 1920,long wavy band with a pointed end at left
+50,F47,R4,middle,center,900 1876 1060 2330,"patches on a masked head set on an upright at left, with a hanging streamer"
+50,F47,R4,top,right,1112 1952 1476 2120,patches on the kneeling figure's head ornament and shoulder
+50,F47,R4,bottom,right,1228 2344 1383 2392,belt band
+50,F47,R4,bottom,right,1241 2409 1424 2552,"patches on the lower garment, legs and feet"
+50,F47,R4,bottom,center,914 2408 1002 2442,bindings on the staff held at lower left
+50,F47,R6,middle,right,829 2871 1535 3389,rectangle: dark blue/blue-green ground filling the whole panel (bluer and darker than the turquoise elsewhere)
+50,F47,R6,top,right,1230 2930 1430 3110,"turquoise bent form on the animal's back, with a capped head-like top"
+51,F48,R2,middle,right,893 646 1545 1457,rectangle: dark blue/blue-green ground filling the whole panel (darker and bluer than the turquoise on figures)
+51,F48,R2,top,right,1214 661 1516 838,long band across the top of the panel and patches on the head ornament
+51,F48,R2,top,right,1270 860 1438 968,ear ornament and beads at the neck
+51,F48,R2,middle,right,1158 1043 1535 1410,"patches on the body, knee and bench"
+51,F48,R3,middle,center,881 1929 1051 2116,bands on a tall upright form at the left of the scene
+51,F48,R3,middle,right,968 2148 1419 2501,"small patches on figures' collars, arms and garments, and a disc at lower left"
+51,F48,R4,top,center,1063 2930 1274 3051,patches on a figure's head and arm
+51,F48,R4,middle,right,922 3096 1323 3199,rounded patches on overlapping pale forms
+51,F48,R4,bottom,center,956 3220 1100 3330,cluster of small turquoise beads/patches
+52,F49,R1,middle,center,920 770 1060 1110,"pale blue-green upright plant-like form with red inner marks, left of the seated figure"
+52,F49,R1,middle,right,1072 790 1280 937,long sinuous band (body of the creature-like form) above the figure's head
+52,F49,R1,middle,right,1302 788 1526 1050,striped plume/band block behind and right of the head
+52,F49,R1,middle,right,1198 982 1271 1096,diagonal rod at the face
+52,F49,R1,bottom,center,901 1216 983 1300,curved band low at left
+52,F49,R1,bottom,right,1430 1090 1530 1340,dotted outline of tall rounded upright object behind the figure
+52,F49,R1,bottom,right,960 1270 1534 1497,frame bars of the bench/platform under the figure (spans center and right thirds)
+52,F49,R2,middle,center,905 1935 1085 2075,blue bands at the tops of the held shafts and a small blue head-like form with an eye beside them
+52,F49,R2,middle,right,1209 1945 1510 2190,small pieces in the headdress and a hooked element at upper right
+52,F49,R2,bottom,right,1216 2209 1293 2280,collar/chest band
+52,F49,R2,bottom,right,1090 2355 1364 2479,belt and sash bands on the body
+52,F49,R2,bottom,right,1016 2485 1425 2571,bands on legs and ankles
+52,F49,R3,bottom,right,842 2876 1541 3377,blue-green ground filling the whole picture frame (spans middle and bottom thirds; frame has no red top line)
+52,F49,R3,bottom,right,1250 2990 1460 3350,pale blue-green body/leg colour and bands of the figure at right
+52,F49,R3,bottom,center,1030 3100 1220 3225,string of round blue-green beads across the figures
+53,F50,L2,top,left,640 2375 770 2435,blue-green fill inside the red-outlined oval sign of the black grid
+53,F50,R1,middle,right,841 700 1531 1496,"blue-green ground filling the whole picture 1 frame (spans middle and bottom thirds, center and right thirds)"
+53,F50,R1,middle,right,1368 780 1536 990,blue-green head-ornament pieces of the right figure
+53,F50,R1,bottom,center,949 1345 1440 1480,blue-green seat/bench bars under the figures
+53,F50,R2,middle,center,871 1975 990 2290,blue-green bands on the held staff
+53,F50,R2,middle,right,1136 1973 1491 2200,blue-green headdress and arm pieces
+53,F50,R2,bottom,right,1141 2137 1332 2409,blue-green round beads and belt bands on the body
+53,F50,R2,bottom,left,824 2474 997 2587,"snouted head with open jaws, blue-green body colour, at the end of the lower-left leg"
+53,F50,R2,bottom,right,1141 2490 1386 2566,blue-green leg/ankle bands
+53,F50,R3,middle,center,1016 2991 1111 3112,blue-green elongated oval object with dark spots near the top center
+53,F50,R3,middle,right,1317 2969 1487 3073,blue-green headdress bands at right
+53,F50,R3,middle,left,907 3051 975 3100,blue-green wrist band at left
+61,F58,MR3,middle,right,1035 2995 1288 3148,"rectangle filling the left box, holding a red sideways numeral and a rounded sign"
+61,F58,MR3,middle,right,1312 2995 1548 3152,"rectangle filling the right box, holding a red sideways numeral and a rounded sign"
+63,F60,1,top,left,250 185 880 660,rectangle filling the left glyph box behind six glyph blocks (spans into the centre third; paint flaked at the left part x 250-400)
+65,F61,1,top,center,720 160 1145 705,"rectangle painted turquoise holding black glyph strokes, paint heavily flaked"
+69,F65,1,bottom,left,215 945 655 1860,"vertical band of turquoise drip-like strips (x ~250-275, ~330-400, ~525-575, ~600-645) and a dotted top edge, framing/behind the left standing figure; spans the middle and bottom thirds"
+69,F65,2,bottom,left,245 3170 690 3365,"patch under the left seated figure's spotted seat, partly flaked, with dark shapes inside"
+70,F66,1,bottom,center,640 1185 1055 1875,"vertical band of turquoise streaks with dark blue-green dots in columns (rain-like), below the framed three-compartment sign block and behind/left of the central kneeling figure; wide part x 655-1050 to y ~1460, then a narrower strip x 640-780 down to the rule"
+71,F67,1,middle,left,290 1025 525 1075,row of turquoise blobs just under the framed post structure at top left
+71,F67,1,bottom,left,220 1140 410 1840,"vertical turquoise area with wavy/blotched edges at the left of the red-bodied left figure, running down to the rule"
+71,F67,1,bottom,right,1160 1330 1325 1835,"turquoise crook-shaped line: hook at top, vertical down the left side, short base along the rule, framing a small figure"
+71,F67,2,bottom,right,1095 3150 1515 3365,"turquoise fill of a box under the right figure (box top drawn as a black line at y ~3100 with small hooks below it), with rounded forms drawn inside; lower right lost"
+72,F68,1,bottom,left,440 765 690 1880,"vertical turquoise streaks with dark dots in columns (rain-like), from just under the number row down past the left figure and over the front of its seat to the rule"
+72,F68,1,bottom,center,690 1100 1010 1860,"vertical turquoise streaks with dot columns behind the central kneeling figure, below the hanging curling form"
+72,F68,1,bottom,right,1060 1030 1545 1800,"vertical turquoise wavy streaks alternating with dot columns behind the right kneeling figure, below the right framed sign block"
+73,F69,L1,bottom,left,255 1100 700 1875,"figure/body colour: turquoise horizontal stripes on the spiky striped figure's raised arm, body and feet (the other half of the body striped red/peach)"
+73,F69,M1,middle,center,742 340 1090 1920,tall turquoise rectangle panel holding two columns of glyph blocks and numbers; upper part (y ~340-1010) heavily abraded
+75,F71,R1,middle,right,1205 740 1360 1075,"three thin broken vertical blue-green strokes (x ~1220, ~1290, ~1345) running through a number zone"
+75,F71,R2,middle,right,1100 2760 1330 3200,"two or three broken vertical blue-green strokes with drips and blobs (x ~1170, ~1250, ~1310) running through a number zone"
+76,F72,1,middle,center,740 720 1110 1090,field of thin vertical dotted blue-green strokes (about 8) running through the number band
+76,F72,1,middle,right,1300 740 1500 1060,field of thin vertical dotted blue-green strokes mixed with black dots
+76,F72,1,bottom,center,785 1165 850 1235,small blue-green patch inside framed box 4
+76,F72,3,bottom,right,1290 2780 1470 3350,a straight blue-green vertical strip at x ~1300 (y 2800-3350) plus broken vertical streaks at x ~1350 and ~1450
+77,F73,1,middle,center,680 745 865 1060,four or five thin vertical blue-green strokes running through number column c3
+77,F73,1,bottom,center,685 1130 840 1255,blue-green strokes and dots inside red framed box 3
+77,F73,3,middle,left,540 2810 665 3265,"two vertical blue-green strokes (one dotted, one wavy) through number column c2 down into the cartouche row"
+77,F73,3,middle,center,930 2790 1110 3275,"three vertical blue-green strokes (wavy, dotted, beaded) through number column c4"
+77,F73,3,middle,right,1200 2790 1375 3225,three vertical blue-green strokes with a hooked top through number column c5
+78,F74,1,top,center,340 750 1500 985,"horizontal rectangular band framed in turquoise with spots, divided into panels holding signs (orange rings, crossed bars, dot rosette)"
+78,F74,1,top,left,340 760 540 1200,"scaled turquoise head-like block at the left end of the band, with a white curl"
+78,F74,1,middle,left,220 1250 610 3265,"tall spotted turquoise long-bodied form with branching side projections, head-like top with scaled turquoise and orange hanging element (y 1250-1510)"
+78,F74,1,middle,center,600 990 900 1610,"spotted turquoise long form hanging from the band, with side projections"
+78,F74,1,middle,right,1100 990 1510 1800,"spotted turquoise long form hanging from the band, with side projections, partly behind the upper figure"
+78,F74,1,middle,center,640 1260 1130 1460,coiled turquoise long-bodied form forming the upper figure's headdress
+78,F74,1,middle,center,600 1830 770 2120,"turquoise column under a white bowl, with dot rows and signs"
+78,F74,1,middle,center,800 1430 1300 1760,"figure details of the upper figure: face/ear patch, wrist band, cape trim and shoulder"
+78,F74,1,bottom,left,480 2460 585 2860,turquoise rods of the vertical implement held by the lower figure
+78,F74,1,bottom,center,580 2600 1180 3200,"figure details of the lower figure: sleeve, arm bands, chest, knee and ankle bands"

@@ -1,0 +1,47 @@
+{
+ "page": 64,
+ "legibility": "faded/blank",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [],
+ "oval_columns": [],
+ "page_notes": "All seven tiles checked: no painted content survives. The surface is an abraded whitish-grey ground with broad pinkish/tan mottling over the whole field (x 160-1540, y 260-3330); the upper corners (y 130-600 outside x 380-1270) and a strip along the bottom (y 3290-3370) are bare darker fibre with the ground lost. No red rule: the strongest horizontal red row covers only 6/100 of the width (y 3153) and the strongest vertical 3/100 (x 494), both from the diffuse pink mottling, not lines. No black outlines, glyphs, figures, turquoise, ovals or chains. Not counted as numerals: isolated round dark specks scattered at random (e.g. x 300 y 1925, x 540 y 1985, x 1170 y 2055, x 910 y 1775, x 705 y 2615, x 485 y 3250, x 1310 y 3155), single and unaligned; a loose cluster of about 12 soft grey-brown blotches with diffuse edges at x 1270-1360, y 2425-2505 (stain/mould-like, irregular spacing, not black paint); a few tiny red-brown flecks at x 840-950, y 1060-1115 (irregular stain). Larger grey patches where the ground surface is lost: x 990-1180 y 1280-1350, x 1100-1180 y 2350-2450 and x 1090-1220 y 2570-2640.",
+ "inventory_check": {
+  "A": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "B": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "C": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "D": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "E": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "I": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  }
+ }
+}

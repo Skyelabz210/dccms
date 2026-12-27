@@ -34,7 +34,7 @@ L1–L9, T1–T3, X2–X7 register laws and the mod-p zero-shadow theorem (need 
 
 ## D. Exploration 1: where the one day lives (his direction, 22 Dec 2:38 AM: the documents are search directions)
 
-> **Not his system (his correction, 22 Dec 3:09 AM); redone properly in section I:** this section totals the register on the number line and reads residues of that total. It is not a CRAM run and nothing in it stands as a finding about his architecture. Only section G runs on the Safe Basis tray.
+> **Not his system (his correction, 22 Dec 3:09 AM); the run built to his specification is section K, rerun in section L:** this section totals the register on the number line and reads residues of that total. It is not a CRAM run and nothing in it stands as a finding about his architecture.
 Data: his half-cycle station transcription (dccms research/dresden_theory_of_one_reading/data/stations_from_his_halfcycle_zip.csv), steps read as written step + the two-lane K-Elimination displacement (the reading's own method). Script `checks/running_drift.py`, output beside it.
 - Running count: after each station, days so far minus months so far × the lunar month. Under all three month values tried (Palenque 2392/81, Copán 4400/149, mean 29.530588853 as an exact rational) the running difference stays inside one day for all 69 stations: [−1.000, +0.802], [−0.732, +0.946], [−0.888, +0.862].
 - 11,960 = 405 × 2392/81 exactly. 11,959 is the whole-day floor of 405 × 4400/149 (11,959 + 109/149) and of 405 × the mean month (11,959.8885). So the written path ends at the floor of the lunar count under two of the three month values.
@@ -44,7 +44,7 @@ Reading (mine): the fraction of a day per half-year is carried as a bounded runn
 
 ## E. Fixed test of the carry rule (22 Dec, 3 AM)
 
-> **Not his system (his correction, 22 Dec 3:09 AM); redone properly in section I:** this section totals the register on the number line and reads residues of that total. It is not a CRAM run and nothing in it stands as a finding about his architecture. Only section G runs on the Safe Basis tray.
+> **Not his system (his correction, 22 Dec 3:09 AM); the run built to his specification is section K, rerun in section L:** this section totals the register on the number line and reads residues of that total. It is not a CRAM run and nothing in it stands as a finding about his architecture.
 Framing (his): the codex is a register machine, not a calendar. The table is read as a register driven at a fixed rate, carrying a fractional remainder and spending it as a 178 (a carry) instead of a 177.
 - Rate fixed before scoring from the codex's own written closing total: 11,960 over 405 → 2392/81. Three carry rules stated before scoring, applied station by station on the codex's own running total. Script `checks/fixed_carry_test.py`.
 - R1, carry when it brings the total nearest the rate line: 19 carries predicted, 5 of the 7 real 178s hit (stations 7, 14, 23, 52, 60), 14 false alarms; chance of ≥ 5 hits ≈ 0.028.
@@ -55,7 +55,7 @@ Status: off by one, not wrong. The carry clusters where the register is behind, 
 
 ## F. Lane-trigger test: does the carry (178) follow a residue of the register state? (22 Dec, 3:10 AM)
 
-> **Not his system (his correction, 22 Dec 3:09 AM); redone properly in section I:** this section totals the register on the number line and reads residues of that total. It is not a CRAM run and nothing in it stands as a finding about his architecture. Only section G runs on the Safe Basis tray.
+> **Not his system (his correction, 22 Dec 3:09 AM); the run built to his specification is section K, rerun in section L:** this section totals the register on the number line and reads residues of that total. It is not a CRAM run and nothing in it stands as a finding about his architecture.
 Directions from his pasted Hidden Carry note: hidden carry K / v37, the Sqr shadow floor(r²/p), mod 5/13/23 lane states. Scripts `checks/lane.py`, `checks/lane_behind.py`, outputs beside them.
 - 24 features of the state before each of the 60 six-month steps (running total D mod 5, 13, 20, 23, 36, 37, 73, 260; months mod 5, 13, 23, 37; station mod 5, 13, 23, 37; K = ⌊D/36⌋ mod 37; v37 = (D mod 36 − K) mod 37; shadows ⌊r²/13⌋, ⌊r²/23⌋, ⌊r²/37⌋; previous written coefficient and sign; the 20/13 K of D). Score: how many non-carry steps share the carries' classes; 4,000 random 7-subsets per feature.
 - Best: station mod 23 (p = 0.0077), shadow ⌊r²/23⌋ (0.033), K mod 37 (0.079). Line after 24 tests: 0.0021. None clears it. Inside the steps where the register is behind, nothing goes below 0.10.
@@ -74,6 +74,8 @@ Rerun (`checks/safe_basis_tray.py`): the running register held lanewise on the S
 Reading: the 178 leans toward the steps where the plain step would carry lanes 2 and 5, the two primes of the 5-seam and of 10; not settled by itself. The sister-tray choice is the open piece.
 
 ## H. Rerun with his corrections (22 Dec, 3:20 AM)
+
+> **Not his system (his correction, 22 Dec 3:17 AM, on sister trays that are not phase-locked; mark added 27 Dec):** the three sister pairs here (36/37, 260/261, 520/23) were never phase-locked to the Safe Basis. Each K was read from a sister and its own anchor, so the primary tray was stepped and never used in a carry read, and nothing passed between primary and sister. Its results are not findings about his architecture. The run built to his specification is section K, rerun through the contract module in section L. Kept as the record of what was run.
 Script `checks/sister_tray_kelim.py`, output beside it.
 - Start: the codex's own zero. Its upper row writes the running count from the table's start (157/177, 353, 502, 674, 856, 1,033, 1,211 …), so every lane starts at 0 as the codex's own zero, not mine.
 - Held lanewise only (the integer is never formed); Safe Basis {2,3,5,7,11,13} untouched.

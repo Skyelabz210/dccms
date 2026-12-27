@@ -1,0 +1,520 @@
+{
+ "page": 41,
+ "legibility": "legible",
+ "auto_rules_confirmed": [
+  1141,
+  2234
+ ],
+ "auto_rules_rejected": [],
+ "rules_added": [
+  {
+   "y": 85,
+   "x_from": 500,
+   "x_to": 1500,
+   "kind": "faded"
+  },
+  {
+   "y": 3350,
+   "x_from": 210,
+   "x_to": 1550,
+   "kind": "partial"
+  }
+ ],
+ "registers": [
+  {
+   "id": "1",
+   "y_top": 85,
+   "y_bottom": 1141,
+   "bounded_by": "faded top frame rule (visible x 500..1500) / rule (visible from x 190; auto run x 400..1556)",
+   "zones": [
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "1-01",
+     "x": 1365,
+     "y": 280,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "three dots in a column at x 1365 (y 235, 282, 322), no bar; prefixed to the glyph block x 1380..1460 of glyph row 2"
+    },
+    {
+     "id": "1-02",
+     "x": 590,
+     "y": 387,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "reason": "the left end of the bar and the surface above it (x 520..650, y 340..375) are partly abraded; dots may be lost",
+     "note": "bar x 523..655, y 387"
+    },
+    {
+     "id": "1-03",
+     "x": 793,
+     "y": 425,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "bar x 696..890, y 425; blank intact surface above"
+    },
+    {
+     "id": "1-04",
+     "x": 1006,
+     "y": 395,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "bars x 917..1095 at y 383 and 406"
+    },
+    {
+     "id": "1-05",
+     "x": 1241,
+     "y": 420,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots (1182,406),(1309,402); bar x 1150..1332, y 438"
+    },
+    {
+     "id": "1-06",
+     "x": 1458,
+     "y": 407,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 1390, 1440, 1485, 1527 at y 407; no bar"
+    }
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []
+  },
+  {
+   "id": "2",
+   "y_top": 1141,
+   "y_bottom": 2234,
+   "bounded_by": "rule / rule",
+   "zones": [
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "2-01",
+     "x": 280,
+     "y": 1290,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "oval_column",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "left margin column: dot (280,1272) over bar x 217..345, y 1305, at the head of the 5-oval column; gap of about 125 px to the first oval (a faint grey spot at (315,1350) between, not counted)"
+    },
+    {
+     "id": "2-02",
+     "x": 1385,
+     "y": 1352,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "three dots in a column at x 1385 (y 1317, 1350, 1387), no bar; prefixed to the glyph block x 1410..1510 of glyph row 2"
+    },
+    {
+     "id": "2-03",
+     "x": 465,
+     "y": 1490,
+     "dots": 1,
+     "bars": 3,
+     "shell": false,
+     "value": 16,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dot (457,1447); bars x 370..560 at y 1482, 1505, 1525"
+    },
+    {
+     "id": "2-04",
+     "x": 663,
+     "y": 1480,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 605, 650, 687, 725 at y 1462; bar x 572..755, y 1497"
+    },
+    {
+     "id": "2-05",
+     "x": 862,
+     "y": 1491,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 792, 867, 930 at y 1477; bar x 777..947, y 1505"
+    },
+    {
+     "id": "2-06",
+     "x": 1066,
+     "y": 1487,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 1000, 1045, 1090, 1132 at y 1487; no bar"
+    },
+    {
+     "id": "2-07",
+     "x": 1262,
+     "y": 1488,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dot (1252,1460); bars x 1180..1345 at y 1490 and 1515"
+    },
+    {
+     "id": "2-08",
+     "x": 1455,
+     "y": 1487,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots (1420,1487),(1490,1487)"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "bottom",
+     "hpos": "left",
+     "bbox": [
+      388,
+      1661,
+      719,
+      2216
+     ],
+     "shape": "vertical bands and dotted columns behind the left figure, under a rectangular framed sign panel (spans middle and bottom thirds)"
+    },
+    {
+     "vpos": "middle",
+     "hpos": "center",
+     "bbox": [
+      791,
+      1577,
+      1145,
+      2092
+     ],
+     "shape": "wavy vertical lines flanking the centre figure"
+    }
+   ],
+   "figure_animal": [],
+   "chains": []
+  },
+  {
+   "id": "3",
+   "y_top": 2234,
+   "y_bottom": 3350,
+   "bounded_by": "rule / bottom frame rule",
+   "zones": [
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "3-01",
+     "x": 327,
+     "y": 2595,
+     "dots": 0,
+     "bars": 3,
+     "shell": false,
+     "value": 15,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "bars x 240..415 at y 2570, 2595, 2622"
+    },
+    {
+     "id": "3-02",
+     "x": 495,
+     "y": 2600,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "three ring-like red dots in a column at x 472 (y 2565, 2600, 2635) left of two vertical red bars at x 501 and 526 (y 2550..2660); a rounded sign follows at (600,2620)"
+    },
+    {
+     "id": "3-03",
+     "x": 790,
+     "y": 2592,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots x 712, 767, 820, 862 at y 2575; bar x 695..885, y 2610"
+    },
+    {
+     "id": "3-04",
+     "x": 948,
+     "y": 2580,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "four dots in a column at x 935 (y 2540..2612) left of a vertical bar at x 962 (y 2527..2635); a rounded sign follows at (1050,2620)"
+    },
+    {
+     "id": "3-05",
+     "x": 1251,
+     "y": 2585,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dot (1252,2557); bars x 1162..1340 at y 2595 and 2615"
+    },
+    {
+     "id": "3-06",
+     "x": 1385,
+     "y": 2573,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "two dots in a column at x 1370 (y 2535, 2600) left of a vertical bar at x 1400 (y 2522..2625); a rounded sign follows at (1470,2620)"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "middle",
+     "hpos": "left",
+     "bbox": [
+      237,
+      2680,
+      661,
+      3150
+     ],
+     "shape": "thin wavy and dotted vertical lines framing the left compartment around the standing figure"
+    },
+    {
+     "vpos": "bottom",
+     "hpos": "left",
+     "bbox": [
+      320,
+      3195,
+      610,
+      3275
+     ],
+     "shape": "basin-shaped fill inside an outlined rimmed form under the left figure"
+    }
+   ],
+   "figure_animal": [
+    {
+     "figure_rel": "above",
+     "animal_facing": "left",
+     "form": "small elongated form with an eye-like mark at its left end, at the rim of the blue-green basin",
+     "note": "uncertain: the small form (x 460..600, y 3150..3210) is too worn to confirm as animal-like; the standing figure is above/beside the basin with a diagonal implement reaching into it"
+    },
+    {
+     "figure_rel": "above",
+     "animal_facing": "right",
+     "form": "large head-shaped form: big dark-rimmed round eye, toothed mouth, curled projection at right, dotted outlines",
+     "note": "figure sits on it as a seat (x 1240..1540, y 3150..3330); the head may be shown frontally rather than facing right"
+    }
+   ],
+   "chains": []
+  }
+ ],
+ "oval_columns": [
+  {
+   "register": "2",
+   "x_center": 290,
+   "y_top": 1440,
+   "y_bottom": 2100,
+   "count": 5,
+   "at_left_margin": true,
+   "y_centers": [
+    1485,
+    1622,
+    1760,
+    1900,
+    2050
+   ],
+   "paired_ovals": 1,
+   "pair_detail": "oval 1 has the red group 2-01 (value 6) above it, gap about 125 px with only a faint grey spot between; ovals 2-5 have nothing beside or above. If 'directly above' must be within one oval height, paired_ovals = 0"
+  }
+ ],
+ "page_notes": "Register 2 has a narrow left margin column (x about 190..360) holding a red 6 over a column of 5 ovals; the glyph rows and scenes start at x about 360. Register 3 number band: three triples of (black upright group, red sideways group, rounded sign) \u2014 the signs at (600,2620), (1050,2620), (1470,2620) form a horizontal row, not a column. Scenes in each register are divided into three compartments by faint vertical lines. Register 1 upper-left (x 150..680, y 90..470) is abraded, taking the left part of both glyph rows. Register 1 centre: crouching figure with an animal-like head (large dark curved snout, round eye) holding a long horizontal object \u2014 one composite figure, not counted as a figure-animal pair. Register 2 right: two rounded block forms near the right figure's feet (x 1250..1480, y 2090..2220). Register 3 centre: figure under a rectangular frame beside a tall pole with a round knot (x 1000..1050). Not counted: three small dots in a triangle under a register 3 glyph at (1415..1440, 2495); ring-and-dot subfixes under glyph rows; dark strokes inside a register 1 glyph block at (737..765, 270..300).",
+ "inventory_check": {
+  "A": {
+   "verdict": "agrees",
+   "quote": "Three stacked horizontal registers are separated by thick red horizontal bands",
+   "pixels": "Rules at 1141 and 2234 confirmed; bottom frame rule at y about 3350."
+  },
+  "B": {
+   "verdict": "agrees",
+   "quote": "Turquoise/blue-green pigment survives in vertical wavy marks and in the lower-left basin-like area.",
+   "pixels": "Vertical bands/wavy lines in register 2 left and centre and register 3 left; basin fill in register 3 left."
+  },
+  "C": {
+   "verdict": "agrees",
+   "quote": "A narrow column of outlined signs is visible along the left side.",
+   "pixels": "5 ovals in the register 2 left margin column (x 290, y 1440..2100), with a red 6 above."
+  },
+  "D": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "No chain; held rods/clubs/poles are not made of repeated links."
+  },
+  "E": {
+   "verdict": "agrees",
+   "quote": "At left, a large profile figure stands or crouches beside turquoise-colored wavy vertical marks and a blue-green basin- or pool-like shape ... At right, a profile figure ... sits or crouches upon/against a large face-shaped support.",
+   "pixels": "Both recorded: figure above the basin with a small worn elongated form (uncertain), and figure seated on the animal-like head form."
+  },
+  "I": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "All registers carry numbers and pictures."
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "Oval column has at most one paired oval (red 6 above oval 1)."
+  }
+ }
+}

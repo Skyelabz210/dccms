@@ -25,6 +25,10 @@ Every test below scores against a baseline computed the same way on shuffled or 
 - E1. From photopic to scotopic vision, red ink and maroon lose more luminance against the ground than turquoise does. Under scotopic vision red ink falls inside the span between the two blacks, so the red and black lanes read as one, while turquoise stays apart from both.
 - E2. The eclipse-table pages (PDF 54–61, F51–F58) and the F46–F50 pictures change their readable content differently from the rest of the codex as the light drops.
 
+**The eclipse table's pictures** (added 17 December, 00:12 UTC, before any of their values were computed):
+- E3. In each of the seven pictures drawn as a band over a frame with one heavy black side, at least three quarters of the frame's heavy black lies on one side of its vertical midline, except F55, where the black runs around the frame.
+- E4. The light side of those frames is bare page, not white paint: its median lightness sits below the page ground + 24, the threshold used for painted white in section 3.
+
 Predictions R1–E2 above were written at 19:25 UTC, before any of the values below were computed. Every number below is an integer or an exact fraction. Each section keeps **Measured**, **His reading** and **My interpretation (Claude)** apart.
 
 ---
@@ -199,6 +203,26 @@ Red ink margin above the black lane, per mille of the ground (median, range):
 | full moon 0.3 lux | 7 | 950 | 3 | 413 |
 | total lunar eclipse | 0 | 27 | 0 | 11 |
 
+### Measured: the eclipse table's own pictures (17 December, step 1)
+Cut from the WDL facsimile with no scaling or color change: `crops/eclipse_pictures/`, boxes in `eclipse_pictures.csv`. The eclipse table (PDF 54–61, F51–F58) carries ten pictures: seven drawn as a band over a frame with one heavy black side, and three figures (seated on F53, hanging from a band on F53, seated with limbs spread on F58). PDF 54 [F51] has none. F58 also has a turquoise panel of glyphs at its foot.
+
+In each of the seven frames (box in `eclipse_sign_halves.csv`, band above and tails below left out), black = Y ≤ 100 and saturation < 64; heavy black = black that survives a 5 × 5 opening, so outlines drop out. The light side is the half with less heavy black; painted white = saturation < 48 and Y ≥ the page ground + 24 (section 3's rule).
+
+| crop | page | heavy black, left / right (px) | share on the heavy side (‰) | light side: median Y / page ground | light-side px at painted-white level |
+|---|---|---|---|---|---|
+| PDF55_F52_lower_left | F52 | 0 / 2,961 | 1,000 right | 188 / 211 | 0 of 15,170 |
+| PDF57_F54_lower_right | F54 | 6,200 / 0 | 1,000 left | 186 / 218 | 0 of 18,957 |
+| PDF58_F55_upper_left | F55 | 1,658 / 1,914 | 535 (around the frame) | 186 / 216 | 8 of 13,332 |
+| PDF59_F56_upper_left | F56 | 3,726 / 0 | 1,000 left | 217 / 224 | 75 of 18,050 |
+| PDF59_F56_lower_left | F56 | 10 / 3,227 | 996 right | 191 / 224 | 0 of 8,625 |
+| PDF60_F57_upper_right | F57 | 60 / 9,050 | 993 right | 192 / 211 | 39 of 17,290 |
+| PDF60_F57_lower_mid | F57 | 119 / 2,948 | 961 right | 204 / 211 | 0 of 7,420 |
+
+- Six frames put 961‰ or more of their heavy black on one side: right on F52, F56 lower, F57 upper and F57 lower; left on F54 and F56 upper. F55's black runs around the frame (535‰ right). E3 holds.
+- Every light side sits at or below its page ground (median Y 186–217 against ground 211–224), and at most 75 of its pixels (5‰) reach the painted-white level. The light side is bare page, not white paint. E4 holds.
+- Scholars call this picture the eclipse sign (a sky band over a dark and a light panel) [epigraphic]; that label is kept in its own column of `eclipse_sign_halves.csv` and steers nothing here.
+- Under the eight lights of this section, black fill stays at 65–70‰ and the bare page at 1,000‰ (both are neutral paints), so the black and light sides keep the same contrast in every light, while the red ink around them falls from 314‰ in daylight to 260‰ at 0.05-lux full-moon light (248‰ in pure night vision).
+
 ### His reading
 The codex was meant to be used, at least in one application, "during the changing light of solar or lunar eclipses", "amplified by their knowledge of color indices", with Maya blue's "distinct, phosphorus-type blue"; "it does glow especially during eclipse lighting"; the black variations matter under eclipse light. The paint is flat; light color and level are the variables.
 
@@ -232,6 +256,8 @@ The codex was meant to be used, at least in one application, "during the changin
 | B2 F71 strokes mark numerals | they run beside one table column each (2, 13 / 10, 1); too few to score | – |
 | E1 red sinks into the black lane, turquoise stays apart | holds (red enters the black lane below m = 1,168/10,000; dark turquoise rises 208 → 276) | – |
 | E2 eclipse table and F46–F50 change differently | holds: eclipse-table red holds longest; F46–F50 red merges soonest | 299 of 10,000 at totality; 85 at full moon |
+| E3 each eclipse-sign frame has one heavy black side | holds: 6 of 6 at 961‰ or more on one side; F55 around the frame (535‰) | – |
+| E4 the light side is bare page | holds: median Y at or below the page ground on all 7; painted-white pixels 0–75 (≤ 5‰) | – |
 
 ---
 
@@ -243,5 +269,5 @@ The codex was meant to be used, at least in one application, "during the changin
 5. **The F71/F72 table columns.** Test: full transcription of the F69–F73 tables into the register ledger, then read the stroke-marked column as a place-value stack.
 
 ## Files
-- `red_lane_moduli.csv`, `black_groups_levels.csv`, `white_per_leaf.csv`, `white_ground_gradient.csv`, `turquoise_dots_per_leaf.csv`, `turquoise_dot_clusters.csv`, `eclipse_light_by_class.csv`, `vision_ladder_D65.csv`, `eclipse_light_by_page.csv`
+- `red_lane_moduli.csv`, `black_groups_levels.csv`, `white_per_leaf.csv`, `white_ground_gradient.csv`, `turquoise_dots_per_leaf.csv`, `turquoise_dot_clusters.csv`, `eclipse_light_by_class.csv`, `vision_ladder_D65.csv`, `eclipse_light_by_page.csv`, `eclipse_pictures.csv` (crop boxes of the eclipse table's ten pictures and its turquoise panel), `eclipse_sign_halves.csv` (step 1 measurements)
 - `data/` (JSON results), `scripts/` (all code; integers and fractions only), `checks/checks.py` with `checks/checks.out.txt` (20 PASS), `sources/` (every published number with its URL), `crops/`.

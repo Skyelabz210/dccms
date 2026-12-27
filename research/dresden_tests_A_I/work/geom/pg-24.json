@@ -1,0 +1,23 @@
+{
+ "page": "r140/pg-24.jpg",
+ "gutter_left": 35,
+ "gutter_right": 1683,
+ "x0": 47,
+ "x1": 1671,
+ "y0": 94,
+ "y1": 3400,
+ "hrules": [],
+ "vrules": [
+  {
+   "x0": 47,
+   "x1": 48,
+   "run_px": 484,
+   "y_start": 2063,
+   "y_end": 2546
+  }
+ ],
+ "turq_components": [],
+ "turq_pixels": 0,
+ "red_pixels": 74926,
+ "page_pixels": 5373875
+}

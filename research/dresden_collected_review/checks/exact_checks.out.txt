@@ -1,0 +1,55 @@
+PASS | primorial 8 primes | 9699690
+PASS | phi(30030)=5760, nonunits 24270 | 
+PASS | units share 5760/30030 reduces to 96/499 (19.2%) | 5760/30030 = 192/1001
+PASS | 1001 on (36,37): r=29 s=2 K=27 | 
+PASS | Thm4 exhaustive states grains {1,2,5,8} x signs, X in [0,MA) | states=41472 mismatches=0 (exposition states 43,552)
+PASS | Thm5 (12,18) | pairs 216, compatible 36, lcm 36, mismatches 0
+PASS | Thm5 (77,143) | pairs 11011, compatible 1001, lcm 1001, mismatches 0
+PASS | 59000/59 lanewise | 
+PASS | Thm7 call X=30031 target 242 | 
+INFO | schedule | anchors (37, 73, 145) own-readings ok=False [True, True, False] | with Safe Basis pooled ok=True [True, True, True]
+INFO | schedule | anchors (37, 73, 143) own-readings ok=False [True, True, False] | with Safe Basis pooled ok=True [True, True, True]
+INFO | schedule | anchors (37, 71, 145) own-readings ok=False [True, False, False] | with Safe Basis pooled ok=False [True, False, True]
+INFO | schedule | anchors (37, 71, 143) own-readings ok=False [True, False, False] | with Safe Basis pooled ok=False [True, False, True]
+INFO | schedule | anchors (35, 73, 145) own-readings ok=False [False, True, False] | with Safe Basis pooled ok=False [False, True, True]
+INFO | schedule | anchors (35, 73, 143) own-readings ok=False [False, True, False] | with Safe Basis pooled ok=False [False, True, True]
+INFO | schedule | anchors (35, 71, 145) own-readings ok=False [False, False, False] | with Safe Basis pooled ok=False [False, False, True]
+INFO | schedule | anchors (35, 71, 143) own-readings ok=False [False, False, False] | with Safe Basis pooled ok=False [False, False, True]
+INFO | schedule-frames-pooled | anchors (37, 73, 145) ok=False [True, True, False]
+INFO | schedule-frames-pooled | anchors (37, 73, 143) ok=False [True, True, False]
+INFO | schedule-frames-pooled | anchors (37, 71, 145) ok=False [True, False, False]
+INFO | schedule-frames-pooled | anchors (37, 71, 143) ok=False [True, False, False]
+INFO | schedule-frames-pooled | anchors (35, 73, 145) ok=False [False, True, False]
+INFO | schedule-frames-pooled | anchors (35, 73, 143) ok=False [False, True, True]
+INFO | schedule-frames-pooled | anchors (35, 71, 145) ok=False [False, False, False]
+INFO | schedule-frames-pooled | anchors (35, 71, 143) ok=False [False, False, True]
+PASS | joint periods | 
+PASS | Thm8 single faults detected by 23 | 69/69
+PASS | p=1 mod 4 among basis/anchors/check | 1 mod 4: [5, 13, 17, 37, 73] ; 3 mod 4: [3, 7, 11, 19, 23]
+PASS | roots of 1 mod 143 | [1, 12, 131, 142]
+PASS | orders mod 143 / 145 | ord143(12)=2 ord145(12)=4 ord145(131)=28 ord145(142)=28 12^2 mod 145=144
+PASS | 576 mod 143 = 4; 4+8=12; 4*12=48: 48%11=4, 48%13=9 (=-4) | 
+PASS | 314159, v=177 | 
+PASS | P = 1365*7106 | 
+PASS | product bounds | 
+PASS | 1365^-1 mod 7106 | inverse=177; 7106^-1 mod 1365=1331
+PASS | k(k-1)/2 Garner writes for k=8 | 
+PASS | Maya carriers | 
+PASS | 37960 closures | 
+PASS | page 24 corrections | 
+PASS | NS twists | 
+PASS | gap identity (Euclidean mod), k in [-500,500], r in 0..19 | 
+PASS | F25-F28 first-sign gaps from Eb | [0, 5, 10, 15]
+PASS | pair partners are next sign | 
+PASS | turtle sister row | 
+PASS | turtle select q=5 | 
+PASS | turtle poster shell | 
+PASS | turtle 60061 | 
+PASS | tag D | 2591999993520000
+PASS | lift frames | 
+PASS | 20026 = 2*17*19*31 | 
+PASS | lcm(65,364)=1820, C(18,7)=31824, 4/180=1/45 | 
+PASS | D60 von Staudt | 
+PASS | 58240 = 8.1.14.0 | 
+PASS | eclipse arithmetic | 
+PASS | 1296000 = 360*3600 | 

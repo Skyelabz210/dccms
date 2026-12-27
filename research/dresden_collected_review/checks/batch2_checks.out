@@ -1,0 +1,85 @@
+PASS M1=1365, M2=7106, P19, P23
+PASS exact residues base (2,4,6,1) shadow (1,10,16,13), mod 23 = 2
+PASS poster differs on 6 of 8 lanes :: 6
+PASS Carapace line 104 transcribes poster shadow as (1,9,5,5); poster prints (1,9,11,5)
+PASS M_11 = 881,790 = 11*80,162 + 8; inverse mod 11 = 7 (poster prints 4)
+PASS poster term 9*881,790*4 = 31,744,440 (its own arithmetic)
+PASS poster total 164,510,340 mod P19 = 9,315,300
+INFO the poster's printed 8-lane vector is the state of N :: 6479119
+INFO raw sum of printed residues with correct inverses :: 287770129
+INFO same, with the poster's lane-11 term 31,744,440 :: 263961799
+PASS inv(1365 mod 7106)=177; 177*1365 = 241,605 = 34*7106+1
+PASS inv(15 mod 77)=36
+PASS r1=209, r2=1,495, K=230, 209+230*1365=314,159
+PASS nine-lane raw CRT sum 8,700,936,089 reduces to 314,159 mod P23 :: 8700936089
+PASS sqrt(P19) lies between 3,114 and 3,115 (1365 < it < 7106)
+PASS phi(30,030)=5,760, void 24,270
+PASS 5,760/30,030 rounds to 19.18 percent
+PASS (77,143): 1,001 of 11,011 pairs agree mod 11
+PASS 30,030/11 = 2,730
+PASS 360=-5, 365=0, 576=-8, 584=0 mod 73
+PASS 37,960 = 104*365 = 65*584 = 146*260 = 2,920*13
+PASS Venus table cumulative stations 236, 326, 576, 584 (intervals 236,90,250,8)
+PASS grains are the cofactors of 73: 365/73=5, 584/73=8, gcd(365,584)=73
+PASS 5*584 = 8*365 = 2,920 = 40*73
+INFO Thm10 frame M=72, grain 5, eps +1: anchor A :: (361, 'inverse -eps*c holds', 'K exact')
+INFO Thm10 frame M=72, grain 5, eps -1: anchor A :: (359, 'inverse -eps*c holds', 'K exact')
+INFO Thm10 frame M=72, grain 8, eps +1: anchor A :: (577, 'inverse -eps*c holds', 'K exact')
+INFO Thm10 frame M=72, grain 8, eps -1: anchor A :: (575, 'inverse -eps*c holds', 'K exact')
+PASS 33,280 = 57*584 - 8; 35,620 = 61*584 - 4 = 68,900 - 33,280
+PASS long counts: 33,280 = 4.12.8.0, 68,900 = 9.11.7.0, 35,620 = 4.18.17.0
+PASS 33,280, 35,620, 68,900 are whole Tzolkins (128, 137, 265 x 260)
+PASS 57 + 61 = 118 Venus cycles; 118*584 - 12 = 68,900
+PASS gcd(177,P19)=3 and 3 does not divide 314,159; period 3,233,230; 59 windings
+INFO twin system: step v with gcd(v,1155)=5 from N0=0 annuls at :: [0, 231, 462, 693, 924]
+PASS Thm 7: 69 single-lane errors = sum(m-1)
+PASS 59,000/59 = 1,000; 59 coprime to P19
+PASS 7,105*177 = 1,257,585; 7,106*177 = 1,257,762; 7,105*1,365 = 9,698,325
+PASS 19*P19 = 184,294,110 bounds the direct-CRT products (measured 165,405,240 below it)
+PASS P19 mod 23 = 15
+PASS X=30,031: r=1, K=1, target 242 -> 23, sister 121 -> 23, h=11
+PASS Thm 10 receipt: 8 anchors at M=36 give 41,472 states, not 43,552 :: 41472
+PASS 143*47 = 6,721 = 32*210+1
+PASS 143356785 = 143*1002495; class 165 = 47*(change mod 210) mod 210 :: 75
+PASS 2390580621 = 143*16717347; class 87 = 47*(change mod 210) mod 210 :: 51
+PASS roots of 1 mod 143 = {1,12,131,142}
+PASS pooled with the Safe Basis: lcm(30,030,37,73,143)=81,111,030; with 145: 2,352,219,870; ratio 29
+PASS gcd(30,030, 7,106)=22; lcm = 9,699,690
+PASS half-turn: 15,015/30,030 = 3,553/7,106; joint state 4,849,845
+PASS Fit poster shell r=13,859, s=1,495 is N=314,159 (both 21 mod 22)
+PASS phaseJoin: seam 22, two alignments per joint cycle (gcd(22,1365-323)=2)
+PASS step 177 cannot reach an alignment from 314,159 (gcd(4,849,845,177)=3, 3 does not divide it)
+PASS 121 preset: sister marks 6+22K mod 121 for K=0..10; K=5 -> 116
+PASS 30,030 mod 121 = 22
+PASS StarLift preset (30,031 = M+1, s=1): K=5, X=150,156
+PASS 30,031 = 59*509 and 177 = 3*59: gcd(177,30,031) = 59
+PASS Order-34 preset: 60,061 = 2*30,030+1 = 17*3,533; K = 2*(6-30,034) mod 60,061 = 5; reads 12 mod 34
+PASS gcd(20,365)=5; Calendar Round lcm(260,365)=18,980=52*365=73*260 (13*20*365=94,900)
+PASS 365 mod 20 = 5: four year-bearer day signs
+PASS first-batch stride 65 also moves the 20-lane by 5 (65 mod 20 = 5)
+PASS solar year / lunation = 365.2422/29.5306 lies between 12 and 13
+PASS 101 + 2 = 103
+INFO oracle 'n not 0 or -2 mod any basis prime' marks :: 1485
+PASS paper's marked count 4,950 is 165/1001 = 16.484 percent of 30,030
+INFO one exact Grover step from 4950/30,030 :: (Fraction(680535, 753571), '')
+INFO one exact Grover step from 1485/30,030 :: (Fraction(585225, 1507142), '')
+INFO paper's P(1) = 87,560,550/96,614,430 reduces to :: 735/811
+PASS Lords-of-the-Night 9 = 3^2: 9 does not divide 30,030; reduced precision h = 3
+PASS 20-day month: 20 does not divide 30,030; h = 2 (the mod-5 lane alone reads 5 of 20)
+PASS 13-night reading would sit on lane 13 directly (13 | 30,030)
+PASS no codex period in this list is divisible by 11 :: {'tzolkin': 7, 'tun': 8, 'haab': 2, 'venus': 1, 'mars': 10, '819': 5, '5 venus': 5, 'eclipse': 3, 'CR': 5, 'GC': 10, '148': 5, '177': 1, '178': 2, '33280': 5, '35620': 2, '68900': 7}
+PASS rails/void: 5,760 units = 19.18 percent (paper says about 28 percent rails)
+
+59 PASS, 0 FAIL
+FAIL list: []
+
+# repo schedule table
+PASS lcm(36,35)=1,260; 1,260 mod 74 = 2
+PASS lcm(72,71)=5,112; 5,112 mod 584 = 440
+PASS lcm(144,145,77)=1,607,760; mod 1,001 = 154
+PASS with the 77 reading, only (37,73,143) serves all three targets locally :: {(37, 73, 145): (False, False), (37, 73, 143): (True, False), (37, 71, 145): (False, False), (37, 71, 143): (False, False), (35, 73, 145): (False, False), (35, 73, 143): (False, False), (35, 71, 145): (False, False), (35, 71, 143): (False, False)}
+PASS without the 77 reading, no choice serves 1,001 locally (Carapace/exposition wording)
+PASS Venus boundaries 0,236,326,576,584 read (11,13) = (0,0),(5,2),(7,1),(4,4),(1,12)
+PASS 584 = 12 mod 143 and 12^2 = 1 mod 143 (584 = +1 mod 11, -1 mod 13)
+
+TOTAL 66 PASS, 0 FAIL

@@ -1,0 +1,251 @@
+{
+ "page": 63,
+ "legibility": "legible",
+ "auto_rules_confirmed": [
+  1772,
+  2277
+ ],
+ "auto_rules_rejected": [
+  707
+ ],
+ "rules_added": [
+  {
+   "y": 3334,
+   "x_from": 360,
+   "x_to": 1100,
+   "kind": "partial"
+  }
+ ],
+ "registers": [
+  {
+   "id": "1",
+   "y_top": 180,
+   "y_bottom": 1750,
+   "bounded_by": "page edge (top, abraded) / rule y 1730-1770",
+   "zones": [
+    "glyph_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "1-01",
+     "x": 940,
+     "y": 265,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      9,
+      13,
+      14
+     ],
+     "reason": "top edge abraded directly above (a fourth dot near y 210 could be lost); a thick vertical stroke at x 975-992 (y 215-317) joins a horizontal base stroke of the glyph block and is read as the block's outline, but could be a second bar",
+     "note": "dots in a column at x 925 (y 238, 268, 302), bar at x 950 (y 205-315, cracked into segments); left of the top glyph block of the right glyph box"
+    },
+    {
+     "id": "1-02",
+     "x": 650,
+     "y": 720,
+     "dots": 3,
+     "bars": 0,
+     "shell": false,
+     "value": 3,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      4
+     ],
+     "reason": "a white unpainted elongated patch (x 725-760, y 715-735) directly right of the third dot could be a lost fourth dot",
+     "note": "row of three dots on the red ground at the top of the scene, above all three figures"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "top",
+     "hpos": "left",
+     "bbox": [
+      250,
+      185,
+      880,
+      660
+     ],
+     "shape": "rectangle filling the left glyph box behind six glyph blocks (spans into the centre third; paint flaked at the left part x 250-400)"
+    }
+   ],
+   "figure_animal": [
+    {
+     "figure_rel": "above",
+     "animal_facing": "right",
+     "form": "long-bodied, four-legged, with a dotted ridge along the back, tail curled at left and open jaws with teeth at right; inside a black-outlined rectangular frame (x 225-1175, y 1495-1735) with a glyph block at its right end",
+     "note": "the left figure (x 300-700) stands with its feet on the frame's top line directly over the animal; the middle figure's foot (x 1010-1130) also rests on the frame top at its right end"
+    }
+   ],
+   "chains": []
+  },
+  {
+   "id": "2",
+   "y_top": 1750,
+   "y_bottom": 2275,
+   "bounded_by": "rule / rule",
+   "zones": [
+    "glyph_band"
+   ],
+   "number_only": true,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "2-01",
+     "x": 245,
+     "y": 1850,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      10,
+      12
+     ],
+     "reason": "faded red; the single dot (x 222, y 1850) sits at the abraded left edge of the box where a second dot could be lost",
+     "note": "two red vertical bars (x 238, 262; y 1790-1910) left of the first glyph block in the left orange box"
+    },
+    {
+     "id": "2-02",
+     "x": 555,
+     "y": 1870,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "two black vertical bars (x 545, 565; y 1795-1955), no dots; directly right of the red vertical rule, left of the glyph blocks of the second orange box"
+    },
+    {
+     "id": "2-03",
+     "x": 1270,
+     "y": 1875,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots in a column at x 1250 (y 1810, 1845, 1878, 1912), bar at x 1290 (y 1808-1945); left of the top glyph block of the right plain box"
+    }
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []
+  },
+  {
+   "id": "3",
+   "y_top": 2275,
+   "y_bottom": 3334,
+   "bounded_by": "rule / partial rule x 360..1100 near the abraded bottom edge",
+   "zones": [
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "3-01",
+     "x": 830,
+     "y": 2360,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "in_scene",
+     "beside_oval": false,
+     "possible": [
+      10
+     ],
+     "reason": "the dot (x 830, y 2320) is faint and could be a stain",
+     "note": "two red bars (x 745-918, y 2340-2385) among the headdresses of the two large figures"
+    },
+    {
+     "id": "3-02",
+     "x": 805,
+     "y": 2420,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "in_scene",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "two black dots (x 770, 840) directly under the red bars; read as a separate black group"
+    }
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []
+  }
+ ],
+ "oval_columns": [],
+ "page_notes": "Three registers. Register 1: glyph band (y 185-660) of three boxes: a turquoise-backed box at left (x 250-880, 2 columns x 3 rows of glyph blocks) and two plain boxes at right (x 890-1245 and 1250-1530) split by red verticals at x ~880 and ~1245; below it a scene on red-painted ground (y 670-1490) with three human-like figures: left (x 300-700) facing right with a beaded collar, middle (x 780-1180) holding a striped stick (x 700-830) and a curved club (x 1050-1200), right (x 1200-1540, standing on the red ground to y 1740, with a scaled lower body); then a black-outlined frame (x 225-1175, y 1495-1735) holding the long-bodied four-legged form and a glyph block. Auto rule 707 is the top edge of the red-painted scene ground directly under the glyph boxes, not a separate rule (red pixels y 667-759 are the ground). Register 2 (y 1750-2275) is four glyph boxes only: two with orange/tan ground (x 225-515, 520-865) and two plain (x 870-1222, 1225-1545), split by red verticals at x ~515, ~865, ~1222 (auto vrules 503-541 and 864-879 are two of them); three numerals stand left of glyph blocks. Register 3 (y 2275-3334) is a scene on faded pinkish ground: upper left a figure with a spoked wheel-like disk and a staff, seated on a long horizontal form with a looped left end and stepped interior (x 240-650, y 2750-2850); below it a crouching figure with a large face (x 250-660, y 2860-3300); right a large standing figure with feather headdress, staff and round shield (x 960-1540) and in front of it a kneeling figure with a black ring round the eye (x 860-1200, y 2840-3300). Dotted-outline scroll forms at x 640-800 y 2560-2780 and y 2830-3000, and a small dotted scroll form at x 600-760 y 3130-3290 were judged ornaments/plants, not animal-like; recorded as no figure-animal case in register 3. Dots inside glyph blocks and dotted lines along glyph parts (e.g. x 1240-1300 y 2010; x 330-370 y 2235) are sign parts, not counted. Glyph blocks in the boxes are complex multi-part blocks, not isolated ovals, so no oval columns are recorded. No chains. Red right-margin band x ~1540-1560 (y 1750-2560); bottom edge abraded below y 3360.",
+ "inventory_check": {
+  "A": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "B": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "C": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "D": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "E": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "I": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  }
+ }
+}

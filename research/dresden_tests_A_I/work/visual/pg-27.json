@@ -1,0 +1,203 @@
+{
+ "page": 27,
+ "legibility": "legible",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [
+  {
+   "id": "1",
+   "y_top": 78,
+   "y_bottom": 3365,
+   "bounded_by": "page edge / page edge (no red horizontal rule anywhere on the page)",
+   "zones": [
+    "glyph_band",
+    "scene",
+    "glyph_band",
+    "scene",
+    "glyph_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "1-01",
+     "x": 1330,
+     "y": 505,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dot at (1300,500); vertical bars x 1325-1345 and 1355-1375, y 455-555; in the upper glyph row, left of a ring-of-dots sign (x 1395-1545)"
+    },
+    {
+     "id": "1-02",
+     "x": 1007,
+     "y": 645,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "single solid vertical bar x 1000-1015, y 590-700, between two signs of the second glyph row"
+    },
+    {
+     "id": "1-03",
+     "x": 473,
+     "y": 748,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "in_scene",
+     "beside_oval": true,
+     "possible": [],
+     "reason": "",
+     "note": "dots in a column at (473,730) and (473,765), top-left of the upper scene beside the raised hand; directly abuts a compound sign of three ovals (x 460-650, y 715-875); 97 px right of the margin oval column (within one oval width of the oval centred y 715)"
+    },
+    {
+     "id": "1-04",
+     "x": 755,
+     "y": 1722,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "in_scene",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots at (690,1722) and (820,1722) with an X-shaped mark at (757,1735) between them; just under the middle glyph row, above a tray holding two items; alternative reading: two separate single dots (1 and 1)"
+    },
+    {
+     "id": "1-05",
+     "x": 710,
+     "y": 2550,
+     "dots": 1,
+     "bars": 3,
+     "shell": false,
+     "value": 16,
+     "ink": "black",
+     "orient": "sideways",
+     "pos": "in_scene",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dot at (676,2552); vertical bars x 695-745, y 2505-2595 (verified magnified); just under the lower glyph row, beside a sign block (x 760-860, y 2505-2600), top of the lower scene"
+    }
+   ],
+   "turquoise": [],
+   "figure_animal": [
+    {
+     "figure_rel": "beside",
+     "animal_facing": "unclear",
+     "form": "head-like outline with round eye and ear-like top (x 760-900, y 3030-3140) set on a low stand, at the striped end of a long curving band with black C-shaped marks (x 520-760, y 2950-3160)",
+     "note": "lower scene; the right standing figure's extended hand and a spray of about ten tiny dots (x 940-1080, y 2960-3020) lie just above-right; uncertain whether the band and head form one long-bodied creature or an object"
+    }
+   ],
+   "chains": [
+    {
+     "links": 3,
+     "possible": [
+      4
+     ],
+     "held_by_figure": true,
+     "x": 560,
+     "y": 1200,
+     "note": "upright staff held by the upper standing figure (grip x 640-700, y 850-900), forked hand-like top (x 600-760, y 720-830), shaft runs down-left to (450,1510) with slotted oval bulges at y ~1010, ~1205, ~1370; 4 if the rounded bottom end (y ~1495) is counted"
+    }
+   ]
+  }
+ ],
+ "oval_columns": [
+  {
+   "register": "1",
+   "x_center": 305,
+   "y_top": 475,
+   "y_bottom": 3325,
+   "count": 23,
+   "at_left_margin": true,
+   "y_centers": [
+    510,
+    605,
+    715,
+    815,
+    915,
+    1015,
+    1140,
+    1260,
+    1380,
+    1500,
+    1650,
+    1810,
+    1945,
+    2080,
+    2220,
+    2355,
+    2505,
+    2640,
+    2770,
+    2905,
+    3035,
+    3150,
+    3270
+   ],
+   "paired_ovals": 1,
+   "pair_detail": "oval centred y 715: group 1-03 (2 dots) lies 97 px to its right, within one oval width (~115 px), but it directly abuts a separate compound sign of three ovals; counted by the distance rule. No other group within one oval width."
+  }
+ ],
+ "page_notes": "No red horizontal rule on the page: the auto detector found none, and candidate reddish rows (y ~1329, 2212, 2321-2331, 2488-2495, 2642-2648, 3011) are patchy pink staining concentrated on the left half, so the whole page is one register bounded by the page edges. The page is divided visually only by glyph rows: top zone y 80-440 abraded/grey (a worn partial sign row at y ~380-440, x 560-1000); two glyph rows y 440-555 and 570-700 (full width); upper scene y 700-1540 (standing figure facing left with animal-like head, on a double-outlined rectangular platform x 650-1430, y 1370-1530 with curled-up ends; back ornament with bead column and a small head-like form x 1370-1500, y 760-850, uncertain); glyph row y 1580-1700 spanning only x 250-1080; middle scene y 1700-2320 (tall vessel, small stand, crouching figure facing left, squared stepped structure x 1250-1580, pedestal with patterned top); glyph row y 2340-2480 (x 380-1560); lower scene y 2480-3350 (tall leaf-tipped form bending into a marked band, jar/figurine on stand, standing figure facing left holding a feathered fan on a handle). The left-margin oval column runs unbroken through all glyph rows. Excluded from numerals: a tall outlined element at x 710-745, y 445-555 (hooked top, small side tab; a sign piece, not a solid bar); a comb of short strokes under a sign at x 510-680, y 670-700; a box with vertical black stripes inside an outline at x 420-670, y 3200-3330 (sign); the spray of tiny dots by the lower figure's hand. The upper and lower standing figures and the middle crouching figure have animal-like heads (composite figures, not counted as separate figure-animal cases). No turquoise.",
+ "inventory_check": {
+  "A": {
+   "verdict": "agrees",
+   "quote": "Several horizontal bands of larger glyph-like blocks divide the page into upper, middle, and lower illustrated areas. These are visual divisions only; panel/register boundaries are not labeled.",
+   "pixels": "No red rules; one register (page edge to page edge) with three pictorial areas separated by glyph rows at y 440-700, 1580-1700, 2340-2480."
+  },
+  "B": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "No turquoise (auto turq_pixels 0; none seen)."
+  },
+  "C": {
+   "verdict": "agrees",
+   "quote": "A vertical sequence of small oval/cartouche-like signs runs down the left margin.",
+   "pixels": "One unbroken column of 23 ovals at x ~305, y 475-3325."
+  },
+  "D": {
+   "verdict": "agrees",
+   "quote": "A long segmented upright shaft or staff appears in the upper scene.",
+   "pixels": "Staff held by the upper figure with 3 slotted oval bulges (4 with the rounded bottom end)."
+  },
+  "E": {
+   "verdict": "agrees",
+   "quote": "The long curved lower-left form includes head-like outlines, but the scan does not clearly establish whether it depicts one animal, a winding creature, or a constructed/ornamental object",
+   "pixels": "One uncertain case recorded: head-like outline with eye on a stand at the end of the marked band, beside the lower figure's extended hand. Animal-like heads of the three figures are composite heads."
+  },
+  "I": {
+   "verdict": "agrees",
+   "quote": "Scattered round dots, short bars, paired vertical strokes, and at least one X-like mark are visible among/near these forms.",
+   "pixels": "Single register holding both pictures and five dot/bar groups (values 11, 5, 2, 2, 16)."
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "One oval (centred y 715) has a dot group within one oval width; the rest of the 23 have none."
+  }
+ }
+}

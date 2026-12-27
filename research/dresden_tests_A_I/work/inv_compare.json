@@ -1,0 +1,315 @@
+{
+ "tally": {
+  "A": {
+   "agrees": 43,
+   "differs": 9,
+   "silent": 3
+  },
+  "B": {
+   "agrees": 17,
+   "silent": 34,
+   "differs": 4
+  },
+  "C": {
+   "silent": 27,
+   "differs": 4,
+   "agrees": 24
+  },
+  "D": {
+   "silent": 42,
+   "differs": 3,
+   "agrees": 10
+  },
+  "E": {
+   "agrees": 25,
+   "differs": 29,
+   "silent": 1
+  },
+  "I": {
+   "differs": 2,
+   "silent": 28,
+   "agrees": 25
+  },
+  "J": {
+   "silent": 47,
+   "agrees": 7,
+   "differs": 1
+  }
+ },
+ "diffs": {
+  "A": [
+   [
+    3,
+    "Rows of glyph-like marks above a heavily faded pictorial zone.",
+    "rules at y 1746 (plus partial y 1835) and y 2658; below the pictorial zone the lower half is two blank registers holding only left-margin oval columns"
+   ],
+   [
+    6,
+    "Top and interior glyph-like bands frame two narrative-looking registers with blue-painted panels.",
+    "three registers (rules at y 1160 and 2214 plus the red band at y 3350), each opening with glyph rows and a number row"
+   ],
+   [
+    8,
+    "upper scene of three figures and worn lower scene of two figures around a central rectangular form",
+    "three registers, not two scenes: rules at y 1164 and 2234 (plus top trace y 88, bottom band y 3356). Register 1: three figures; register 2: two figures facing each other with an oval column at left an"
+   ],
+   [
+    25,
+    "a narrow upper band of glyph-like blocks; a large central pictorial scene; a horizontal glyph-like row; a second pictorial register",
+    "No red rules: by the rule definition the page is a single register; the inventory's bands are separated only by glyph rows."
+   ],
+   [
+    32,
+    "Inside are two broad horizontal pictorial registers, each followed or preceded by a band of glyph-like forms and dot/bar groupings.",
+    "Three registers, each with glyph band + number band + scene: y 75-1150 (bottom partial red rule ~1150), 1150-2227 (rule), 2227-3339 (bottom red rule). The inventory does not describe the middle scene "
+   ],
+   [
+    34,
+    "Below it is a broad register with glyph-like units and dot/bar groups to the left and a standing-figure scene to the right. The next broad register has glyph-li",
+    "only two full-width rules (1151, 2253) plus a faded bottom frame rule (3348): three registers. The glyph band + number row in register 3 is not a separate register, and there is no register with two f"
+   ],
+   [
+    48,
+    "a strip of grouped dots and bars above a red horizontal divider",
+    "Inventory names one red divider. Pixels show two full-width red rules: y~1180 (directly under the first cartouche row) and y~2283 (under the dot/bar strip), giving three registers."
+   ],
+   [
+    49,
+    "A red horizontal rule separates this from a lower area of glyph-like blocks at left and a red-ground scene at right",
+    "Inventory names one rule. Pixels show a stepped rule (y~1480 right, y~1640 left, joined by a red vertical at x~850), a further left rule at y~2490, a rule at y~2874 on the right, a faded bottom rule a"
+   ],
+   [
+    50,
+    "a narrower sequence of three framed painted scenes stacked down the right",
+    "Inventory gives no rule count. Pixels show a left section with one rule (y~2504) and a bottom rule (y~3415), and a right section of six bands (glyph row, red panel, glyph rows, framed panel, glyph row"
+   ]
+  ],
+  "B": [
+   [
+    4,
+    "a central long patterned blue-green form",
+    "the long blue-green form is confirmed (register 2), but there are also two turquoise rectangles behind figures (register 1 x 776-1229, register 3 x 1114-1525) and a small turquoise patch on numeral 3-"
+   ],
+   [
+    38,
+    "a turquoise-filled oval/rounded inset containing dark dots and horizontal bars ... set against turquoise-blue horizontal patches",
+    "Both areas confirmed; pixels also show a third, dull grey-blue area of vertical stripes in the register 3 right compartment (x 1150..1480, y 2870..3195) not mentioned."
+   ],
+   [
+    39,
+    "Blue-green vertical panels or borders are visible at the left side of parts of the upper and middle scenes.",
+    "Left panels confirmed in registers 1 and 2; pixels also show a horizontal blue-green strip at bottom centre of register 2 (x 744..1112, y 2188..2320) and small dull touches in register 3 centre, not m"
+   ],
+   [
+    42,
+    "three scene areas, divided by faint vertical lines and turquoise accents ... the latter has a blue-green interior",
+    "Register 1 centre bands and register 3 right oval fill confirmed; the inventory does not mention the turquoise bands behind the left and right figures of register 2 or flanking the left figure of regi"
+   ]
+  ],
+  "C": [
+   [
+    5,
+    "round motifs are only candidate shapes and no recurrence is yet established",
+    "two clear vertical columns of 5 ovals each (x about 646 in register 2, x about 623 in register 3)"
+   ],
+   [
+    24,
+    "compact outlined sign-like forms form a mostly vertical stack/column along the left",
+    "The left stacks are glyph columns of sign blocks. Rounded face-sign ovals stand in table columns at x 905 (5), 1095 (4), 1295 (4), 1500 (4) and in three 2-oval columns at the lower left; the inventory"
+   ],
+   [
+    48,
+    "red almond/eye-shaped outlines (some with interior strokes)",
+    "Inventory notes the almond shapes but not their arrangement. Pixels show them in three vertical columns of 4, 4 and 3 (x~775, ~1005, ~1208) interleaved with number groups, plus single almonds in colum"
+   ],
+   [
+    54,
+    "below them are repeated rows of outlined oval/oblong forms separated by red dot and stroke groups",
+    "oval columns occur in both registers: register 1 has 4 columns of 5 ovals (y 1210-1745) above the divider, register 2 has 6 columns of 3 ovals; the inventory places the oval rows only in the lower por"
+   ]
+  ],
+  "D": [
+   [
+    15,
+    "long projections and implements are extended or held",
+    "register 3 left figure has a true chain of ~14 linked oval links hanging from under its arm to a dark block on the ground; the inventory does not single out a chain"
+   ],
+   [
+    47,
+    "a long horizontal segmented form above the upper-center figure",
+    "that form is a banded headdress plume attached to the figure's head (x 840..1050, y 565..640), not a chain held by a figure; the cord in register 3 is smooth, not linked"
+   ],
+   [
+    53,
+    "Narrow red/blue striped or segmented objects are held or crossed near the upper figures' faces and torsos",
+    "those objects are colour-banded rods, not chains of links; only a short pendant of ~4 round beads (picture 2) recorded as a bead string"
+   ]
+  ],
+  "E": [
+   [
+    8,
+    "Upper figures are arranged inward around a central animal-like figure ... Central spotted short-muzzled crouching figure",
+    "the spotted four-legged animal with up-curled tail sits upright between two human-like figures, but all three face left: only the right figure faces the animal; the left figure has its back to it"
+   ],
+   [
+    9,
+    "lower figure-creature compositions ... Possible quadruped, reptile/serpent-like composites",
+    "the one figure-on-animal-form case is in register 2 (right figure seated over a long-bodied open-jawed form facing left); register 3 figures show only zoomorphic headdress parts"
+   ],
+   [
+    10,
+    "No distinct animal identified; profile faces may be human, masked, or ornamental.",
+    "register 1 left figure has a long-bodied spotted form arching over its head (possibly headdress); register 3 left figure has a long-snouted crested head and a spotted body, with a human-like figure be"
+   ],
+   [
+    12,
+    "No animal securely identified; a tapered bent projection may be animal-like, a body extension, or a support.",
+    "register 2: a long-snouted open-jawed head with black-ringed eyes lies under the spotted left figure, and the middle figure holds a small beaked head-form; both animal-like by shape, neither certain"
+   ],
+   [
+    14,
+    "Some long-snouted or narrow-faced forms ... could instead be masks/composites.",
+    "register 3 shows a distinct four-legged long-snouted form with large ears, upright, in body contact with a figure; this is a whole-bodied form, not only a mask"
+   ],
+   [
+    15,
+    "Lower forms may be long-snouted ... or another creature",
+    "the only long-snouted creature-like form in the lower register is attached at the right figure's head as a headdress/mask; no free-standing animal body is present"
+   ],
+   [
+    16,
+    "A low creature could be ...; raised curling forms could be ...",
+    "register 3: three raised creature forms over the heads/backs of the three figures (one black-spotted long-bodied with limbs, two winged), matching the raised forms; no low creature was found anywhere "
+   ],
+   [
+    17,
+    "No species confidently identified; snout/beak-like features could be masks, ornaments, animal forms or figure parts.",
+    "register 2 shows a clear winged, hooked-beak form standing on the kneeling figure's head (figure under it, form facing left)"
+   ],
+   [
+    18,
+    "a large animal-like form appears behind a middle-register figure",
+    "agrees for register 2 (form with ring eye, notched open snout and feathered back standing on the right figure's head and hanging behind it); pixels add a second, uncertain case in register 3: a small "
+   ],
+   [
+    19,
+    "No separate animal securely identified; curled head details may be ornament or headdress.",
+    "one uncertain case: a small creature-like form with ring eye and hair crest carried on the middle figure's back in register 3; otherwise no animal forms"
+   ],
+   [
+    20,
+    "Upper elongated outline may be reptile/crocodilian-like, fish-like, or a non-animal composite; lower curled head-like form may be zoomorphic or a mask/ornament.",
+    "the elongated open-jawed outline in register 1 is a head-only headdress element of the middle figure; the one figure-animal case recorded (uncertain) is the small spotted being held by that figure in "
+   ],
+   [
+    21,
+    "No animal confidently separable; elongated lower/upper outline may be creature-like or a seat/platform/object.",
+    "register 2 central group: an upright spotted form with open-jawed head and spiral ear in face-to-face contact with a figure (possibly a costumed figure); the elongated lower outline in register 1 is t"
+   ],
+   [
+    22,
+    "No animal can be confidently separated from the figures or signs.",
+    "A separate small open-jawed snouted head (no body) sits on top of the middle figure's headdress in register 2; recorded as one head-only case."
+   ],
+   [
+    23,
+    "No separate animal can be confidently identified from the scene.",
+    "Register 2: a long-bodied coiling form with a head rises from the seated figure's head. Register 3: two headdresses carry head-only forms (an open-jawed snouted head; a crested head with a large curve"
+   ],
+   [
+    25,
+    "The prominent upper figure's long, tapering, open toothed snout gives it an animal-like head.",
+    "The snouted head is the figure's own head (composite); no separate animal-like form touches or stands near a figure, so no figure-animal case is recorded."
+   ],
+   [
+    26,
+    "a small four-legged, long-tailed figure near the bottom",
+    "No four-legged form found near the bottom of picture zone 3 (the bottom holds a winged form on a platform); the bird-shaped form beside the large figure is confirmed; a spotted four-legged form agains"
+   ],
+   [
+    28,
+    "The figure stands over a long horizontal, narrow creature- or border-like form with upturned curled ends, round spots, and a dotted/short-marked lower edge.",
+    "The form underfoot is a double-outlined rectangular frame with curled-up ends, small knobs and a dotted inner line; no head, eye or legs (same construction as the platform on page 27). The lower beake"
+   ],
+   [
+    32,
+    "Several upper-register profiles also have snout- or beak-like projections ... not confidently separable as independent animals.",
+    "Register 1 middle figure sits above a separate four-legged form with two black spots, eared head and curled tail (x 800-1110, y 870-1100); also holds/fronts a long-necked beaked form. The lower-left b"
+   ],
+   [
+    36,
+    "Some upper figures also have elaborate curled, animal-like facial details, but no defensible species candidate can be assigned. The lower scene is too abraded a",
+    "register 1 has a separate oblong eyed form between the centre and right figures, touching the right figure's face; register 3 left scene shows a seated figure above an oblong form with an eyed, open-j"
+   ],
+   [
+    39,
+    "smaller figures/forms are arranged toward a large animal-like form at right; contact or action cannot be confidently determined",
+    "The right-hand form is a coiled body with a dotted oval loop and a curled head at its left; a possible human-like face profile under a dark feathered mass sits above the coil (recorded as an uncertain"
+   ],
+   [
+    40,
+    "Below it, three large low horizontal animal-like bodies are arranged left, center, and right ... humanlike figures appear positioned above, astride, or immediat",
+    "Enhanced crops of the register 3 lower forms show crossed legs, banded ankle cuffs, a fringed seat and boxes of three seated figures; no head, muzzle or limb outline of an animal could be confirmed, s"
+   ],
+   [
+    42,
+    "the left scene has a box of glyph-like marks above a dense grouping of forms, including a very large, low, elongated animal-like body at the bottom ... at botto",
+    "Bottom-right case agrees (figure seated above an oval rimmed shell-like form). Bottom-left 'elongated animal-like body' is the seated figure's own folded legs; no separate animal. Upper-left is one co"
+   ],
+   [
+    43,
+    "the right has a large figure seated on or above a four-limbed creature-like form, over a rectilinear platform",
+    "lower-right figure sits on a cushion over a rectilinear frame seat and holds an upright spotted long-bodied form; no four-limbed form under it is visible. The upper-register cases (figure above elonga"
+   ],
+   [
+    44,
+    "The upper middle includes a tall curling figure above a separate low, four-legged-looking form.",
+    "the form under the upper-middle figure is a large profile creature head with open jaw, drawn as a head only; no legs are visible"
+   ],
+   [
+    45,
+    "In the lower scene, human-like figures lean or reach toward a large central animal-like form",
+    "the lower-register 'animal-like form' is the right figure's long-snouted head on a human-like striding body (composite figure), not a separate animal; the upper coiled long-bodied form under a figure "
+   ],
+   [
+    46,
+    "a head-like end at right with a projecting muzzle/jaw contour",
+    "the long four-legged form across the bottom is confirmed, but no eye or head is visible at the right end; the left end has the more head-like rounded projecting lobe, so facing is unclear. The 'small "
+   ],
+   [
+    47,
+    "Between them is a large low, elongated outlined form and a smaller curled, profile-headed form",
+    "the curled two-headed form is confirmed; the 'large low elongated form' is only a faint long line along the base and cannot be read as a body. The inventory does not mention the elongated eyed form un"
+   ],
+   [
+    50,
+    "overlapping animal-like bodies are arranged against a blue ground",
+    "Pixels show one large four-legged form with a turquoise form seated on its back (possibly human-like); recorded as astride with that uncertainty."
+   ],
+   [
+    52,
+    "A long reddish animal-like form extends across the left/middle area beneath or in front of the figure",
+    "no distinct long reddish animal outline found in picture 2; only a small blue head with eye in the headdress and a darker red patch with a ring mark in front of the face; upper (sinuous creature form "
+   ]
+  ],
+  "I": [
+   [
+    1,
+    "scattered faint dark and reddish marks",
+    "the reddish marks include a row of numerals at y 2810-2865 (one clear red 1 bar + 2 dots) and red numeral fragments at y 2090-2160"
+   ],
+   [
+    47,
+    "a large middle field of horizontal rows of marks: outlined glyph-like blocks, isolated dots, and short stacked bars, with a compact group of larger outlined sig",
+    "register 2 also holds a picture (curled creature-like form below a framed panel, x 1150..1500, y 1700..2120), so it is not number-only"
+   ]
+  ],
+  "J": [
+   [
+    49,
+    "Small dark and red dots and short horizontal/vertical strokes appear beside or between them",
+    "The marks beside the ovals are red sideways numerals, one directly left of most ovals in columns 2-4 (5/9, 8/11, 9/11 visible), rarely in column 1 (1/6)."
+   ]
+  ]
+ }
+}

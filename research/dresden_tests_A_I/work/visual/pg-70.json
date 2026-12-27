@@ -1,0 +1,486 @@
+{
+ "page": 70,
+ "legibility": "legible",
+ "auto_rules_confirmed": [
+  1881
+ ],
+ "auto_rules_rejected": [],
+ "rules_added": [
+  {
+   "y": 3355,
+   "x_from": 335,
+   "x_to": 1490,
+   "kind": "partial"
+  }
+ ],
+ "registers": [
+  {
+   "id": "1",
+   "y_top": 144,
+   "y_bottom": 1881,
+   "bounded_by": "page edge (top margin abraded) / rule",
+   "zones": [
+    "number_band",
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "1-01",
+     "x": 310,
+     "y": 258,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "reason": "top margin abraded; only a horizontal black stroke (x ~210-370) remains, dots above it may be lost; could also be a smear",
+     "note": "worn row at y ~245-265 above the glyph band"
+    },
+    {
+     "id": "1-02",
+     "x": 515,
+     "y": 245,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      3,
+      7,
+      8,
+      12,
+      13
+     ],
+     "reason": "top margin abraded; a third dot and/or bars may be lost",
+     "note": "two red discs at x ~473 and ~560"
+    },
+    {
+     "id": "1-03",
+     "x": 680,
+     "y": 250,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "reason": "worn elongated black mark; could be a dot or a bar fragment",
+     "note": ""
+    },
+    {
+     "id": "1-04",
+     "x": 880,
+     "y": 246,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      2,
+      3,
+      6
+     ],
+     "reason": "single red disc on abraded margin; rest of group may be lost",
+     "note": "a faint pink trace at x ~1385, y ~230 may be a further worn red group (not counted)"
+    },
+    {
+     "id": "1-05",
+     "x": 295,
+     "y": 760,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row under the glyph band; this dot sits lower than the other groups"
+    },
+    {
+     "id": "1-06",
+     "x": 510,
+     "y": 750,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "1-07",
+     "x": 735,
+     "y": 720,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "1-08",
+     "x": 960,
+     "y": 728,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "1-09",
+     "x": 1190,
+     "y": 718,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "1-10",
+     "x": 1415,
+     "y": 745,
+     "dots": 3,
+     "bars": 2,
+     "shell": false,
+     "value": 13,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "bottom",
+     "hpos": "center",
+     "bbox": [
+      640,
+      1185,
+      1055,
+      1875
+     ],
+     "shape": "vertical band of turquoise streaks with dark blue-green dots in columns (rain-like), below the framed three-compartment sign block and behind/left of the central kneeling figure; wide part x 655-1050 to y ~1460, then a narrower strip x 640-780 down to the rule"
+    }
+   ],
+   "figure_animal": [
+    {
+     "figure_rel": "beside",
+     "animal_facing": "left",
+     "form": "head-like form with long snout pointing left and curled eye, no body visible, at the right figure's knee (x 1100-1240, y 1680-1800)",
+     "note": "uncertain: may be part of the figure's costume"
+    }
+   ],
+   "chains": []
+  },
+  {
+   "id": "2",
+   "y_top": 1881,
+   "y_bottom": 3355,
+   "bounded_by": "rule / partial rule x 335..1490 (flaked)",
+   "zones": [
+    "number_band",
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "2-01",
+     "x": 307,
+     "y": 1950,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-02",
+     "x": 505,
+     "y": 1940,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-03",
+     "x": 735,
+     "y": 1958,
+     "dots": 3,
+     "bars": 1,
+     "shell": false,
+     "value": 8,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-04",
+     "x": 950,
+     "y": 1950,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-05",
+     "x": 1183,
+     "y": 1940,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-06",
+     "x": 1415,
+     "y": 1930,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-07",
+     "x": 303,
+     "y": 2403,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "number row under the glyph band, above the pictures"
+    },
+    {
+     "id": "2-08",
+     "x": 518,
+     "y": 2400,
+     "dots": 2,
+     "bars": 2,
+     "shell": false,
+     "value": 12,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-09",
+     "x": 730,
+     "y": 2415,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-10",
+     "x": 947,
+     "y": 2425,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-11",
+     "x": 1178,
+     "y": 2415,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    },
+    {
+     "id": "2-12",
+     "x": 1395,
+     "y": 2410,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": ""
+    }
+   ],
+   "turquoise": [],
+   "figure_animal": [],
+   "chains": []
+  }
+ ],
+ "oval_columns": [],
+ "page_notes": "Two registers split by a full-width red rule at y ~1881 (visible x ~170-1530; the detector caught only x 674-1564). A flaked red bottom rule at y ~3345-3370 (x ~335-1490) closes register 2; page edge below at ~3410. Red vertical margin bands at left (x ~150-180) and right (x ~1530-1595). Each register: top number row (alternating black/red columns, six groups in x ~210-1510), three glyph rows, a second number row, then three figures. Register 1's top number row (y ~240-265) lies on the abraded top margin and is only partly preserved. Framed three-compartment sign block with two signs below it at x 650-1050, y 945-1180 (register 1). Small open circles beside hollow vertical glyph prefixes in register 2's third glyph row (x ~415, ~855, ~1310) are sign elements, not counted. Register 1 left figure holds a long smooth staff (x ~200-260, y ~980-1840), not segmented. Register 2: left figure sits on a frame with X bracing; right figure sits on a box (x 1080-1470, y 3190-3320); central figure above a composite of rounded elements (not clearly animal-like).",
+ "inventory_check": {
+  "A": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "B": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "C": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "D": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "E": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "I": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": ""
+  }
+ }
+}

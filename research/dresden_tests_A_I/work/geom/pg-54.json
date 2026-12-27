@@ -1,0 +1,40 @@
+{
+ "page": "r140/pg-54.jpg",
+ "gutter_left": 139,
+ "gutter_right": 1629,
+ "x0": 151,
+ "x1": 1617,
+ "y0": 129,
+ "y1": 3421,
+ "hrules": [
+  {
+   "y0": 1765,
+   "y1": 1800,
+   "y_mid": 1782,
+   "run_px": 1420,
+   "run_of_width": "1420/1466",
+   "x_start": 151,
+   "x_end": 1570
+  }
+ ],
+ "vrules": [
+  {
+   "x0": 151,
+   "x1": 195,
+   "run_px": 1131,
+   "y_start": 1228,
+   "y_end": 2358
+  },
+  {
+   "x0": 1490,
+   "x1": 1579,
+   "run_px": 1099,
+   "y_start": 2239,
+   "y_end": 3337
+  }
+ ],
+ "turq_components": [],
+ "turq_pixels": 0,
+ "red_pixels": 386058,
+ "page_pixels": 4830831
+}

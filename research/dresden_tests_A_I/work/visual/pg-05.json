@@ -1,0 +1,82 @@
+{
+ "page": 5,
+ "legibility": "legible",
+ "auto_rules_confirmed": [1193, 2263, 2276],
+ "auto_rules_rejected": [],
+ "rules_added": [],
+ "registers": [
+  {"id":"1","y_top":72,"y_bottom":1193,"bounded_by":"page edge / rule","zones":["glyph_band","number_band","scene"],
+   "number_only":false,"scene_only":false,
+   "groups":[
+    {"id":"1-01","x":447,"y":337,"dots":1,"bars":0,"shell":false,"value":1,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"single disc set against the left side of a glyph block in the second glyph row"},
+    {"id":"1-02","x":870,"y":303,"dots":3,"bars":0,"shell":false,"value":3,"ink":"black","orient":"sideways","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"vertical column of discs (y 253, 310, 347) between glyph blocks"},
+    {"id":"1-03","x":1335,"y":298,"dots":2,"bars":0,"shell":false,"value":2,"ink":"black","orient":"sideways","pos":"top_band","beside_oval":false,"possible":[3],"reason":"the two discs are 83 px apart; a middle disc may be lost","note":"right end of the glyph rows"},
+    {"id":"1-04","x":495,"y":505,"dots":3,"bars":1,"shell":false,"value":8,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[7],"reason":"first disc (x 433) is a small mark; the other two are faint rings","note":"bar x 411-578 y 517, worn"},
+    {"id":"1-05","x":734,"y":512,"dots":4,"bars":0,"shell":false,"value":4,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 658, 708, 758, 811"},
+    {"id":"1-06","x":978,"y":515,"dots":2,"bars":2,"shell":false,"value":12,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 906 and 1042 (right one a ring); bars x 889-1067 y 512, 539, partly abraded"},
+    {"id":"1-07","x":1167,"y":514,"dots":2,"bars":0,"shell":false,"value":2,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 1131, 1203"}
+   ],
+   "turquoise":[
+    {"vpos":"bottom","hpos":"right","bbox":[1063,594,1530,1203],"shape":"vertical rectangle behind the right-hand figure (spans middle and bottom thirds)"}
+   ],
+   "figure_animal":[],
+   "chains":[]
+  },
+  {"id":"2","y_top":1193,"y_bottom":2268,"bounded_by":"rule / rule (sloping, y 2258 at left to 2283 at right)","zones":["glyph_band","number_band","scene"],
+   "number_only":false,"scene_only":false,
+   "groups":[
+    {"id":"2-01","x":660,"y":1282,"dots":1,"bars":0,"shell":false,"value":1,"ink":"red","orient":"upright","pos":"oval_column","beside_oval":true,"possible":[],"reason":"","note":"in the gap of the first glyph row, directly above the top oval of the column"},
+    {"id":"2-02","x":732,"y":1387,"dots":1,"bars":0,"shell":false,"value":1,"ink":"black","orient":"upright","pos":"oval_column","beside_oval":true,"possible":[],"reason":"","note":"directly right of the top oval, in the second glyph row"},
+    {"id":"2-03","x":233,"y":1520,"dots":1,"bars":1,"shell":false,"value":6,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"disc y 1500; bar x 162-304 y 1537"},
+    {"id":"2-04","x":388,"y":1540,"dots":2,"bars":2,"shell":false,"value":12,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 343, 434; bars x 323-454 y 1539, 1566"},
+    {"id":"2-05","x":819,"y":1515,"dots":1,"bars":3,"shell":false,"value":16,"ink":"black","orient":"upright","pos":"oval_column","beside_oval":true,"possible":[],"reason":"","note":"disc y 1479; bars x 731-906 y 1507, 1532, 1554; 27 px right of the second oval"},
+    {"id":"2-06","x":1045,"y":1499,"dots":4,"bars":0,"shell":false,"value":4,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 969, 1006, 1044, 1084"},
+    {"id":"2-07","x":1220,"y":1525,"dots":4,"bars":1,"shell":false,"value":9,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 1150-1284; bar x 1131-1309 y 1542"},
+    {"id":"2-08","x":1417,"y":1515,"dots":3,"bars":2,"shell":false,"value":13,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 1353, 1419, 1478; bars x 1340-1494 y 1520, 1545"},
+    {"id":"2-09","x":229,"y":1609,"dots":4,"bars":0,"shell":false,"value":4,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 165, 204, 246, 293, just above the scaled long form"},
+    {"id":"2-10","x":418,"y":1609,"dots":3,"bars":0,"shell":false,"value":3,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 368, 418, 468"}
+   ],
+   "turquoise":[
+    {"vpos":"bottom","hpos":"left","bbox":[125,1680,500,2240],"shape":"scale-patterned body colour of the large form at left (spans middle and bottom thirds); a small turquoise curl at x 520-560 y 1560-1640 belongs to the same form"}
+   ],
+   "figure_animal":[],
+   "chains":[]
+  },
+  {"id":"3","y_top":2268,"y_bottom":3395,"bounded_by":"rule (sloping) / page edge","zones":["glyph_band","number_band","scene"],
+   "number_only":false,"scene_only":false,
+   "groups":[
+    {"id":"3-01","x":625,"y":2350,"dots":2,"bars":2,"shell":false,"value":12,"ink":"red","orient":"upright","pos":"oval_column","beside_oval":true,"possible":[],"reason":"","note":"occupies a block slot in the first glyph row (discs x 589, 657 y 2323; bars x 571-679 y 2351, 2376); directly above the top oval"},
+    {"id":"3-02","x":910,"y":2457,"dots":3,"bars":0,"shell":false,"value":3,"ink":"black","orient":"sideways","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"vertical column of discs (y 2412, 2459, 2501) between glyph blocks of the second row"},
+    {"id":"3-03","x":250,"y":2557,"dots":0,"bars":2,"shell":false,"value":10,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"bars x 159-340 y 2542, 2572"},
+    {"id":"3-04","x":461,"y":2560,"dots":2,"bars":2,"shell":false,"value":12,"ink":"red","orient":"upright","pos":"oval_column","beside_oval":true,"possible":[],"reason":"","note":"discs x 398, 523; bars x 379-543 y 2561, 2586; 12 px left of the second oval"},
+    {"id":"3-05","x":879,"y":2565,"dots":4,"bars":1,"shell":false,"value":9,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 837-927; bar x 812-946 y 2580; an oval glyph (x 700-800) stands between this and the oval column"},
+    {"id":"3-06","x":1015,"y":2567,"dots":2,"bars":0,"shell":false,"value":2,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 996, 1034"},
+    {"id":"3-07","x":1177,"y":2590,"dots":1,"bars":2,"shell":false,"value":11,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"disc x 1168 y 2555; bars x 1087-1268 y 2589, 2611"},
+    {"id":"3-08","x":1390,"y":2575,"dots":3,"bars":2,"shell":false,"value":13,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 1321, 1387, 1449 (worn); bars x 1305-1474 y 2574, 2599"}
+   ],
+   "turquoise":[
+    {"vpos":"middle","hpos":"right","bbox":[1069,2649,1503,3341],"shape":"vertical rectangle behind the right-hand seated figure (spans middle and bottom thirds)"}
+   ],
+   "figure_animal":[
+    {"figure_rel":"beside","animal_facing":"right","form":"long-snouted toothy head with a dark crest (x 260-450, y 2780-2960) on a human-like body that holds a long staff; may be one animal-headed figure","note":"the seated centre figure (x 720-1060) is on the other side of the oval column"}
+   ],
+   "chains":[
+    {"links":11,"possible":[10,12,13],"held_by_figure":true,"x":505,"y":3130,"note":"twisted cord of interlocking links hanging from the upper end of the staff held by the left figure, x 484-528, y 2966-3297, ending in a ring at y about 3300"}
+   ]
+  }
+ ],
+ "oval_columns":[
+  {"register":"2","x_center":646,"y_top":1355,"y_bottom":2100,"count":5,"at_left_margin":false,"y_centers":[1388,1567,1733,1889,2058],"paired_ovals":2,"pair_detail":"top oval stands in the second glyph row with red 1 (2-01) directly above and black 1 (2-02) directly right; second oval has black 1 dot + 3 bars (2-05) directly right; lower three none (a faint grey dash at y 1972 between the third and fourth)"},
+  {"register":"3","x_center":623,"y_top":2408,"y_bottom":3163,"count":5,"at_left_margin":false,"y_centers":[2450,2605,2778,2944,3118],"paired_ovals":2,"pair_detail":"top oval stands in the second glyph row with red 2 dots + 2 bars (3-01) directly above; second oval has red 2 dots + 2 bars (3-04) directly left; lower three none"}
+ ],
+ "page_notes":"Rules: y 1193 (x 160-1480) and a sloping rule from y 2258 at left to y 2283 at right (auto rules 2263 and 2276 are its two halves). No top rule. A thick patchy red band lies across the foot (x 460-1420, y 3325-3375); red vertical border traces along both side edges. Register 1 centre figure stands against a pinkish-brown panel (x 610-1080), not turquoise. Rows of small rings and dots directly under glyph blocks (x 429-514 y 2487-2494; x 1093-1252 y 2499-2518) are glyph components, not transcribed. Bead strands on the centre figures of registers 2 (4 beads and a bell pendant, x 1040-1090 y 1880-2090) and 3 (necklace over the shoulder) are ornaments, not chains. Register 2 large scale-patterned form at left (x 120-545) has an eye and curving body but no human-like figure touches it; the oval column separates it from the centre figure.",
+ "inventory_check":{
+  "A":{"verdict":"agrees","quote":"Three pictorial registers with glyph-like rows","pixels":"three registers (rules y 1193 and sloping y 2258-2283), each glyph rows + numbers + scene"},
+  "B":{"verdict":"silent","quote":"","pixels":"turquoise rectangles behind the right figures of registers 1 and 3, and turquoise scales on the large form of register 2"},
+  "C":{"verdict":"differs","quote":"round motifs are only candidate shapes and no recurrence is yet established","pixels":"two clear vertical columns of 5 ovals each (x about 646 in register 2, x about 623 in register 3)"},
+  "D":{"verdict":"silent","quote":"","pixels":"twisted cord of about 11 links hangs from the staff of the lower-left figure"},
+  "E":{"verdict":"agrees","quote":"lower register includes a long-snouted form pointing right beside a seated figure","pixels":"register 3 long-snouted head facing right, seated figure across the oval column; the register 2 scaled form has no figure in contact"},
+  "I":{"verdict":"silent","quote":"","pixels":"no number-only or scene-only register"},
+  "J":{"verdict":"silent","quote":"","pixels":"4 of 10 ovals paired (2 per column, always the top two)"}
+ }
+}

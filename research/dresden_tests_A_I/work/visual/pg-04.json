@@ -1,0 +1,104 @@
+{
+ "page": 4,
+ "legibility": "legible",
+ "auto_rules_confirmed": [],
+ "auto_rules_rejected": [],
+ "rules_added": [
+  {"y":1175,"x_from":295,"x_to":1527,"kind":"faded"},
+  {"y":2263,"x_from":294,"x_to":1512,"kind":"faded"}
+ ],
+ "registers": [
+  {"id":"1","y_top":65,"y_bottom":1175,"bounded_by":"page edge / rule","zones":["glyph_band","number_band","scene"],
+   "number_only":false,"scene_only":false,
+   "groups":[
+    {"id":"1-01","x":838,"y":305,"dots":2,"bars":1,"shell":false,"value":7,"ink":"black","orient":"sideways","pos":"top_band","beside_oval":false,"possible":[8,2,3],"reason":"vertical stroke x 836-855 y 255-360 may be a glyph stroke rather than a bar; third mark at y 348 sits close under the second and may be part of it","note":"between glyph blocks of the second glyph row; discs at x 820 y 291, 327 (and 348)"},
+    {"id":"1-02","x":1248,"y":397,"dots":3,"bars":0,"shell":false,"value":3,"ink":"black","orient":"sideways","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"vertical column of three discs (y 370, 399, 424) set against the left side of a glyph block in the third glyph row"},
+    {"id":"1-03","x":477,"y":521,"dots":2,"bars":0,"shell":false,"value":2,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 448 and 506; first group of the number row under the glyph rows; 77 px right of the bottom edge of the second left-margin oval"},
+    {"id":"1-04","x":716,"y":528,"dots":3,"bars":0,"shell":false,"value":3,"ink":"red","orient":"sideways","pos":"top_band","beside_oval":false,"possible":[5],"reason":"three irregular red marks stacked vertically (y 504, 528, 552) could be a broken vertical bar","note":"worn"},
+    {"id":"1-05","x":914,"y":530,"dots":4,"bars":0,"shell":false,"value":4,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[3],"reason":"last two discs (x 939, 989) are grey rings","note":"discs x 840, 890, 939, 989"},
+    {"id":"1-06","x":1127,"y":519,"dots":3,"bars":0,"shell":false,"value":3,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[2],"reason":"middle red mark (x 1130) is small","note":"discs x 1075, 1130, 1175; worn"},
+    {"id":"1-07","x":1330,"y":522,"dots":1,"bars":0,"shell":false,"value":1,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"last group of the number row"},
+    {"id":"1-08","x":1289,"y":610,"dots":1,"bars":0,"shell":false,"value":1,"ink":"black","orient":"upright","pos":"in_scene","beside_oval":false,"possible":[],"reason":"","note":"free disc above the headdress of the right-hand figure, at the right edge of the turquoise panel; may be an ornament"},
+    {"id":"1-09","x":1527,"y":1140,"dots":0,"bars":1,"shell":false,"value":5,"ink":"red","orient":"sideways","pos":"in_scene","beside_oval":false,"possible":[],"reason":"","note":"short thick red vertical stroke x 1520-1535 y 1080-1200 right of the right-hand figure; could be a frame stroke rather than a numeral"}
+   ],
+   "turquoise":[
+    {"vpos":"bottom","hpos":"center","bbox":[776,571,1229,1176],"shape":"vertical rectangle behind the central figure (spans middle and bottom thirds), speckled with losses"}
+   ],
+   "figure_animal":[],
+   "chains":[]
+  },
+  {"id":"2","y_top":1175,"y_bottom":2263,"bounded_by":"rule / rule","zones":["glyph_band","number_band","scene","number_band"],
+   "number_only":false,"scene_only":false,
+   "groups":[
+    {"id":"2-01","x":320,"y":1260,"dots":1,"bars":2,"shell":false,"value":11,"ink":"red","orient":"upright","pos":"oval_column","beside_oval":true,"possible":[6],"reason":"upper bar is short (x 292-340); the lower stroke runs on as a long red line to the left border (x 140-344, y 1284)","note":"disc x 320 y 1240; directly above the first oval of the left-margin column"},
+    {"id":"2-02","x":196,"y":1382,"dots":0,"bars":2,"shell":false,"value":10,"ink":"red","orient":"upright","pos":"oval_column","beside_oval":true,"possible":[11,12],"reason":"faint dark-red marks above may be worn discs","note":"bars x 160-232 y 1372 and 1392; left of the first oval and directly above the second"},
+    {"id":"2-03","x":433,"y":1336,"dots":4,"bars":0,"shell":false,"value":4,"ink":"black","orient":"upright","pos":"oval_column","beside_oval":true,"possible":[],"reason":"","note":"discs x 382, 418, 454, 484 (first large); right of the first oval"},
+    {"id":"2-04","x":889,"y":1510,"dots":1,"bars":0,"shell":false,"value":1,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"faint red ring","note":"faint upper number row (y 1490-1550), ghost marks"},
+    {"id":"2-05","x":1116,"y":1492,"dots":2,"bars":0,"shell":false,"value":2,"ink":"mixed","orient":"upright","pos":"top_band","beside_oval":false,"possible":[1,3],"reason":"ghost rings, grey and red, count uncertain","note":"faint upper row"},
+    {"id":"2-06","x":1269,"y":1506,"dots":2,"bars":0,"shell":false,"value":2,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"faint upper row, two red curl-like marks"},
+    {"id":"2-07","x":1541,"y":1535,"dots":2,"bars":0,"shell":false,"value":2,"ink":"red","orient":"sideways","pos":"top_band","beside_oval":false,"possible":[5,1],"reason":"red blob at y 1520 (x 1524-1560) may be a short bar; second mark at y 1549","note":"right edge, worn"},
+    {"id":"2-08","x":819,"y":1606,"dots":1,"bars":0,"shell":false,"value":1,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"start of the alternating red/black row at y about 1590"},
+    {"id":"2-09","x":888,"y":1591,"dots":3,"bars":0,"shell":false,"value":3,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 844, 889, 932"},
+    {"id":"2-10","x":1006,"y":1605,"dots":3,"bars":1,"shell":false,"value":8,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 957, 1007, 1057 (third smaller); bar x 937-1075 y 1622"},
+    {"id":"2-11","x":1110,"y":1590,"dots":2,"bars":0,"shell":false,"value":2,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 1087, 1132"},
+    {"id":"2-12","x":1169,"y":1590,"dots":1,"bars":0,"shell":false,"value":1,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":""},
+    {"id":"2-13","x":1256,"y":1594,"dots":3,"bars":0,"shell":false,"value":3,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 1199, 1253, 1315"},
+    {"id":"2-14","x":1417,"y":1610,"dots":1,"bars":2,"shell":false,"value":11,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"disc x 1421 y 1574; bars x 1346-1487 y 1608, 1638"},
+    {"id":"2-15","x":1542,"y":1595,"dots":1,"bars":0,"shell":false,"value":1,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"end of the row; the row alternates red/black across 2-08..2-15"},
+    {"id":"2-16","x":425,"y":1767,"dots":3,"bars":0,"shell":false,"value":3,"ink":"red","orient":"upright","pos":"oval_column","beside_oval":false,"possible":[],"reason":"","note":"discs x 380 (ragged), 426, 468; in the strip between the oval column and the large head; above-right of an oval, not directly beside"},
+    {"id":"2-17","x":705,"y":2160,"dots":1,"bars":2,"shell":false,"value":11,"ink":"red","orient":"upright","pos":"bottom_band","beside_oval":false,"possible":[],"reason":"","note":"disc x 709 y 2126; bars x 655-755 y 2158, 2181; beside the lower jaw of the large head"},
+    {"id":"2-18","x":690,"y":2208,"dots":4,"bars":0,"shell":false,"value":4,"ink":"black","orient":"upright","pos":"bottom_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 632, 670, 707, 748"},
+    {"id":"2-19","x":860,"y":2208,"dots":4,"bars":0,"shell":false,"value":4,"ink":"black","orient":"upright","pos":"bottom_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 803, 843, 880, 915"},
+    {"id":"2-20","x":1045,"y":2208,"dots":4,"bars":0,"shell":false,"value":4,"ink":"black","orient":"upright","pos":"bottom_band","beside_oval":false,"possible":[3],"reason":"fourth disc (x 1110) is a hollow ring","note":"discs x 983, 1022, 1068, 1110"},
+    {"id":"2-21","x":785,"y":2240,"dots":1,"bars":1,"shell":false,"value":6,"ink":"red","orient":"upright","pos":"bottom_band","beside_oval":false,"possible":[5],"reason":"the red mark at x 737 sits level with the bar (x 767-842) and may be a bar fragment","note":"worn red row under the black disc row"},
+    {"id":"2-22","x":935,"y":2212,"dots":2,"bars":0,"shell":false,"value":2,"ink":"red","orient":"sideways","pos":"bottom_band","beside_oval":false,"possible":[1,6],"reason":"one red disc above the black row (y 2193) and a red blob below it (y 2228); blob may be a bar stub","note":"between black groups 2-19 and 2-20"},
+    {"id":"2-23","x":1020,"y":2225,"dots":1,"bars":1,"shell":false,"value":6,"ink":"red","orient":"upright","pos":"bottom_band","beside_oval":false,"possible":[1,5],"reason":"disc x 1032 y 2193 above the black row and bar fragment x 962-1037 y 2255 below it; black discs lie between them","note":"worn; bar fragment touches the rule"},
+    {"id":"2-24","x":1160,"y":2213,"dots":2,"bars":1,"shell":false,"value":7,"ink":"red","orient":"upright","pos":"bottom_band","beside_oval":false,"possible":[5],"reason":"discs x 1124, 1181 y 2191 above; below the black bar are three red marks (x 1125, 1181, 1205, y 2235) that may be a broken bar or three discs","note":"overlapped by black group 2-25"},
+    {"id":"2-25","x":1225,"y":2220,"dots":1,"bars":1,"shell":false,"value":6,"ink":"black","orient":"upright","pos":"bottom_band","beside_oval":false,"possible":[],"reason":"","note":"disc x 1220 y 2204; bar x 1142-1305 y 2230 laid over red marks of 2-24"},
+    {"id":"2-26","x":1388,"y":2229,"dots":3,"bars":0,"shell":false,"value":3,"ink":"black","orient":"upright","pos":"bottom_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 1349, 1390, 1426"}
+   ],
+   "turquoise":[
+    {"vpos":"middle","hpos":"right","bbox":[760,1680,1545,2000],"shape":"long horizontal patterned band (body of the long form) with red vertical posts along its top"},
+    {"vpos":"middle","hpos":"center","bbox":[460,1430,840,2250],"shape":"curving neck/head part of the same form, blue-green mixed with red"}
+   ],
+   "figure_animal":[
+    {"figure_rel":"above","animal_facing":"left","form":"long-bodied: patterned turquoise body running right (x 760-1545) with red posts, large head with open jaws at lower left (x 430-800, y 1950-2250), a column of red and turquoise discs down the neck","note":"a red-brown form with a red curling plume (x 470-790, y 1320-1560) sits above the head end; whether it is human-like is uncertain"}
+   ],
+   "chains":[]
+  },
+  {"id":"3","y_top":2263,"y_bottom":3392,"bounded_by":"rule / page edge","zones":["glyph_band","number_band","scene"],
+   "number_only":false,"scene_only":false,
+   "groups":[
+    {"id":"3-01","x":1457,"y":2284,"dots":0,"bars":2,"shell":false,"value":10,"ink":"red","orient":"sideways","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"two parallel red vertical bars x 1436-1478 y 2224-2344, crossing the rule at y 2263; a short red vertical stroke at x 1505 y 2208-2252 above-right not counted"},
+    {"id":"3-02","x":1498,"y":2310,"dots":3,"bars":0,"shell":false,"value":3,"ink":"black","orient":"sideways","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"vertical column of discs y 2274, 2310, 2346 right of 3-01 at the right edge"},
+    {"id":"3-03","x":188,"y":2455,"dots":1,"bars":2,"shell":false,"value":11,"ink":"red","orient":"upright","pos":"oval_column","beside_oval":true,"possible":[],"reason":"","note":"disc x 160 y 2427; bars x 138-238 y 2458, 2484; a red stroke at y 2377 above it runs from the left border; beside the first oval and directly above the second"},
+    {"id":"3-04","x":433,"y":2560,"dots":0,"bars":2,"shell":false,"value":10,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"bars x 346-521 y 2548, 2573 at the left end of the third glyph row"},
+    {"id":"3-05","x":580,"y":2672,"dots":4,"bars":1,"shell":false,"value":9,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 509, 556, 606, 652; bar x 487-668 y 2687"},
+    {"id":"3-06","x":1012,"y":2697,"dots":0,"bars":1,"shell":false,"value":5,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"bar x 919-1106; an oval glyph sits between 3-05 and 3-06 in the same row (x 702-827)"},
+    {"id":"3-07","x":1235,"y":2680,"dots":1,"bars":2,"shell":false,"value":11,"ink":"black","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"blue-black disc x 1216 y 2651; bars x 1134-1337 y 2676, 2697, overlaid with turquoise paint"},
+    {"id":"3-08","x":1425,"y":2672,"dots":3,"bars":0,"shell":false,"value":3,"ink":"red","orient":"upright","pos":"top_band","beside_oval":false,"possible":[],"reason":"","note":"discs x 1378, 1425, 1472"}
+   ],
+   "turquoise":[
+    {"vpos":"middle","hpos":"right","bbox":[1134,2645,1337,2705],"shape":"small turquoise patch under/over the bars of numeral 3-07"},
+    {"vpos":"bottom","hpos":"right","bbox":[1114,2730,1525,3392],"shape":"vertical rectangle behind a seated figure (spans middle and bottom thirds)"}
+   ],
+   "figure_animal":[],
+   "chains":[]
+  }
+ ],
+ "oval_columns":[
+  {"register":"1","x_center":290,"y_top":273,"y_bottom":1101,"count":6,"at_left_margin":true,"y_centers":[315,473,626,776,940,1048],"paired_ovals":0,"pair_detail":"none directly beside or above; group 1-03 (2 discs) starts 77 px right of the bottom edge of the second oval, at the start of the number row; sixth oval steps left (x 154-243)"},
+  {"register":"2","x_center":245,"y_top":1298,"y_bottom":2203,"count":9,"at_left_margin":true,"y_centers":[1340,1453,1520,1628,1678,1798,1858,2023,2158],"paired_ovals":2,"pair_detail":"zigzag double file (left file x 150-250, right file x 230-345); first oval has 2-01 above, 2-02 at its left and 2-03 at its right; second oval has 2-02 directly above; the 2023 oval is faint; the bottom oval has two interior dots"},
+  {"register":"3","x_center":230,"y_top":2404,"y_bottom":3254,"count":8,"at_left_margin":true,"y_centers":[2446,2562,2615,2732,2771,2888,3048,3210],"paired_ovals":2,"pair_detail":"zigzag at top, single file below 2850; 3-03 sits left of the first oval and directly above the second; the 2771 oval is faint"}
+ ],
+ "page_notes":"No auto rules; two red rules found at y 1175 and 2263 (main field only, x about 295-1527). A red vertical border runs down the left edge (x 110-135). Thick red strokes are painted across the first glyph row of registers 2 and 3 (y 1262-1284 and y 2365-2380; segments x 135-345 and 1382-1515, and x 120-230, 720-830, 1025-1180, 1245-1530); they cut through glyph blocks and were not taken as rules. A faint red vertical line at x about 1465 runs y 1070-1500 at the right. Faint red bar fragments at y 2117-2153 (x 790-1250) were not countable. Row at y about 1590 alternates red and black groups (2-08 to 2-15). The right-hand figure of register 1 wears a necklace of about six large black beads (not numerals, not a chain). The neck of the long form carries a vertical file of red and turquoise discs (not a chain). An oval glyph stands alone in the register 3 number row (x 702-827). Auto turquoise boxes confirmed and extended (the long body was mostly missed by the detector).",
+ "inventory_check":{
+  "A":{"verdict":"agrees","quote":"Several glyph-like bands","pixels":"three registers bounded by rules at y 1175 and 2263, each opening with glyph rows"},
+  "B":{"verdict":"differs","quote":"a central long patterned blue-green form","pixels":"the long blue-green form is confirmed (register 2), but there are also two turquoise rectangles behind figures (register 1 x 776-1229, register 3 x 1114-1525) and a small turquoise patch on numeral 3-07"},
+  "C":{"verdict":"silent","quote":"","pixels":"left-margin oval columns in all three registers (6, 9 zigzag, 8 zigzag)"},
+  "D":{"verdict":"silent","quote":"","pixels":"no chains"},
+  "E":{"verdict":"agrees","quote":"A red-brown figure is above/on the curled form beside the long band","pixels":"red-brown form above the head end of the long-bodied form; human-like status uncertain"},
+  "I":{"verdict":"silent","quote":"","pixels":"no number-only or scene-only register"},
+  "J":{"verdict":"silent","quote":"","pixels":"4 of 23 ovals have a group beside/above (register 2: 2, register 3: 2)"}
+ }
+}

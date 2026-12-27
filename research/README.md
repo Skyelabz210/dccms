@@ -1,6 +1,6 @@
 # `research/`: the reading and the investigation materials
 
-Updated 16 December 2026. Nothing here is part of the Rust workspace build.
+Updated 27 December 2026. Nothing here is part of the Rust workspace build.
 
 ## Layout
 
@@ -23,13 +23,26 @@ research/
     REPORT.md                        results with chance levels, in exact integers
     data/                            every carved value with its source link; codex long numbers
     scripts/, checks/                the tests and their printed output
+    pictures/                        the facsimile page checked for color, and where each monument picture came from
   dresden_color_lanes/               color lanes and eclipse light, 16 Dec 2026
     REPORT.md                        predictions (written first), verdict per color lane, eclipse-light model, page map
     *.csv                            per-leaf, per-numeral and per-page tables
     scripts/ checks/ data/           exact-integer and exact-fraction code, 20 checks, JSON results
     sources/                         CIE tables, eclipse and pigment sources, each with its URL
+    eclipse_pictures.csv, eclipse_sign_halves.csv, crops/eclipse_pictures/  the eclipse table's ten pictures, cut unaltered
+    crops/dots/, data/dot_reads/     dot regions cut from the pages and what was read in each
+  dresden_tests_A_I/                 Tests A to I on all 78 pages, 16 Dec 2026
+    REPORT.md, *.csv                 results and the per-page, per-register and per-chain tables
+    crops/                           page crops behind the results
+    work/                            reading protocol, one geometry and one reading file per page, scripts
+  dresden_color_registers/           color registers and the flood page as a color key, 16 Dec 2026
+    REPORT.md, crops/, data/, scripts/
+  dresden_collected_review/          review of his collected Dresden work, 16 Dec 2026
+    RECORD.md                        every file read in full, with status per finding
+    checks/                          exact-integer scripts and their printed output
+    page_key/                        WDL page sheets used to fix the page numbering
   dresden_unified_theory_review/     review of the seven Unified Theory documents, 22 Dec 2026
-    RECORD.md                        sections A to L; D, E, F, G, I and J carry his corrections and are not findings
+    RECORD.md                        sections A to L; D to J carry his corrections and are not findings
     checks/                          exact-integer scripts and their printed output
   cram_contract/                     his CRAM instance contract (corrected, 22 Dec 2026) as a module
     cram_contract.py                 fail-closed gates, phase lock, lazy K, transduction, four controls
@@ -86,6 +99,13 @@ and the statuses checked, open and superseded.
 `hcrm_app/prototype/` computes chart positions in floating-point JavaScript.
 Under A1 it is a UI concept only; integer-arcsecond input would be needed
 before any of its output is used. See [`hcrm_app/README.md`](hcrm_app/README.md).
+
+## Paths in the image scripts
+
+Scripts under `dresden_tests_A_I/work/`, `dresden_color_registers/` and the
+picture and dot scripts of `dresden_color_lanes/` keep the paths of the machine
+they ran on (`/home/user/work`, `/tmp/wdl`, `/mnt/project-files`). They are the
+record of what was run; change the paths at the top to run them elsewhere.
 
 ## Rules carried from the workspace
 

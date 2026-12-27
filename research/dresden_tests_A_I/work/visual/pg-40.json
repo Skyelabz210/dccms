@@ -1,0 +1,491 @@
+{
+ "page": 40,
+ "legibility": "partly legible",
+ "auto_rules_confirmed": [
+  1198,
+  2349
+ ],
+ "auto_rules_rejected": [],
+ "rules_added": [
+  {
+   "y": 112,
+   "x_from": 230,
+   "x_to": 680,
+   "kind": "faded"
+  },
+  {
+   "y": 3440,
+   "x_from": 280,
+   "x_to": 1300,
+   "kind": "faded"
+  }
+ ],
+ "registers": [
+  {
+   "id": "1",
+   "y_top": 112,
+   "y_bottom": 1198,
+   "bounded_by": "faded top frame rule (visible x 230..680; rest of top abraded) / rule",
+   "zones": [
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "1-01",
+     "x": 530,
+     "y": 433,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "bar x 433..628, y 433; surface above is intact and blank"
+    },
+    {
+     "id": "1-02",
+     "x": 758,
+     "y": 458,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      11,
+      12
+     ],
+     "reason": "faint dark specks above the bars at (695,418) and (840,430) may be worn dots",
+     "note": "bars x 667..835 at y 445 and x 667..850 at y 470"
+    },
+    {
+     "id": "1-03",
+     "x": 1051,
+     "y": 475,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      9
+     ],
+     "reason": "faint grey bar-like marks below the dots (x 980..1150, y 500..535) are partly the top line of the framed motif; a lost red bar cannot be excluded",
+     "note": "dots x 987, 1035, 1077, 1115 at y 475"
+    },
+    {
+     "id": "1-04",
+     "x": 1260,
+     "y": 465,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      6,
+      10
+     ],
+     "reason": "faded grey; the dot (1200,425) is ring-like and off-centre; the upper bar is short (x 1225..1290, y 465), lower bar x 1190..1330, y 497",
+     "note": ""
+    },
+    {
+     "id": "1-05",
+     "x": 1375,
+     "y": 447,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      11,
+      12,
+      13,
+      14
+     ],
+     "reason": "right part of both bars and any dots lost to the abraded patch at right",
+     "note": "bars x 1342..1405 at y 435 and x 1342..1385 at y 460"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "bottom",
+     "hpos": "center",
+     "bbox": [
+      688,
+      615,
+      1063,
+      1182
+     ],
+     "shape": "vertical bands (x about 700, 765, 865, 955, 1045) flanking the central figure, below the rectangular framed motif; spans middle and bottom thirds"
+    }
+   ],
+   "figure_animal": [],
+   "chains": []
+  },
+  {
+   "id": "2",
+   "y_top": 1198,
+   "y_bottom": 2349,
+   "bounded_by": "rule / rule",
+   "zones": [
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "2-01",
+     "x": 536,
+     "y": 1506,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      1
+     ],
+     "reason": "left dot (477,1507) is a faint pink ghost; right dot (595,1505) clear",
+     "note": "upper number row (y about 1505..1530), above and left of 2-05"
+    },
+    {
+     "id": "2-02",
+     "x": 772,
+     "y": 1528,
+     "dots": 4,
+     "bars": 0,
+     "shell": false,
+     "value": 4,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "upper number row: dots x 705, 752, 795, 840 at y 1528 (grey); offset left of and above 2-06"
+    },
+    {
+     "id": "2-03",
+     "x": 1432,
+     "y": 1522,
+     "dots": 1,
+     "bars": 0,
+     "shell": false,
+     "value": 1,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      2,
+      3
+     ],
+     "reason": "red blob with a short tail at the edge of an abraded patch (x 1440..1520); more of the group may be lost",
+     "note": "upper number row"
+    },
+    {
+     "id": "2-04",
+     "x": 365,
+     "y": 1570,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      6,
+      8
+     ],
+     "reason": "dots are faint grey; a dark bar-like fragment at x 195..250, y 1545 left of the group is unexplained",
+     "note": "lower number row: dots (300,1552),(435,1557); bar x 270..457, y 1585"
+    },
+    {
+     "id": "2-05",
+     "x": 603,
+     "y": 1580,
+     "dots": 2,
+     "bars": 2,
+     "shell": false,
+     "value": 12,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "lower number row: dots (547,1547) and (657,1555, fainter); bars x 505..702 at y 1587 and 1612"
+    },
+    {
+     "id": "2-06",
+     "x": 843,
+     "y": 1588,
+     "dots": 4,
+     "bars": 1,
+     "shell": false,
+     "value": 9,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "lower number row: dots x 775, 822, 865, 910 at y 1572; bar x 750..937, y 1603 (grey)"
+    },
+    {
+     "id": "2-07",
+     "x": 1058,
+     "y": 1568,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "lower number row: dots (997,1552),(1060,1552); bar x 975..1142, y 1585"
+    },
+    {
+     "id": "2-08",
+     "x": 1220,
+     "y": 1545,
+     "dots": 1,
+     "bars": 1,
+     "shell": false,
+     "value": 6,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      5
+     ],
+     "reason": "the dot (1217,1517) is centred over the bar but 56 px above it (other dots on this line sit about 33 px above their bar); it could be a separate upper-row single dot",
+     "note": "bar x 1122..1317, y 1573"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "bottom",
+     "hpos": "right",
+     "bbox": [
+      1169,
+      1972,
+      1578,
+      2322
+     ],
+     "shape": "horizontal stripes and patches around an abraded crouching figure group at right"
+    }
+   ],
+   "figure_animal": [],
+   "chains": []
+  },
+  {
+   "id": "3",
+   "y_top": 2349,
+   "y_bottom": 3440,
+   "bounded_by": "rule / faded bottom frame (red-brown remnants at y 3420..3450)",
+   "zones": [
+    "glyph_band",
+    "number_band",
+    "scene"
+   ],
+   "number_only": false,
+   "scene_only": false,
+   "groups": [
+    {
+     "id": "3-01",
+     "x": 337,
+     "y": 2722,
+     "dots": 2,
+     "bars": 2,
+     "shell": false,
+     "value": 12,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      11,
+      13,
+      14
+     ],
+     "reason": "the dot area is one grey cluster about 50 px wide (x 315..365, y 2680..2715) with several lobes; read as two touching dots",
+     "note": "bars x 245..430 at y 2730 and 2760"
+    },
+    {
+     "id": "3-02",
+     "x": 557,
+     "y": 2628,
+     "dots": 2,
+     "bars": 1,
+     "shell": false,
+     "value": 7,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "dots (507,2610),(595,2610); bar x 480..630, y 2647; a small red wedge at (660,2660) right of it"
+    },
+    {
+     "id": "3-03",
+     "x": 617,
+     "y": 2695,
+     "dots": 0,
+     "bars": 1,
+     "shell": false,
+     "value": 5,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      6
+     ],
+     "reason": "the small red wedge at (660,2660) above it could be a dot remnant",
+     "note": "bar x 535..700, y 2695 (broken in the middle), staggered below-right of 3-02"
+    },
+    {
+     "id": "3-04",
+     "x": 1025,
+     "y": 2642,
+     "dots": 2,
+     "bars": 0,
+     "shell": false,
+     "value": 2,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      1
+     ],
+     "reason": "dots offset diagonally: (992,2617) faint pink, (1057,2667) clear; may be two single-dot groups",
+     "note": "same diagonal two-dot pattern and x positions as page 39 group 2-04"
+    },
+    {
+     "id": "3-05",
+     "x": 1283,
+     "y": 2733,
+     "dots": 0,
+     "bars": 2,
+     "shell": false,
+     "value": 10,
+     "ink": "black",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [],
+     "reason": "",
+     "note": "bars x 1180..1385 at y 2720 and 2747; area above blank except a faint pink smudge"
+    },
+    {
+     "id": "3-06",
+     "x": 1508,
+     "y": 2665,
+     "dots": 1,
+     "bars": 2,
+     "shell": false,
+     "value": 11,
+     "ink": "red",
+     "orient": "upright",
+     "pos": "top_band",
+     "beside_oval": false,
+     "possible": [
+      12
+     ],
+     "reason": "the right end runs into the red margin band where a second dot could be hidden",
+     "note": "dot (1505,2635); bars x 1435..1535 at y 2665 and x 1437..1580 at y 2687"
+    }
+   ],
+   "turquoise": [
+    {
+     "vpos": "bottom",
+     "hpos": "center",
+     "bbox": [
+      721,
+      2936,
+      1070,
+      3444
+     ],
+     "shape": "vertical bands flanking the central seated figure (x 721..762 and 1038..1070) with dotted blue columns between"
+    }
+   ],
+   "figure_animal": [],
+   "chains": []
+  }
+ ],
+ "oval_columns": [],
+ "page_notes": "Each register: glyph rows, number lines, then a scene of three figure compartments separated by faint orange vertical guide lines (register 1 at x about 645 and 1070). Register 2 numbers sit on two rows: an upper row (y about 1505..1530: 2-01, 2-02, 2-03) and a lower row (y about 1545..1612: 2-04..2-08); the upper-row groups are offset left of the lower ones. Register 3 numbers are staggered on several heights (3-02 above-left of 3-03; 3-04 diagonal pair). Register 3 has a row of rounded signs under the numbers (x about 590, 780, 1040, 1490; y 2730..2800) \u2014 a horizontal row, not an oval column. Register 1 centre: rectangular framed motif with crossing/parallel strokes (x 690..1070, y 500..610); register 3 centre has a similar frame (x 880..1080, y 2800..3000). Not counted: small red/dark house-shaped fragment at (1480,490); dark marks at (225,1517) and three short stacked dashes at (370,1517) left in register 2 (could be worn upper-row numbers or sign bits); a dotted diagonal line near (180..350, 1455..1520); dangling strokes under register 3 glyph row 2 at x 945..1130. Register 3 lower forms are the crossed legs, banded ankle cuffs and fringed seats of three seated figures; no animal outline could be confirmed. Held objects: a club (register 3 left), an upright banded staff (register 2 centre), a long horizontal implement (register 1 right) \u2014 none made of repeated links.",
+ "inventory_check": {
+  "A": {
+   "verdict": "agrees",
+   "quote": "A tall, single-page image with three broad illustrated registers stacked vertically.",
+   "pixels": "Rules at 1198 and 2349 confirmed; three registers."
+  },
+  "B": {
+   "verdict": "agrees",
+   "quote": "in the center a large decorated figure inside turquoise vertical bands ... At right, a more abraded figure or figure group is bounded/accented by turquoise pigment ... some blue marks lie around or across these figures",
+   "pixels": "Register 1 centre bands, register 2 right stripes, register 3 centre bands confirmed."
+  },
+  "C": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "No oval column."
+  },
+  "D": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "No chain; held staffs/clubs are not made of repeated links."
+  },
+  "E": {
+   "verdict": "differs",
+   "quote": "Below it, three large low horizontal animal-like bodies are arranged left, center, and right ... humanlike figures appear positioned above, astride, or immediately beside the large horizontal animal-like forms",
+   "pixels": "Enhanced crops of the register 3 lower forms show crossed legs, banded ankle cuffs, a fringed seat and boxes of three seated figures; no head, muzzle or limb outline of an animal could be confirmed, so no figure-animal case is recorded."
+  },
+  "I": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "All registers carry numbers and pictures."
+  },
+  "J": {
+   "verdict": "silent",
+   "quote": "",
+   "pixels": "No oval columns."
+  }
+ }
+}

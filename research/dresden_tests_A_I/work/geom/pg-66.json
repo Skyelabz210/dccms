@@ -1,0 +1,23 @@
+{
+ "page": "r140/pg-66.jpg",
+ "gutter_left": 117,
+ "gutter_right": 1595,
+ "x0": 129,
+ "x1": 1583,
+ "y0": 147,
+ "y1": 3415,
+ "hrules": [],
+ "vrules": [
+  {
+   "x0": 1538,
+   "x1": 1556,
+   "run_px": 442,
+   "y_start": 2312,
+   "y_end": 2753
+  }
+ ],
+ "turq_components": [],
+ "turq_pixels": 0,
+ "red_pixels": 123614,
+ "page_pixels": 4756395
+}
