@@ -42,8 +42,11 @@ research/
     checks/                          exact-integer scripts and their printed output
     page_key/                        WDL page sheets used to fix the page numbering
   dresden_unified_theory_review/     review of the seven Unified Theory documents, 22 Dec 2026
-    RECORD.md                        sections A to L; D to J carry his corrections and are not findings
+    RECORD.md                        sections A to M; each mark on D to J says what that math shows
     checks/                          exact-integer scripts and their printed output
+  dresden_eclipse_pictures/          the eclipse table's ten pictures read for their own dots, rings and bars, 27 Dec 2026
+    READINGS.md, picture_readings.csv  one reading per picture, each beside its unaltered page; his ruling column
+    pages/                           the seven whole pages, unaltered
   cram_contract/                     his CRAM instance contract (corrected, 22 Dec 2026) as a module
     cram_contract.py                 fail-closed gates, phase lock, lazy K, transduction, four controls
     run_eclipse.py, run_eclipse.out.txt  the eclipse stations run through it (section L of the record)

@@ -3,6 +3,8 @@
 Documents: (1) Unified Theory… Finite Packet Substrate and Continuum Residual; (2) …Application to the Dresden Codex; (3) …CRAM, Mock Theta Functions, and the Star Lattice; (4) synthesis "The 1-Day Delta is the Continuum Residual"; (5) "The flood page's number is a lock"; (6) "There is an eighteenth"; (7) "Own-lane blindness".
 Every number below is exact and rerunnable: `checks/arith_checks.py`, `checks/mock_theta_b.py` (outputs beside them). Repo cross-checks are against dccms main at 32b09fe.
 
+> **Scope of this whole record (27 Dec, on his direction).** Coherent math stands whether or not it is a phase-locked CRAM run. Every run in sections D to M reads the number rows of the eclipse table. The ten pictures, their dots, rings and bars, and where they stand on the page are being collected in `research/dresden_eclipse_pictures/`. A read that shows no separation says only that this read, on this row, showed none. It discounts nothing, and nothing is ruled out here: that is his call, with the unaltered picture, the reading and the reason in front of him.
+
 ## A. Checked and holding
 1. Closing spans 260, 780, 1,820, 2,920, 7,280, 11,960, 18,980, 37,960, 58,240 each carry 5 exactly once.
 2. 365 ≡ 5 (mod 20) visits 4 signs; 584 ≡ 4 (mod 20) visits 5 signs.
@@ -34,7 +36,7 @@ L1–L9, T1–T3, X2–X7 register laws and the mod-p zero-shadow theorem (need 
 
 ## D. Exploration 1: where the one day lives (his direction, 22 Dec 2:38 AM: the documents are search directions)
 
-> **Not his system (his correction, 22 Dec 3:09 AM); the run built to his specification is section K, rerun in section L:** this section totals the register on the number line and reads residues of that total. It is not a CRAM run and nothing in it stands as a finding about his architecture.
+> **What this math shows (mark rewritten 27 Dec):** the arithmetic is exact and coherent. It reads the register on the number line, on the date-read steps, where the table ends one day under 405 × 2392/81. On his corrected upper row the same read ends two days under (section M).
 Data: his half-cycle station transcription (dccms research/dresden_theory_of_one_reading/data/stations_from_his_halfcycle_zip.csv), steps read as written step + the two-lane K-Elimination displacement (the reading's own method). Script `checks/running_drift.py`, output beside it.
 - Running count: after each station, days so far minus months so far × the lunar month. Under all three month values tried (Palenque 2392/81, Copán 4400/149, mean 29.530588853 as an exact rational) the running difference stays inside one day for all 69 stations: [−1.000, +0.802], [−0.732, +0.946], [−0.888, +0.862].
 - 11,960 = 405 × 2392/81 exactly. 11,959 is the whole-day floor of 405 × 4400/149 (11,959 + 109/149) and of 405 × the mean month (11,959.8885). So the written path ends at the floor of the lunar count under two of the three month values.
@@ -44,7 +46,7 @@ Reading (mine): the fraction of a day per half-year is carried as a bounded runn
 
 ## E. Fixed test of the carry rule (22 Dec, 3 AM)
 
-> **Not his system (his correction, 22 Dec 3:09 AM); the run built to his specification is section K, rerun in section L:** this section totals the register on the number line and reads residues of that total. It is not a CRAM run and nothing in it stands as a finding about his architecture.
+> **What this math shows (mark rewritten 27 Dec):** the arithmetic is exact and coherent. It scores three carry rules on the number line, on the date-read steps. The scores belong to that row and those three rules.
 Framing (his): the codex is a register machine, not a calendar. The table is read as a register driven at a fixed rate, carrying a fractional remainder and spending it as a 178 (a carry) instead of a 177.
 - Rate fixed before scoring from the codex's own written closing total: 11,960 over 405 → 2392/81. Three carry rules stated before scoring, applied station by station on the codex's own running total. Script `checks/fixed_carry_test.py`.
 - R1, carry when it brings the total nearest the rate line: 19 carries predicted, 5 of the 7 real 178s hit (stations 7, 14, 23, 52, 60), 14 false alarms; chance of ≥ 5 hits ≈ 0.028.
@@ -55,7 +57,7 @@ Status: off by one, not wrong. The carry clusters where the register is behind, 
 
 ## F. Lane-trigger test: does the carry (178) follow a residue of the register state? (22 Dec, 3:10 AM)
 
-> **Not his system (his correction, 22 Dec 3:09 AM); the run built to his specification is section K, rerun in section L:** this section totals the register on the number line and reads residues of that total. It is not a CRAM run and nothing in it stands as a finding about his architecture.
+> **What this math shows (mark rewritten 27 Dec):** the arithmetic is exact and coherent, on the date-read steps. On that row no single read separated the 178s. On his corrected upper row two of the same reads do, station mod 23 and K on 36/37 (section M).
 Directions from his pasted Hidden Carry note: hidden carry K / v37, the Sqr shadow floor(r²/p), mod 5/13/23 lane states. Scripts `checks/lane.py`, `checks/lane_behind.py`, outputs beside them.
 - 24 features of the state before each of the 60 six-month steps (running total D mod 5, 13, 20, 23, 36, 37, 73, 260; months mod 5, 13, 23, 37; station mod 5, 13, 23, 37; K = ⌊D/36⌋ mod 37; v37 = (D mod 36 − K) mod 37; shadows ⌊r²/13⌋, ⌊r²/23⌋, ⌊r²/37⌋; previous written coefficient and sign; the 20/13 K of D). Score: how many non-carry steps share the carries' classes; 4,000 random 7-subsets per feature.
 - Best: station mod 23 (p = 0.0077), shadow ⌊r²/23⌋ (0.033), K mod 37 (0.079). Line after 24 tests: 0.0021. None clears it. Inside the steps where the register is behind, nothing goes below 0.10.
@@ -64,7 +66,7 @@ Directions from his pasted Hidden Carry note: hidden carry K / v37, the Sqr shad
 
 ## G. Correction and rerun on his architecture (22 Dec, 3:15 AM)
 
-> **Superseded by H (his correction, 22 Dec 3:12 AM):** a lane wrap r_p + (177 mod p) ≥ p is a digit threshold, not a CRAM carry; the sister tray {20,23,37} was never read; lanes started at 0 by my choice. Kept as the record of what was run.
+> **What this math shows (mark rewritten 27 Dec):** the lane wraps are counted correctly. A lane wrap is a different event from a shell carry (his note, 22 Dec 3:12 AM), so this is a record of lane wraps under a plain 177. Start at 0 and sisters {20, 23, 37} were my choices.
 His question: was this run on the Safe Basis with a sister tray, the primary tray untouched? It was not. Sections D–F read residues of a running total formed on the number line, and nothing was loaded on the tray, so no lane carry was ever read.
 Rerun (`checks/safe_basis_tray.py`): the running register held lanewise on the Safe Basis {2,3,5,7,11,13}, never changed, with a sister tray {20, 23, 37} beside it (my choice of sisters: the codex sign lane 20, the eclipse prime 23, the star anchor 37). Each station's step is added lane by lane; a lane carry is that lane wrapping on the add. At each six-month step, the carries the plain 177 would fire were read and compared, carries against non-carries (20,000 random 7-subsets).
 - Lane 2: the plain 177 would carry lane 2 at 6 of the 7 178 stations, against 26 of 53 others (p = 0.074).
@@ -75,7 +77,7 @@ Reading: the 178 leans toward the steps where the plain step would carry lanes 2
 
 ## H. Rerun with his corrections (22 Dec, 3:20 AM)
 
-> **Not his system (his correction, 22 Dec 3:17 AM, on sister trays that are not phase-locked; mark added 27 Dec):** the three sister pairs here (36/37, 260/261, 520/23) were never phase-locked to the Safe Basis. Each K was read from a sister and its own anchor, so the primary tray was stepped and never used in a carry read, and nothing passed between primary and sister. Its results are not findings about his architecture. The run built to his specification is section K, rerun through the contract module in section L. Kept as the record of what was run.
+> **What this math shows (mark rewritten 27 Dec):** K read from a shell and its own anchor is exact for every value inside their window, with no phase lock needed. The three pairs here are coherent reads on the date-read steps. Section M repeats them on his corrected upper row.
 Script `checks/sister_tray_kelim.py`, output beside it.
 - Start: the codex's own zero. Its upper row writes the running count from the table's start (157/177, 353, 502, 674, 856, 1,033, 1,211 …), so every lane starts at 0 as the codex's own zero, not mine.
 - Held lanewise only (the integer is never formed); Safe Basis {2,3,5,7,11,13} untouched.
@@ -93,7 +95,7 @@ Reading: on these three shells, the extra day of a 178 sits under the shell wrap
 
 ## I. Everything rerun on his architecture (22 Dec, 3:25 AM)
 
-> **Not his system either (his correction, 22 Dec 3:17 AM):** the sister trays here were never phase-locked to the Safe Basis. Each was read only against its own anchor (36/37, 260/261, 520/23, 1332/1333), so the primary tray was never used, nothing passed between primary and sister, and no lock was set or read. These are standalone residue counters, not a CRAM run. Kept as the record of what was run.
+> **What this math shows (mark rewritten 27 Dec):** the count register, the rate register and every shell read are exact and coherent, on the date-read steps. The −1 day is the rate register's final reading on that row; on his corrected upper row it is −2 (section M).
 His words: "Re run everything ... PROPERLY!" Script `checks/cram_rerun.py` (one file, one run), output beside it. Sections A–B are arithmetic on the documents' own stated numbers, not register runs; they stand as written. Every register run (D, E, F, G, H) is redone here.
 Rules held: register held lanewise only, no total formed on the number line, no Garner, no floats; Safe Basis {2,3,5,7,11,13} untouched; sister trays {260,365,584,819,242}, 36/37, 520/23, 73 plus each adjacent anchor; every magnitude read by K-Elimination from one shell and one anchor; start at the codex's own zero (its upper row counts from the table's start); steps = written step corrected by the K-Elimination read of the written dates on 20/13.
 
@@ -109,7 +111,7 @@ Reading: the carry is not a shell carry on any tray tried. It is the rate regist
 
 ## J. No counter: each station read as its own source on the intact primary (22 Dec, 3:30 AM)
 
-> **Wrong (his correction, 22 Dec 3:23 AM):** splits the unbroken Safe Basis into 60 shell × anchor pairs; sister anchors are external moduli, and the only internal split is 2,730 × 11 for the 11-sheet foliation. The shell-330 result is a size artifact (177/330). Kept as the record of what was run.
+> **What this math shows (mark rewritten 27 Dec):** each coprime split of 30,030 reads its sheet index exactly. Shell 330 advances often because 177 is more than half of 330. His specification keeps the Safe Basis whole and uses outside anchors, so this is a record of the splits.
 His words: "there is no counter". Script `checks/primary_sheets.py`, output beside it. Built from Theory-of-the-One docs/WINDING_ENGINE.md §1–4.
 - Each station is its own source: the codex's written state at that station (his corrected upper row: 177, 354, 502, 679, 856, 1,034, 1,211 …, ending 11,958), loaded directly. Nothing is accumulated and no station depends on the one before.
 - Primary shell M = 30,030 with its six lane views, intact. Every written state is below 30,030, so the primary holds each station whole: the winding over M is 0 at every station of the eclipse table. There is no carry on the full primary anywhere in the table.
@@ -138,3 +140,14 @@ Module: `research/cram_contract/cram_contract.py` (built from his corrected cont
 - All 69 written states admitted through the fail-closed lock. Transduction to 23 through sister 11,960 equals the carried 23 register at every station.
 - Same results as K: 178s exactly at stations 6, 14, 29, 37, 52, 60 (= 6 or 14 mod 23, nowhere else); three 23-station blocks of 3,986 days (boundary reads); 148s at 3, 13, 19 | 3, 13, 19 | 3, 12, 19 mod 23; K36 at the 178s 28, 30, 28, 30, 28, 29, shared by no other six-month station (0 of 54, permutation p = 0.0001).
 - Note: target 178 is not readable with this configuration (it needs winding mod 89); adding a sister carrying 89 would open it.
+
+## M. The same reads on both rows, with no phase lock (27 Dec)
+Script `checks/coherent_reads.py`, output beside it. Exact integers; chances are exact counts, not samples.
+Question: section K found the 178s standing apart on 36/37, and sections F and I did not. Was that the lock, or the row?
+- **It was the row.** With no lock anywhere, the plain 36/37 pair on his corrected upper row reads K = 28, 30, 28, 30, 28, 29 at the six 178s, and no other six-month station shares those values. These are section K's own numbers. Classes this clean come up by chance in 3,472 of 50,063,860 ways to place six stations, under 1 in 14,419.
+- **Station mod 23** on that row: 6, 14, 6, 14, 6, 14, shared by no other six-month station (190 of 50,063,860, under 1 in 263,494).
+- On the date-read steps the same two reads each share values with five other stations: 6, 30, 46, 53 and 69.
+- **The extra day and K:** on 260/261 and 520/23 a 178 gives the same K as a 177 at every 178 station, on both rows. On 36/37 that holds on the date-read steps; on his corrected row the extra day does change K at station 37.
+- **Against 11,960 over 405 months:** the date-read steps end 1 day under, his corrected row 2 days under. The 178s fall while the count is behind on both rows (7 of 7 and 6 of 6). His row is behind at 52 of 60 steps, so on that row this read says little by itself.
+
+The station rule and the 36/37 read were first seen after looking (section K). The two rows differ at three stations only: station 6 (date-read 177, corrected 178), station 7 (178, 177) and station 23 (178, 177; the scribe writes 178 there). Which one the scribe ran is open.

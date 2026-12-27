@@ -1,0 +1,22 @@
+
+== date-read steps (the row sections D to I used): 178s at [7, 14, 23, 29, 37, 52, 60], 60 six-month steps, end 11959, end against 11,960/405: -1 day
+   error before each 178 (days): ['-47/81', '-28/81', '-13/27', '-5/81', '-1/81', '-59/81', '-55/81']
+   behind at 35 of 60; 178s while behind 7 of 7; chance >= that: 527/30267
+   36/37: stations where 178 gives a different K than 177: []
+   260/261: stations where 178 gives a different K than 177: []
+   520/23: stations where 178 gives a different K than 177: []
+   K36 before       at the 178s [28, 25, 31, 23, 25, 23, 24]; other stations sharing a value 5 [6, 30, 46, 53, 69]
+   K36 after        at the 178s [33, 30, 36, 28, 30, 28, 29]; other stations sharing a value 5 [6, 30, 46, 53, 69]
+   x mod 23 before  at the 178s [21, 13, 14, 13, 21, 20, 5]; other stations sharing a value 9 [6, 21, 22, 28, 43, 44, 53, 67, 68]
+   station mod 23   at the 178s [7, 14, 0, 6, 14, 6, 14]; other stations sharing a value 5 [6, 30, 46, 53, 69]
+
+== his corrected upper row (the row section K used): 178s at [6, 14, 29, 37, 52, 60], 60 six-month steps, end 11958, end against 11,960/405: -2 day
+   error before each 178 (days): ['-32/81', '-28/81', '-86/81', '-82/81', '-140/81', '-136/81']
+   behind at 52 of 60; 178s while behind 6 of 6; chance >= that: 145418/357599
+   36/37: stations where 178 gives a different K than 177: [37]
+   260/261: stations where 178 gives a different K than 177: []
+   520/23: stations where 178 gives a different K than 177: []
+   K36 before       at the 178s [23, 25, 23, 25, 23, 24]; other stations sharing a value 0 []; chance of 0 shared 5304 / 50063860, under 1 in 9,438
+   K36 after        at the 178s [28, 30, 28, 30, 28, 29]; other stations sharing a value 0 []; chance of 0 shared 3472 / 50063860, under 1 in 14,419
+   x mod 23 before  at the 178s [5, 13, 12, 20, 19, 4]; other stations sharing a value 12 [4, 5, 20, 21, 28, 43, 44, 45, 53, 67, 68, 69]
+   station mod 23   at the 178s [6, 14, 6, 14, 6, 14]; other stations sharing a value 0 []; chance of 0 shared 190 / 50063860, under 1 in 263,494
