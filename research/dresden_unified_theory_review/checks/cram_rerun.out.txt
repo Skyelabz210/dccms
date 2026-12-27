@@ -1,0 +1,57 @@
+steps: {177: 53, 148: 9, 178: 7} stations: 69
+end of table: count read on 1332/1333 = 11959  rate register error = -1 day
+
+[D] running error (days) read by K-Elimination, at every six-month step: min -22/27 max 65/81
+    error before each 178: [(7, '-47/81'), (14, '-28/81'), (23, '-13/27'), (29, '-5/81'), (37, '-1/81'), (52, '-59/81'), (60, '-55/81')]
+    steps behind: 35/60; 178s while behind: 7/7; chance all 7 behind = 0.0174
+
+[E] carry rules on the rate register (rate fixed from the codex's own 11,960/405 before scoring)
+    R1 nearest: predicted 19, hits 5/7, false alarms 14, chance >= hits 0.0277
+    R2 never ahead: predicted 1, hits 0/7, false alarms 1, chance >= hits 1.0000
+    R3 never behind: predicted 45, hits 7/7, false alarms 38, chance >= hits 0.1175
+
+[F,H] carry reads and lane states before each six-month step (20,000 random 7-subsets each)
+    p=0.0357 sh23         classes at the 178s [1, 7, 8, 17, 19]  others sharing 11/53
+    p=0.0783 K36          classes at the 178s [23, 24, 25, 28, 31]  others sharing 5/53
+    p=0.1279 lane23       classes at the 178s [5, 13, 14, 20, 21]  others sharing 9/53
+    p=0.1421 lane36       classes at the 178s [3, 9, 12, 19, 25, 29]  others sharing 4/53
+    p=0.4517 dK36_177     classes at the 178s [5]  others sharing 47/53
+    p=0.5281 lane37       classes at the 178s [5, 15, 23, 24, 33, 34, 35]  others sharing 6/53
+    p=0.5725 lane7        classes at the 178s [1, 2, 4, 6]  others sharing 37/53
+    p=0.6066 lane5        classes at the 178s [1, 2, 3, 4]  others sharing 41/53
+    p=0.6223 sh7          classes at the 178s [0, 2, 5]  others sharing 45/53
+    p=0.7916 lane73       classes at the 178s [11, 13, 25, 26, 54, 69, 70]  others sharing 2/53
+    p=0.7976 sh37         classes at the 178s [0, 6, 14, 15, 29, 31, 33]  others sharing 18/53
+    p=0.8365 lane11       classes at the 178s [0, 3, 5, 7, 9, 10]  others sharing 29/53
+    p=0.9291 sh13         classes at the 178s [0, 1, 2, 3, 4, 11]  others sharing 40/53
+    p=0.9323 sh11         classes at the 178s [0, 2, 4, 7, 9]  others sharing 42/53
+    p=0.9588 lane260      classes at the 178s [77, 163, 164, 169, 249, 251, 253]  others sharing 1/53
+    p=0.9676 lane13       classes at the 178s [0, 2, 4, 6, 7, 8, 12]  others sharing 30/53
+    p=1.0000 dK242_177    classes at the 178s [0, 1]  others sharing 53/53
+    p=1.0000 dK260_177    classes at the 178s [0, 1]  others sharing 53/53
+    p=1.0000 dK365_177    classes at the 178s [0, 1]  others sharing 53/53
+    p=1.0000 dK520_177    classes at the 178s [0, 1]  others sharing 53/53
+    p=1.0000 dK584_177    classes at the 178s [0, 1]  others sharing 53/53
+    p=1.0000 dK819_177    classes at the 178s [0, 1]  others sharing 53/53
+    p=1.0000 lane2        classes at the 178s [0, 1]  others sharing 53/53
+    p=1.0000 lane3        classes at the 178s [0, 1, 2]  others sharing 53/53
+    p=1.0000 sh2          classes at the 178s [0]  others sharing 53/53
+    p=1.0000 sh3          classes at the 178s [0, 1]  others sharing 53/53
+    p=1.0000 sh5          classes at the 178s [0, 1, 3]  others sharing 53/53
+    reads tested: 27  line 0.05/n = 0.00185
+
+[H] does the 178 itself change any shell carry? (K jump under 177 vs the codex's step, at the 7 stations)
+    36/37: stations where 178 changes K: []
+    260/261: stations where 178 changes K: []
+    365/366: stations where 178 changes K: []
+    584/585: stations where 178 changes K: []
+    819/820: stations where 178 changes K: []
+    242/243: stations where 178 changes K: []
+    520/23: stations where 178 changes K: []
+
+[date] day position (0-259, read by K-Elimination 20/13) before each 178: [160, 71, 76, 70, 158, 156, 244]
+    exact-class p = 0.9599; date lanes at the 178s: coef [4, 6, 11, 5, 2, 0, 10] sign [0, 11, 16, 10, 18, 16, 4]
+    date mod 4: 178s {0: 4, 3: 1, 2: 2}  others {3: 14, 0: 12, 1: 13, 2: 14}
+    date mod 5: 178s {0: 2, 1: 3, 3: 1, 4: 1}  others {2: 12, 4: 12, 1: 10, 3: 11, 0: 8}
+    date mod 13: 178s {4: 1, 6: 1, 11: 1, 5: 1, 2: 1, 0: 1, 10: 1}  others {11: 3, 6: 5, 1: 4, 9: 6, 0: 3, 8: 2, 3: 2, 2: 8, 10: 4, 5: 2, 7: 5, 4: 5, 12: 4}
+    date mod 20: 178s {0: 1, 11: 1, 16: 2, 10: 1, 18: 1, 4: 1}  others {7: 3, 4: 1, 9: 5, 6: 4, 3: 3, 18: 2, 15: 2, 12: 3, 0: 2, 5: 3, 2: 5, 19: 4, 14: 2, 11: 2, 16: 4, 13: 4, 8: 2, 10: 1, 17: 1}

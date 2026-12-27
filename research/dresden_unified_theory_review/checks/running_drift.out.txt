@@ -1,0 +1,14 @@
+69 [177, 177, 148] 11959
+Palenque 2392/81: final D=11959 M=405 M*c=11960 (11960.0000); cumulative D - M*c in [-1.000,0.802]  station matches {'floor': 43, 'round': 51, 'ceil': 25} of 69
+Copan 4400/149: final D=11959 M=405 M*c=1782000/149 (11959.7315); cumulative D - M*c in [-0.732,0.946]  station matches {'floor': 37, 'round': 54, 'ceil': 32} of 69
+mean 29.530588853: final D=11959 M=405 M*c=2391977697093/200000000 (11959.8885); cumulative D - M*c in [-0.888,0.862]  station matches {'floor': 41, 'round': 54, 'ceil': 28} of 69
+  178 at station 7: error before = -0.580
+  178 at station 14: error before = -0.346
+  178 at station 23: error before = -0.481
+  178 at station 29: error before = -0.062
+  178 at station 37: error before = -0.012
+  178 at station 52: error before = -0.728
+  178 at station 60: error before = -0.679
+Palenque 2392/81: six-month steps 60, behind before step 35; of those 178=7, 177=28; 178 while ahead = 0
+Copan 4400/149: six-month steps 60, behind before step 29; of those 178=5, 177=24; 178 while ahead = 2
+mean 29.530588853: six-month steps 60, behind before step 33; of those 178=6, 177=27; 178 while ahead = 1

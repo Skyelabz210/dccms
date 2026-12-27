@@ -1,0 +1,21 @@
+config: sisters (260, 365, 584, 819, 242, 11960, 36, 530) carried (23, 37)
+  sister   260: d =  130  guards [2, 5, 13]
+  sister   365: d =    5  guards [5]
+  sister   584: d =    2  guards [2]
+  sister   819: d =  273  guards [3, 7, 13]
+  sister   242: d =   22  guards [2, 11]
+  sister 11960: d =  130  guards [2, 5, 13]
+  sister    36: d =    6  guards [2, 3]
+  sister   530: d =   10  guards [2, 5]
+  guarded lanes [2, 3, 5, 7, 11, 13]  R = 13051848227748  23 readable: True  178 readable: False
+controls: {'distinct primary tuples': 30030, 'T05 incompatible pair refused': True, 'T08b single-tray step refused': True, 'O8 foreign splice refused': True, 'T03f off-by-one caught': '2062/2062', 'oracle (transduction, boundary read)': 'agree'}
+
+all 69 stations admitted through the fail-closed lock
+transduction to 23 (via sister 11,960) agrees with the carried 23 register at every station
+
+178 stations: [6, 14, 29, 37, 52, 60]  station number mod 23: [6, 14, 6, 14, 6, 14]
+stations numbered 6 or 14 mod 23: [6, 14, 29, 37, 52, 60]
+23-station blocks (boundary reads): [3986, 3986, 3986]
+148 stations mod 23: [3, 13, 19, 3, 13, 19, 3, 12, 19]
+K36 at the 178s: [28, 30, 28, 30, 28, 29] ; other six-month stations with those values: 0 of 54
+  permutation p: 0.0001

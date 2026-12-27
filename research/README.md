@@ -28,6 +28,12 @@ research/
     *.csv                            per-leaf, per-numeral and per-page tables
     scripts/ checks/ data/           exact-integer and exact-fraction code, 20 checks, JSON results
     sources/                         CIE tables, eclipse and pigment sources, each with its URL
+  dresden_unified_theory_review/     review of the seven Unified Theory documents, 22 Dec 2026
+    RECORD.md                        sections A to L; D, E, F, G, I and J carry his corrections and are not findings
+    checks/                          exact-integer scripts and their printed output
+  cram_contract/                     his CRAM instance contract (corrected, 22 Dec 2026) as a module
+    cram_contract.py                 fail-closed gates, phase lock, lazy K, transduction, four controls
+    run_eclipse.py, run_eclipse.out.txt  the eclipse stations run through it (section L of the record)
   universal_transport_2026_11_13/    cross-repository synthesis, 13 Nov 2026
     README.md                        session synthesis and navigation
     CLAIM_LEDGER.md                  claim, evidence and status map

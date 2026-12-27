@@ -1,0 +1,27 @@
+69 [177, 177, 148] 11959
+p=0.1087  station mod 23                       carries' classes [0, 14, 6, 7]  non-carries sharing them 3/28
+p=0.1610  K20/13=(c-s)*2 mod13 of D            carries' classes [12, 3, 8]  non-carries sharing them 14/28
+p=0.1777  M mod 5                              carries' classes [0, 1, 4]  non-carries sharing them 16/28
+p=0.2223  shadow floor(r^2/23), r=D mod 23     carries' classes [1, 17, 19, 7, 8]  non-carries sharing them 6/28
+p=0.2245  M mod 37                             carries' classes [13, 16, 18, 2, 26, 3, 35]  non-carries sharing them 2/28
+p=0.2457  M mod 23                             carries' classes [0, 1, 12, 14, 3, 4, 7]  non-carries sharing them 6/28
+p=0.2542  K=D//36 mod 37                       carries' classes [23, 24, 25, 28, 31]  non-carries sharing them 3/28
+p=0.3695  D mod 36                             carries' classes [12, 19, 25, 29, 3, 9]  non-carries sharing them 2/28
+p=0.4387  D mod 20                             carries' classes [11, 13, 17, 3, 4, 9]  non-carries sharing them 6/28
+p=0.4420  station mod 5                        carries' classes [0, 2, 3, 4]  non-carries sharing them 21/28
+p=0.5367  D mod 23                             carries' classes [13, 14, 20, 21, 5]  non-carries sharing them 5/28
+p=0.5455  prev sign                            carries' classes [10, 11, 16, 18, 20, 4]  non-carries sharing them 7/28
+p=0.5465  M mod 13                             carries' classes [0, 11, 12, 3, 8, 9]  non-carries sharing them 10/28
+p=0.5737  D mod 5                              carries' classes [1, 2, 3, 4]  non-carries sharing them 21/28
+p=0.5813  station mod 37                       carries' classes [0, 14, 15, 23, 29, 7]  non-carries sharing them 2/28
+p=0.6727  v37=(r-K) mod 37                     carries' classes [15, 23, 24, 33, 34, 35, 5]  non-carries sharing them 3/28
+p=0.6753  D mod 37                             carries' classes [15, 23, 24, 33, 34, 35, 5]  non-carries sharing them 3/28
+p=0.8595  station mod 13                       carries' classes [0, 1, 10, 11, 3, 7, 8]  non-carries sharing them 12/28
+p=0.8805  shadow floor(r^2/37), r=D mod 37     carries' classes [0, 14, 15, 29, 31, 33, 6]  non-carries sharing them 9/28
+p=0.9635  shadow floor(r^2/13), r=D mod 13     carries' classes [0, 1, 11, 2, 3, 4]  non-carries sharing them 22/28
+p=0.9885  D mod 13                             carries' classes [0, 12, 2, 4, 6, 7, 8]  non-carries sharing them 16/28
+p=0.9915  prev coefficient                     carries' classes [10, 11, 13, 2, 4, 5, 6]  non-carries sharing them 16/28
+p=1.0000  D mod 260                            carries' classes [163, 164, 169, 249, 251, 253, 77]  non-carries sharing them 0/28
+p=1.0000  D mod 73                             carries' classes [11, 13, 25, 26, 54, 69, 70]  non-carries sharing them 0/28
+features tested: 24   Bonferroni 0.05 line: 0.0020833333333333333
+carry stations [7, 14, 23, 29, 37, 52, 60] D before [1033, 2244, 3809, 4843, 6231, 8829, 10217]
