@@ -1,0 +1,14 @@
+baseline             edges 33 pages 25 kept 33/33 lost  0 gained  0 top10 kept 10/10 | lost:  | gained: 
+T_MOUNT=100          edges 20 pages 16 kept 18/33 lost 15 gained  2 top10 kept  6/10 | lost: p1B p3B p7T p9R p16L p25T p34T p47L p47T p49L p51T p63L p64L p64T p66T | gained: p2B p12B
+T_MOUNT=130          edges 43 pages 38 kept 28/33 lost  5 gained 15 top10 kept  9/10 | lost: p1B p1L p49L p64L p78R | gained: p5T p8L p8R p11R p14L p17R p21R p28T p29B p43T p54B p59L p63R p74T p77T
+K=6                  edges 28 pages 22 kept 28/33 lost  5 gained  0 top10 kept  9/10 | lost: p7T p9R p34T p47T p64L | gained: 
+K=10                 edges 34 pages 26 kept 32/33 lost  1 gained  2 top10 kept  9/10 | lost: p13B | gained: p17B p21R
+DISP=FLAG_DEPTH=12   edges 45 pages 37 kept 33/33 lost  0 gained 12 top10 kept 10/10 | lost:  | gained: p2B p8T p17B p21R p29B p35L p39B p53T p59B p68T p69T p74T
+DISP=FLAG_DEPTH=18   edges 27 pages 22 kept 27/33 lost  6 gained  0 top10 kept  9/10 | lost: p1B p24T p25T p34T p48R p49L | gained: 
+FLAG_RUN=60          edges 45 pages 36 kept 33/33 lost  0 gained 12 top10 kept 10/10 | lost:  | gained: p2B p7R p15T p17B p23T p30T p35L p43T p54B p60T p68T p69T
+FLAG_RUN=100         edges 21 pages 19 kept 21/33 lost 12 gained  0 top10 kept  8/10 | lost: p3B p7T p9R p16L p34T p47T p48B p48R p49L p51T p64L p78R | gained: 
+TOL_TB=4             edges 33 pages 25 kept 33/33 lost  0 gained  0 top10 kept 10/10 | lost:  | gained: 
+TOL_TB=8             edges 33 pages 25 kept 33/33 lost  0 gained  0 top10 kept 10/10 | lost:  | gained: 
+BH=48                edges 33 pages 25 kept 32/33 lost  1 gained  1 top10 kept  9/10 | lost: p48R | gained: p7R
+BH=96                edges 33 pages 26 kept 32/33 lost  1 gained  1 top10 kept 10/10 | lost: p64L | gained: p21R
+top10 by missing area (baseline): ['p1T', 'p48T', 'p48R', 'p64T', 'p1L', 'p63L', 'p9R', 'p31T', 'p13B', 'p66T']

@@ -1,0 +1,782 @@
+{
+ "1": {
+  "wdl_pdf": 1,
+  "mad": 8.063,
+  "second_pdf": 64,
+  "second_mad": 31.352,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "2": {
+  "wdl_pdf": 2,
+  "mad": 6.246,
+  "second_pdf": 3,
+  "second_mad": 25.084,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "3": {
+  "wdl_pdf": 3,
+  "mad": 5.698,
+  "second_pdf": 2,
+  "second_mad": 26.109,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "4": {
+  "wdl_pdf": 4,
+  "mad": 6.996,
+  "second_pdf": 3,
+  "second_mad": 30.991,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "5": {
+  "wdl_pdf": 5,
+  "mad": 7.473,
+  "second_pdf": 3,
+  "second_mad": 29.011,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "6": {
+  "wdl_pdf": 6,
+  "mad": 7.98,
+  "second_pdf": 2,
+  "second_mad": 29.579,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "7": {
+  "wdl_pdf": 7,
+  "mad": 7.657,
+  "second_pdf": 3,
+  "second_mad": 28.461,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "8": {
+  "wdl_pdf": 8,
+  "mad": 7.556,
+  "second_pdf": 3,
+  "second_mad": 28.143,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "9": {
+  "wdl_pdf": 9,
+  "mad": 7.523,
+  "second_pdf": 3,
+  "second_mad": 28.031,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "10": {
+  "wdl_pdf": 10,
+  "mad": 6.93,
+  "second_pdf": 39,
+  "second_mad": 27.598,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "11": {
+  "wdl_pdf": 11,
+  "mad": 7.52,
+  "second_pdf": 15,
+  "second_mad": 27.501,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "12": {
+  "wdl_pdf": 12,
+  "mad": 7.194,
+  "second_pdf": 14,
+  "second_mad": 27.885,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "13": {
+  "wdl_pdf": 13,
+  "mad": 7.604,
+  "second_pdf": 15,
+  "second_mad": 25.252,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "14": {
+  "wdl_pdf": 14,
+  "mad": 7.58,
+  "second_pdf": 12,
+  "second_mad": 26.032,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "15": {
+  "wdl_pdf": 15,
+  "mad": 7.387,
+  "second_pdf": 13,
+  "second_mad": 25.946,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "16": {
+  "wdl_pdf": 16,
+  "mad": 7.311,
+  "second_pdf": 14,
+  "second_mad": 28.939,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "17": {
+  "wdl_pdf": 17,
+  "mad": 7.6,
+  "second_pdf": 3,
+  "second_mad": 27.269,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "18": {
+  "wdl_pdf": 18,
+  "mad": 7.484,
+  "second_pdf": 20,
+  "second_mad": 31.911,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "19": {
+  "wdl_pdf": 19,
+  "mad": 6.702,
+  "second_pdf": 40,
+  "second_mad": 27.124,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "20": {
+  "wdl_pdf": 20,
+  "mad": 6.674,
+  "second_pdf": 40,
+  "second_mad": 29.025,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "21": {
+  "wdl_pdf": 21,
+  "mad": 7.221,
+  "second_pdf": 3,
+  "second_mad": 28.76,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "22": {
+  "wdl_pdf": 22,
+  "mad": 7.555,
+  "second_pdf": 3,
+  "second_mad": 29.988,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "23": {
+  "wdl_pdf": 23,
+  "mad": 6.844,
+  "second_pdf": 3,
+  "second_mad": 29.932,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "24": {
+  "wdl_pdf": 24,
+  "mad": 7.479,
+  "second_pdf": 31,
+  "second_mad": 34.113,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "25": {
+  "wdl_pdf": 25,
+  "mad": 7.831,
+  "second_pdf": 28,
+  "second_mad": 29.961,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "26": {
+  "wdl_pdf": 26,
+  "mad": 7.205,
+  "second_pdf": 3,
+  "second_mad": 28.374,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "27": {
+  "wdl_pdf": 27,
+  "mad": 7.62,
+  "second_pdf": 3,
+  "second_mad": 28.033,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "28": {
+  "wdl_pdf": 28,
+  "mad": 6.789,
+  "second_pdf": 3,
+  "second_mad": 27.601,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "29": {
+  "wdl_pdf": 29,
+  "mad": 4.586,
+  "second_pdf": 30,
+  "second_mad": 21.755,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "30": {
+  "wdl_pdf": 30,
+  "mad": 4.71,
+  "second_pdf": 29,
+  "second_mad": 21.724,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "31": {
+  "wdl_pdf": 31,
+  "mad": 6.142,
+  "second_pdf": 30,
+  "second_mad": 24.059,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "32": {
+  "wdl_pdf": 32,
+  "mad": 7.114,
+  "second_pdf": 3,
+  "second_mad": 27.609,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "33": {
+  "wdl_pdf": 33,
+  "mad": 7.304,
+  "second_pdf": 3,
+  "second_mad": 28.42,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "34": {
+  "wdl_pdf": 34,
+  "mad": 7.284,
+  "second_pdf": 3,
+  "second_mad": 28.249,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "35": {
+  "wdl_pdf": 35,
+  "mad": 7.634,
+  "second_pdf": 10,
+  "second_mad": 28.654,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "36": {
+  "wdl_pdf": 36,
+  "mad": 7.268,
+  "second_pdf": 30,
+  "second_mad": 30.265,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "37": {
+  "wdl_pdf": 37,
+  "mad": 6.816,
+  "second_pdf": 39,
+  "second_mad": 25.267,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "38": {
+  "wdl_pdf": 38,
+  "mad": 7.052,
+  "second_pdf": 40,
+  "second_mad": 28.052,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "39": {
+  "wdl_pdf": 39,
+  "mad": 6.587,
+  "second_pdf": 37,
+  "second_mad": 25.644,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "40": {
+  "wdl_pdf": 40,
+  "mad": 6.195,
+  "second_pdf": 3,
+  "second_mad": 27.028,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "41": {
+  "wdl_pdf": 41,
+  "mad": 7.6,
+  "second_pdf": 3,
+  "second_mad": 28.901,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "42": {
+  "wdl_pdf": 42,
+  "mad": 7.273,
+  "second_pdf": 3,
+  "second_mad": 27.32,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "43": {
+  "wdl_pdf": 43,
+  "mad": 7.383,
+  "second_pdf": 3,
+  "second_mad": 27.167,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "44": {
+  "wdl_pdf": 44,
+  "mad": 7.246,
+  "second_pdf": 3,
+  "second_mad": 27.601,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "45": {
+  "wdl_pdf": 45,
+  "mad": 7.419,
+  "second_pdf": 3,
+  "second_mad": 26.576,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "46": {
+  "wdl_pdf": 46,
+  "mad": 7.577,
+  "second_pdf": 3,
+  "second_mad": 28.499,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "47": {
+  "wdl_pdf": 47,
+  "mad": 7.973,
+  "second_pdf": 45,
+  "second_mad": 28.963,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "48": {
+  "wdl_pdf": 48,
+  "mad": 9.567,
+  "second_pdf": 64,
+  "second_mad": 36.883,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "49": {
+  "wdl_pdf": 49,
+  "mad": 8.121,
+  "second_pdf": 64,
+  "second_mad": 32.003,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "50": {
+  "wdl_pdf": 50,
+  "mad": 8.18,
+  "second_pdf": 51,
+  "second_mad": 29.628,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "51": {
+  "wdl_pdf": 51,
+  "mad": 8.127,
+  "second_pdf": 50,
+  "second_mad": 29.8,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "52": {
+  "wdl_pdf": 52,
+  "mad": 8.65,
+  "second_pdf": 53,
+  "second_mad": 31.132,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "53": {
+  "wdl_pdf": 53,
+  "mad": 8.39,
+  "second_pdf": 51,
+  "second_mad": 30.14,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "54": {
+  "wdl_pdf": 54,
+  "mad": 8.693,
+  "second_pdf": 37,
+  "second_mad": 31.892,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "55": {
+  "wdl_pdf": 55,
+  "mad": 8.502,
+  "second_pdf": 56,
+  "second_mad": 34.194,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "56": {
+  "wdl_pdf": 56,
+  "mad": 8.085,
+  "second_pdf": 39,
+  "second_mad": 31.157,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "57": {
+  "wdl_pdf": 57,
+  "mad": 8.312,
+  "second_pdf": 70,
+  "second_mad": 33.615,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "58": {
+  "wdl_pdf": 58,
+  "mad": 8.368,
+  "second_pdf": 56,
+  "second_mad": 32.012,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "59": {
+  "wdl_pdf": 59,
+  "mad": 8.315,
+  "second_pdf": 70,
+  "second_mad": 32.89,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "60": {
+  "wdl_pdf": 60,
+  "mad": 8.434,
+  "second_pdf": 56,
+  "second_mad": 32.29,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "61": {
+  "wdl_pdf": 61,
+  "mad": 8.931,
+  "second_pdf": 51,
+  "second_mad": 33.629,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "62": {
+  "wdl_pdf": 62,
+  "mad": 8.726,
+  "second_pdf": 10,
+  "second_mad": 34.045,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "63": {
+  "wdl_pdf": 63,
+  "mad": 9.18,
+  "second_pdf": 43,
+  "second_mad": 34.542,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "64": {
+  "wdl_pdf": 64,
+  "mad": 6.624,
+  "second_pdf": 30,
+  "second_mad": 29.007,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "65": {
+  "wdl_pdf": 65,
+  "mad": 7.894,
+  "second_pdf": 3,
+  "second_mad": 31.848,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "66": {
+  "wdl_pdf": 66,
+  "mad": 7.909,
+  "second_pdf": 30,
+  "second_mad": 29.267,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "67": {
+  "wdl_pdf": 67,
+  "mad": 7.999,
+  "second_pdf": 29,
+  "second_mad": 29.936,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "68": {
+  "wdl_pdf": 68,
+  "mad": 7.693,
+  "second_pdf": 30,
+  "second_mad": 29.558,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "69": {
+  "wdl_pdf": 69,
+  "mad": 7.902,
+  "second_pdf": 71,
+  "second_mad": 32.091,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "70": {
+  "wdl_pdf": 70,
+  "mad": 7.418,
+  "second_pdf": 30,
+  "second_mad": 28.689,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "71": {
+  "wdl_pdf": 71,
+  "mad": 7.638,
+  "second_pdf": 29,
+  "second_mad": 29.656,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "72": {
+  "wdl_pdf": 72,
+  "mad": 7.704,
+  "second_pdf": 70,
+  "second_mad": 29.282,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "73": {
+  "wdl_pdf": 73,
+  "mad": 9.081,
+  "second_pdf": 10,
+  "second_mad": 35.184,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "74": {
+  "wdl_pdf": 74,
+  "mad": 8.801,
+  "second_pdf": 40,
+  "second_mad": 34.213,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "75": {
+  "wdl_pdf": 75,
+  "mad": 7.707,
+  "second_pdf": 3,
+  "second_mad": 30.512,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "76": {
+  "wdl_pdf": 76,
+  "mad": 7.396,
+  "second_pdf": 3,
+  "second_mad": 29.621,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "77": {
+  "wdl_pdf": 77,
+  "mad": 8.523,
+  "second_pdf": 76,
+  "second_mad": 33.037,
+  "size": [
+   3874,
+   7649
+  ]
+ },
+ "78": {
+  "wdl_pdf": 78,
+  "mad": 10.999,
+  "second_pdf": 52,
+  "second_mad": 42.29,
+  "size": [
+   3874,
+   7649
+  ]
+ }
+}

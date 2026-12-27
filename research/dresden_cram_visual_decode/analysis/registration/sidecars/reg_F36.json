@@ -1,0 +1,215 @@
+{
+ "F": 36,
+ "affine_only": {
+  "inliers": 277,
+  "rms_residual_slub_px": 3.7068087393356945
+ },
+ "control": {
+  "fill_iou_after": 0.0929279120122208,
+  "ink_overlap_after": 0.04855992071801119,
+  "inliers": 0,
+  "matrix": [
+   [
+    2.239,
+    0.0,
+    166.65550000000007
+   ],
+   [
+    0.0,
+    2.278,
+    26.990999999999985
+   ]
+  ],
+  "mesh": null,
+  "mesh_used": false,
+  "method": "prior_geometry",
+  "photo_f": 37,
+  "photo_pdf": 40,
+  "putative_matches": 212,
+  "ransac_inliers": null,
+  "reaches_OK_feature_gate": false,
+  "rms_residual_slub_px": null
+ },
+ "frame_slub": [
+  3874,
+  7649
+ ],
+ "geometry": {
+  "rot_deg": 0.42598963216691976,
+  "scale_x": 2.259492714227774,
+  "scale_y": 2.30715347868869,
+  "shear_deg": -0.5812390477021552
+ },
+ "ink_overlap": {
+  "after": 0.15192455527809767,
+  "after_affine_only": 0.15192455527809767,
+  "before": 0.07699701960258279,
+  "control_after": 0.04855992071801119,
+  "fill_iou_after": 0.26884348185983914,
+  "fill_iou_before": 0.16014623633009825,
+  "fill_iou_control_after": 0.0929279120122208,
+  "interior_px": 20822050,
+  "photo_ribbon_density": 0.09509678441844102,
+  "plate_ribbon_density": 0.10719549708121918,
+  "ratio_affine_only_over_control": 3.1285997388737057,
+  "ratio_after_over_control": 3.1285997388737057,
+  "rule": "thin-ink ribbons (params.ink): black-hat 91 px >= 60, grey <= 140, pieces >= 300 px, skeleton, dilate 3 px; IoU inside the page interior"
+ },
+ "inliers": 277,
+ "label": "F36",
+ "matrix": [
+  [
+   2.259430264328424,
+   -0.040556415890329926,
+   322.7954827238348
+  ],
+  [
+   0.016798996552821674,
+   2.3067969896277076,
+   35.946400402793046
+  ]
+ ],
+ "matrix_meaning": "plate pixel centre (x,y) -> SLUB pixel centre; with a mesh: plate(S) = inv(matrix)(S) + D(S), see facsimile_geometry.py",
+ "median_residual_slub_px": 2.244350380181903,
+ "mesh": null,
+ "mesh_info": {
+  "accepted_passes": 0,
+  "affine_inliers": 277,
+  "affine_rms": 3.7068087393356945,
+  "flow_total_max_slub_px": 0.0,
+  "mesh_inliers": null,
+  "mesh_rms": null,
+  "passes": [
+   {
+    "accepted": false,
+    "flow_max_slub_px": 24.003131449178102,
+    "inliers": 282,
+    "pass": 1,
+    "rms": 3.971856171856328,
+    "sigma_work_px": 24.0
+   }
+  ]
+ },
+ "mesh_used": false,
+ "method": "sift_ransac_affine",
+ "notes": "measured baseline (float measurement tooling); status rule in params.status",
+ "page_pdf": 39,
+ "params": {
+  "ink": {
+   "blackhat_slub_px": 91,
+   "dilate_px": 3,
+   "grey_cap": 140,
+   "inset": [
+    0.08,
+    0.04,
+    0.92,
+    0.96
+   ],
+   "min_piece_px": 300,
+   "threshold": 60
+  },
+  "inlier_tau_slub_px": 20.0,
+  "mesh": {
+   "accept_first": {
+    "inlier_ratio_min": 0.98,
+    "rms_ratio_max": 0.95
+   },
+   "accept_next": {
+    "inlier_ratio_min": 0.995,
+    "or_inlier_ratio_min": 1.03,
+    "or_rms_ratio_max": 1.03,
+    "rms_ratio_max": 0.99
+   },
+   "blackhat_slub_px": 90,
+   "grid_step_slub_px": 128,
+   "min_affine_inliers": 50,
+   "passes": [
+    {
+     "clamp_work_px": 12.0,
+     "sigma_work_px": 24.0
+    },
+    {
+     "clamp_work_px": 6.0,
+     "sigma_work_px": 12.0
+    },
+    {
+     "clamp_work_px": 6.0,
+     "sigma_work_px": 12.0
+    }
+   ],
+   "weight_sigma_work_px": 6.0,
+   "work_downscale": 2.0
+  },
+  "ransac": {
+   "inlier_thr_slub_px": 15.0,
+   "iters": 20000,
+   "lsq_rounds": 5,
+   "min_model_inliers": 8,
+   "plausible": {
+    "axis_ratio": [
+     0.95,
+     1.1
+    ],
+    "centre_x": [
+     1500.0,
+     2300.0
+    ],
+    "centre_y": [
+     3400.0,
+     4300.0
+    ],
+    "rot_deg": 4.0,
+    "scale": [
+     2.0,
+     2.5
+    ],
+    "shear_deg": 3.0
+   },
+   "prior": {
+    "cx": 1903.0,
+    "cy": 3821.0,
+    "sx": 2.239,
+    "sy": 2.278
+   }
+  },
+  "sift": {
+   "contrast_threshold": 0.01,
+   "nfeatures": 8000,
+   "photo_downscale": 2.5,
+   "plate_downscale": 1.0,
+   "ratio": 0.8
+  },
+  "status": {
+   "ok_inliers": 50,
+   "ok_overlap_ratio": 3.0,
+   "ok_rms_slub_px": 15.0,
+   "weak_inliers": 20,
+   "weak_rms_slub_px": 30.0
+  }
+ },
+ "plate_path": "/tmp/claude-0/s/781055622031/scratchpad/shared/fors_raw/fors_F36.jpg",
+ "plate_sha256": "efe0b82613af64d8983dff70d41b9119c2658d40d8e71c9a50622a5ac58db852",
+ "plate_size": [
+  1552,
+  3332
+ ],
+ "putative_matches": 659,
+ "ransac": {
+  "plausible_samples": 4129,
+  "putative": 659,
+  "ransac_inliers": 273
+ },
+ "registered_path": "/tmp/claude-0/s/781055622031/scratchpad/shared/fors_registered/fors_F36_slub.jpg",
+ "registered_sha256": "ccdaf28ee988619fad70fce397c28092da6ff066b469cc1a7d635835942ea10a",
+ "rms_residual_slub_px": 3.7068087393356945,
+ "schema": "fors_reg_v1",
+ "seconds_geometry": 16.2,
+ "seconds_score": 10.0,
+ "slub_path": "/tmp/claude-0/s/781055622031/scratchpad/src/slub/slub_00000039.jpg",
+ "slub_sha256": "b3b98408524848297d3a30abce7ff0eabd89f92511a9a3962161064f2a3aa333",
+ "status": "OK",
+ "status_notes": [
+  "mesh candidate rejected by the held-out SIFT residual check"
+ ],
+ "tool": "register_facsimile.py v1"
+}

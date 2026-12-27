@@ -1,0 +1,57 @@
+SCENARIO A agent calls 45 probes 0 stopped false ""
+S1 halted="" c1[1,2]:1a c2[3,4]:1a c3[5,6]:1a c4[7,8]:1a c5[9,10]:1a c6[11,12]:1a
+S2 halted="" c1[13,14]:1a c2[15,16]:1a c3[17,18]:1a c4[19,20]:1a c5[21,22]:1a c6[23]:1a
+S3 halted="" c1[24]:1a c2[25,26]:1a c3[27,28]:1a c4[29,30,31]:1a c5[32,33]:1a c6[34,35]:1a
+S4 halted="" c1[36,37]:1a c2[38,39]:1a c3[40,41]:1a c4[42,43]:1a c5[44,45]:1a c6[46,47]:1a c7[48]:1a
+S5V halted="" c1[49]:1a c2[50]:1a c3[51]:1a c4[52]:1a c5[53]:1a
+S5E halted="" c1[54,55]:1a c2[56,57]:1a c3[58,59]:1a c4[60,61]:1a c5[62,63]:1a
+S6A halted="" c1[64,65]:1a c2[66,67]:1a c3[68,69]:1a c4[70,71]:1a c5[72,73]:1a
+S6B halted="" c1[74]:1a c2[75]:1a c3[76]:1a c4[77]:1a c5[78]:1a
+
+SCENARIO B agent calls 46 probes 0 stopped false ""
+S1 halted="" c1[1,2]:2a c2[3,4]:1a c3[5,6]:1a c4[7,8]:1a c5[9,10]:1a c6[11,12]:1a
+S2 halted="" c1[13,14]:1a c2[15,16]:1a c3[17,18]:1a c4[19,20]:1a c5[21,22]:1a c6[23]:1a
+S3 halted="" c1[24]:1a c2[25,26]:1a c3[27,28]:1a c4[29,30,31]:1a c5[32,33]:1a c6[34,35]:1a
+S4 halted="" c1[36,37]:1a c2[38,39]:1a c3[40,41]:1a c4[42,43]:1a c5[44,45]:1a c6[46,47]:1a c7[48]:1a
+S5V halted="" c1[49]:1a c2[50]:1a c3[51]:1a c4[52]:1a c5[53]:1a
+S5E halted="" c1[54,55]:1a c2[56,57]:1a c3[58,59]:1a c4[60,61]:1a c5[62,63]:1a
+S6A halted="" c1[64,65]:1a c2[66,67]:1a c3[68,69]:1a c4[70,71]:1a c5[72,73]:1a
+S6B halted="" c1[74]:1a c2[75]:1a c3[76]:1a c4[77]:1a c5[78]:1a
+--- S1 c1 calls: S1 c1 pdf 1,2 | S1 c1 pdf 2 (attempt 2)
+
+SCENARIO C agent calls 46 probes 1 stopped false ""
+S1 halted="" c1[1,2]:1a c2[3,4]:1a c3[5,6]:1a c4[7,8]:1a c5[9,10]:1a c6[11,12]:1a
+S2 halted="" c1[13,14]:1a c2[15,16]:1a c3[17,18]:1a c4[19,20]:1a c5[21,22]:1a c6[23]:1a
+S3 halted="" c1[24]:1a c2[25,26]:2a c3[27,28]:1a c4[29,30,31]:1a c5[32,33]:1a c6[34,35]:1a
+S4 halted="" c1[36,37]:1a c2[38,39]:1a c3[40,41]:1a c4[42,43]:1a c5[44,45]:1a c6[46,47]:1a c7[48]:1a
+S5V halted="" c1[49]:1a c2[50]:1a c3[51]:1a c4[52]:1a c5[53]:1a
+S5E halted="" c1[54,55]:1a c2[56,57]:1a c3[58,59]:1a c4[60,61]:1a c5[62,63]:1a
+S6A halted="" c1[64,65]:1a c2[66,67]:1a c3[68,69]:1a c4[70,71]:1a c5[72,73]:1a
+S6B halted="" c1[74]:1a c2[75]:1a c3[76]:1a c4[77]:1a c5[78]:1a
+
+SCENARIO D agent calls 17 probes 1 stopped true "S1 c3: the platform refused a trivial agent after a failed chunk agent (usage limit or outage)"
+S1 halted="" c1[1,2]:1a c2[3,4]:1a c3[5,6]:1a UNFIN 5,6
+S2 halted="" c1[13,14]:1a c2[15,16]:1a UNFIN 15,16
+S3 halted="" c1[24]:1a c2[25,26]:1a UNFIN 25,26
+S4 halted="" c1[36,37]:1a c2[38,39]:1a UNFIN 38,39
+S5V halted="" c1[49]:1a c2[50]:1a UNFIN 50
+S5E halted="" c1[54,55]:1a c2[56,57]:1a UNFIN 56,57
+S6A halted="" c1[64,65]:1a c2[66,67]:1a UNFIN 66,67
+S6B halted="" c1[74]:1a c2[75]:1a UNFIN 75
+
+SCENARIO E agent calls 41 probes 0 stopped false ""
+S1 halted="" c1[1,2]:1a c2[3,4]:1a c3[5,6]:1a c4[7,8]:1a c5[9,10]:1a c6[11,12]:1a
+S2 halted="" c1[13,14]:1a c2[15,16]:1a c3[17,18]:1a c4[19,20]:1a c5[21,22]:1a c6[23]:1a
+S3 halted="" c1[24]:1a c2[25,26]:1a c3[27,28]:1a c4[29,30,31]:1a c5[32,33]:1a c6[34,35]:1a
+S4 halted="" c1[36,37]:1a c2[38,39]:1a c3[40,41]:1a c4[42,43]:1a c5[44,45]:1a c6[46,47]:1a c7[48]:1a
+S5V halted="" c1[49]:1a c2[50]:1a c3[51]:1a c4[52]:1a c5[53]:1a
+S5E halted="" c1[54,55]:1a c2[56,57]:1a c3[58,59]:1a c4[60,61]:1a c5[62,63]:1a
+S6A halted="" c1[64,65]:1a c2[66,67]:1a c3[68,69]:1a c4[70,71]:1a c5[72,73]:1a
+S6B halted="contract gate blocked in S6B c1" c1[74]:1a UNFIN 74
+
+SCENARIO F agent calls 2 probes 0 stopped false ""
+S5V halted="" c2[50]:1a c3[51]:1a
+--- RESUME present in c2: true | audit text c2: true
+--- c3 audit instructions present: true | RESUME in c3: false
+--- calls S5V c2 pdf 50 | S5V c3 pdf 51
+

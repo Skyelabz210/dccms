@@ -1,0 +1,42 @@
+{
+ "r1c1": {
+  "value": 7,
+  "bars": 1,
+  "dots": 2
+ },
+ "r1c2": {
+  "value": 12,
+  "bars": 2,
+  "dots": 2
+ },
+ "r1c3": {
+  "value": 3,
+  "bars": 0,
+  "dots": 3
+ },
+ "r1c4": {
+  "value": 18,
+  "bars": 3,
+  "dots": 3
+ },
+ "r2c1": {
+  "value": 9,
+  "bars": 1,
+  "dots": 4
+ },
+ "r2c2": {
+  "value": 14,
+  "bars": 2,
+  "dots": 4
+ },
+ "r2c3": {
+  "value": 1,
+  "bars": 0,
+  "dots": 1
+ },
+ "r2c4": {
+  "value": 16,
+  "bars": 3,
+  "dots": 1
+ }
+}
