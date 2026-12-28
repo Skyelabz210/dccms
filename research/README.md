@@ -28,6 +28,11 @@ research/
     *.csv                            per-leaf, per-numeral and per-page tables
     scripts/ checks/ data/           exact-integer and exact-fraction code, 20 checks, JSON results
     sources/                         CIE tables, eclipse and pigment sources, each with its URL
+  dresden_cram_visual_decode/        page-by-page visual decode on the CRAM contract, 27 Dec 2026 (UNFINISHED: the decode itself is not run)
+    README.md                        status, exact results, what is not done, how to resume
+    PROTOCOL.md, briefs/             the reading procedure for the section agents; lane briefs and chunk plan
+    tools/, tests/, workflow/        crop, registration, page log, integer CRAM kit, lane state; 159 tests; the relay launcher (not launched)
+    analysis/, provenance/           ledger reproduction, F4 rerun, edge-loss table, plate registration, mutation battery; hashes and fetch scripts (no images)
   universal_transport_2026_11_13/    cross-repository synthesis, 13 Nov 2026
     README.md                        session synthesis and navigation
     CLAIM_LEDGER.md                  claim, evidence and status map

@@ -1,0 +1,132 @@
+done k_mult           KILLED
+done k_r              KILLED
+done k_s              KILLED
+done disp_130         KILLED
+done disp_noreduce    SURVIVED
+done disp_neg         KILLED
+done verdict_order    KILLED
+done slip_20          SURVIVED
+done slip_18          KILLED
+done step_coef        KILLED
+done step_sign        KILLED
+done syn_swap         KILLED
+done syn_neg          KILLED
+done name_sign        KILLED
+done name_coef        KILLED
+done name_range       KILLED
+done pair_coef0       KILLED
+done binom_start      KILLED
+done binom_reduce     KILLED
+done shuf_ge          KILLED
+done shuf_inplace     KILLED
+done shuf_tail        KILLED
+done shuf_null        KILLED
+done shuf_seed        KILLED
+done num_4bars        KILLED
+done num_blank        KILLED
+done num_5dots        KILLED
+done pv_360           KILLED
+done pv_18            KILLED
+done pv_order         KILLED
+done pv_digit20       KILLED
+done pd_lt            KILLED
+done gate_nocache     KILLED
+done gate_nocheck     KILLED
+done gate_t03f0       KILLED
+done gate_t03f_eq     KILLED
+done gate_o8          KILLED
+done ready_nogate     KILLED
+done kread_noconfirm  KILLED
+done venus_haab       KILLED
+done venus_order      KILLED
+done venus_place      KILLED
+done venus_base       KILLED
+done rank_cost        KILLED
+done rank_order       KILLED
+done rank_prune       KILLED(timeout 150s)
+done rank_dedupe      SURVIVED
+done rank_changes     KILLED
+done sug_sign         KILLED
+done sug_coef         KILLED
+done sug_step0        KILLED
+done rep_counts       KILLED
+done cfg_extra        KILLED
+done repo_default     KILLED
+done load_nocache     KILLED
+done load_name        KILLED
+done sign_case        KILLED
+done lint_float       KILLED
+done lint_div         KILLED
+done lint_math        KILLED
+done lint_fermat      KILLED
+done lint_word        KILLED
+done lint_float_call  KILLED
+done lint_import      KILLED
+k_mult           KILLED               TestPositions.test_k1_read_is_one_subtraction_and_one_multiplication | TestKRead.test_k_read_260_agrees_with_the_contract_on_20_sampled_pairs | TestPositions.test_known_positions_by_hand
+k_r              KILLED               TestPositions.test_k1_read_is_one_subtraction_and_one_multiplication | TestKRead.test_k_read_260_agrees_with_the_contract_on_20_sampled_pairs | TestPositions.test_known_positions_by_hand
+k_s              KILLED               TestPositions.test_k1_read_is_one_subtraction_and_one_multiplication | TestKRead.test_k_read_260_agrees_with_the_contract_on_20_sampled_pairs | TestPositions.test_known_positions_by_hand
+disp_130         KILLED               TestDisplacement.test_exhaustive_over_all_260_syndromes | TestMutationSensitivity.test_half_turn_of_130_shows_on_the_sign_lane_only | TestDisplacement.test_nearest_zero_and_the_half_turn
+disp_noreduce    SURVIVED             
+disp_neg         KILLED               TestChainReport.test_a_numeral_slip_in_a_written_step_flags_one_link | TestMutationSensitivity.test_coefficient_misread_by_k_gives_0_k | TestMutationSensitivity.test_half_turn_of_130_shows_on_the_sign_lane_only
+verdict_order    KILLED               TestMutationSensitivity.test_consistent_link_and_verdict_order | TestMutationSensitivity.test_sign_glyph_misread_by_k_gives_k_0 | TestMutationSensitivity.test_written_step_off_by_delta_for_every_delta_in_minus_129_to_129
+slip_20          SURVIVED             
+slip_18          KILLED               TestMutationSensitivity.test_written_step_off_by_delta_for_every_delta_in_minus_129_to_129
+step_coef        KILLED               TestShuffleControl.test_a_chain_with_a_slip_has_a_lower_observed_count | TestDetectionPower.test_a_slip_of_exactly_260_is_invisible_to_both_lanes | TestStepping.test_apply_step_against_the_number_line_oracle
+step_sign        KILLED               TestShuffleControl.test_a_chain_with_a_slip_has_a_lower_observed_count | TestDetectionPower.test_a_slip_of_exactly_260_is_invisible_to_both_lanes | TestStepping.test_apply_step_against_the_number_line_oracle
+syn_swap         KILLED               TestChainReport.test_a_misread_coefficient_in_the_middle_flags_the_two_links_around_it | TestChainReport.test_a_numeral_slip_in_a_written_step_flags_one_link | TestDetectionPower.test_a_slip_of_exactly_260_is_invisible_to_both_lanes
+syn_neg          KILLED               TestChainReport.test_a_misread_coefficient_in_the_middle_flags_the_two_links_around_it | TestChainReport.test_a_numeral_slip_in_a_written_step_flags_one_link | TestMutationSensitivity.test_coefficient_misread_by_k_gives_0_k
+name_sign        KILLED               TestPositions.test_conventions_of_the_earlier_harness | TestConventions.test_day_zero_is_4_ahau | TestKRead.test_k_read_260_agrees_with_the_contract_on_20_sampled_pairs
+name_coef        KILLED               TestStepping.test_apply_step_against_the_number_line_oracle | TestPositions.test_conventions_of_the_earlier_harness | TestConventions.test_day_zero_is_4_ahau
+name_range       KILLED               TestPositions.test_bad_inputs_raise_value_error
+pair_coef0       KILLED               TestRankCompletions.test_bad_arguments_raise | TestPositions.test_bad_inputs_raise_value_error | TestStepping.test_bad_states_raise
+binom_start      KILLED               TestBinomTailExact.test_against_brute_force_sums | TestShuffleControl.test_consistent_chain_of_12_links_with_distinct_steps | TestShuffleControl.test_identity_is_found_when_it_is_likely
+binom_reduce     KILLED               TestBinomTailExact.test_against_brute_force_sums | TestBinomTailExact.test_known_values | TestBinomTailExact.test_result_is_a_reduced_fraction_of_integers
+shuf_ge          KILLED               TestShuffleControl.test_identity_is_found_when_it_is_likely
+shuf_inplace     KILLED               TestShuffleControl.test_consistent_chain_of_12_links_with_distinct_steps | TestShuffleControl.test_identity_is_found_when_it_is_likely
+shuf_tail        KILLED               TestShuffleControl.test_a_chain_with_a_slip_has_a_lower_observed_count | TestShuffleControl.test_consistent_chain_of_12_links_with_distinct_steps | TestShuffleControl.test_identity_is_found_when_it_is_likely
+shuf_null        KILLED               TestShuffleControl.test_consistent_chain_of_12_links_with_distinct_steps
+shuf_seed        KILLED               TestShuffleControl.test_consistent_chain_of_12_links_with_distinct_steps | TestShuffleControl.test_fixed_seed_is_deterministic_and_seed_matters | TestShuffleControl.test_identity_is_found_when_it_is_likely
+num_4bars        KILLED               TestNumeralsAndPlaces.test_four_bars_and_five_dots_raise
+num_blank        KILLED               TestNumeralsAndPlaces.test_blank_without_the_shell_raises
+num_5dots        KILLED               TestNumeralsAndPlaces.test_four_bars_and_five_dots_raise
+pv_360           KILLED               TestNumeralsAndPlaces.test_instruction_example_1_9_4_is_544_not_584 | TestNumeralsAndPlaces.test_place_digits_examples | TestNumeralsAndPlaces.test_place_value_examples
+pv_18            KILLED               TestNumeralsAndPlaces.test_place_digits_examples | TestNumeralsAndPlaces.test_place_digits_of_place_value_is_the_identity_on_5000_digit_lists | TestNumeralsAndPlaces.test_place_value_examples
+pv_order         KILLED               TestNumeralsAndPlaces.test_instruction_example_1_9_4_is_544_not_584 | TestNumeralsAndPlaces.test_place_digits_of_place_value_is_the_identity_on_5000_digit_lists | TestNumeralsAndPlaces.test_place_value_examples
+pv_digit20       KILLED               TestNumeralsAndPlaces.test_place_value_refuses_bad_digits
+pd_lt            KILLED               TestNumeralsAndPlaces.test_place_digits_examples | TestNumeralsAndPlaces.test_place_value_of_place_digits_is_the_identity_on_5000_integers
+gate_nocache     KILLED               TestGate.test_run_gate_is_cached_per_process_and_returns_copies
+gate_nocheck     KILLED               TestGate.test_a_report_that_does_not_show_every_control_passing_raises
+gate_t03f0       KILLED               TestGate.test_a_report_that_does_not_show_every_control_passing_raises
+gate_t03f_eq     KILLED               TestGate.test_a_report_that_does_not_show_every_control_passing_raises
+gate_o8          KILLED               TestGate.test_a_report_that_does_not_show_every_control_passing_raises
+ready_nogate     KILLED               TestGate.test_instruments_do_not_read_until_the_controls_pass
+kread_noconfirm  KILLED               TestKRead.test_k_read_260_raises_when_the_contract_disagrees
+venus_haab       KILLED               TestRegressionOracle.test_row_shape | TestRegressionOracle.test_rows_against_an_independent_number_line_oracle | TestRegressionOracle.test_rows_equal_the_prior_session_table_line_for_line
+venus_order      KILLED               TestRegressionOracle.test_row_shape | TestRegressionOracle.test_rows_equal_the_prior_session_table_line_for_line | TestRegressionOracle.test_written_numerals_steps_and_totals
+venus_place      KILLED               TestRegressionOracle.test_row_shape | TestRegressionOracle.test_rows_against_an_independent_number_line_oracle | TestRegressionOracle.test_rows_equal_the_prior_session_table_line_for_line
+venus_base       KILLED               TestRegressionOracle.test_row_shape | TestRegressionOracle.test_rows_against_an_independent_number_line_oracle | TestRegressionOracle.test_rows_equal_the_prior_session_table_line_for_line
+rank_cost        KILLED               TestRankCompletions.test_a_misread_sign_glyph_is_proposed_back | TestRankCompletions.test_duplicates_are_listed_once_and_inputs_are_never_changed | TestRankCompletions.test_matches_brute_force_on_random_instances
+rank_order       KILLED               TestRankCompletions.test_limit_zero_and_single_state
+rank_prune       KILLED(timeout 150s) 
+rank_dedupe      SURVIVED             
+rank_changes     KILLED               TestRankCompletions.test_a_misread_sign_glyph_is_proposed_back | TestRankCompletions.test_every_result_is_a_consistent_chain_that_states_what_it_changed | TestRankCompletions.test_limit_zero_and_single_state
+sug_sign         KILLED               TestMutationSensitivity.test_sign_glyph_misread_by_k_gives_k_0 | TestMutationSensitivity.test_written_step_off_by_delta_for_every_delta_in_minus_129_to_129
+sug_coef         KILLED               TestChainReport.test_a_misread_coefficient_in_the_middle_flags_the_two_links_around_it | TestMutationSensitivity.test_coefficient_misread_by_k_gives_0_k | TestMutationSensitivity.test_written_step_off_by_delta_for_every_delta_in_minus_129_to_129
+sug_step0        KILLED               TestMutationSensitivity.test_written_step_off_by_delta_for_every_delta_in_minus_129_to_129
+rep_counts       KILLED               TestChainReport.test_counts_always_list_every_verdict_and_add_up | TestChainReport.test_prior_session_chain_is_all_consistent
+cfg_extra        KILLED               TestDresdenConfig.test_declared_configuration | TestConventions.test_declared_dresden_configuration | TestKRead.test_setup_report_matches_the_prior_session_setup_lines
+repo_default     KILLED               TestContractLoading.test_default_path_and_overrides
+load_nocache     KILLED               TestGate.test_a_report_that_does_not_show_every_control_passing_raises | TestKRead.test_k_read_260_raises_when_the_contract_disagrees | TestContractLoading.test_module_is_the_contract_run_verbatim
+load_name        KILLED               TestContractLoading.test_module_is_the_contract_run_verbatim
+sign_case        KILLED               TestConventions.test_sign_helpers
+lint_float       KILLED               TestLint.test_kit_code_has_none_of_the_forbidden_constructs
+lint_div         KILLED               TestLint.test_kit_code_has_none_of_the_forbidden_constructs
+lint_math        KILLED               TestLint.test_kit_code_has_none_of_the_forbidden_constructs
+lint_fermat      KILLED               TestLint.test_kit_code_has_none_of_the_forbidden_constructs
+lint_word        KILLED               TestLint.test_kit_code_has_none_of_the_forbidden_constructs
+lint_float_call  KILLED               TestLint.test_kit_code_has_none_of_the_forbidden_constructs
+lint_import      KILLED               TestLint.test_kit_code_has_none_of_the_forbidden_constructs
+mutants: 64, killed: 61, not killed: 3
+NOT KILLED: disp_noreduce - displacement does not reduce r SURVIVED
+NOT KILLED: slip_20 - single slip bound 20 SURVIVED
+NOT KILLED: rank_dedupe - no dedupe of states SURVIVED

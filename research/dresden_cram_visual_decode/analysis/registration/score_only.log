@@ -1,0 +1,158 @@
+photograph ink caches ready (56 s)
+F1  pdf1  WEAK          inl   217 rms  3.53 iou 0.069 (before 0.020 ctrl 0.028 ratio 2.42) ctrl_inl 0 sift_ransac_affine [6s]
+F3  pdf3  OK            inl   158 rms  4.08 iou 0.104 (before 0.031 ctrl 0.024 ratio 4.29) ctrl_inl 0 sift_ransac_affine [6s]
+F2  pdf2  OK            inl   420 rms  4.56 iou 0.169 (before 0.057 ctrl 0.015 ratio 11.47) ctrl_inl 0 sift_ransac_affine [7s]
+F4  pdf4  WEAK          inl   167 rms  2.87 iou 0.182 (before 0.120 ctrl 0.088 ratio 2.07) ctrl_inl 1 sift_ransac_affine+dis_mesh [11s]
+F5  pdf5  OK            inl  1610 rms  2.39 iou 0.365 (before 0.122 ctrl 0.078 ratio 4.66) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F6  pdf6  OK            inl  1456 rms  3.03 iou 0.350 (before 0.126 ctrl 0.069 ratio 5.10) ctrl_inl 1 sift_ransac_affine+dis_mesh [13s]
+F8  pdf8  OK            inl  1514 rms  2.42 iou 0.423 (before 0.093 ctrl 0.060 ratio 7.02) ctrl_inl 0 sift_ransac_affine+dis_mesh [10s]
+F7  pdf7  OK            inl  1777 rms  2.38 iou 0.432 (before 0.084 ctrl 0.065 ratio 6.63) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F9  pdf9  OK            inl  1655 rms  3.15 iou 0.355 (before 0.078 ctrl 0.060 ratio 5.89) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F11 pdf11 OK            inl  1530 rms  2.46 iou 0.374 (before 0.094 ctrl 0.068 ratio 5.51) ctrl_inl 0 sift_ransac_affine+dis_mesh [9s]
+F10 pdf10 OK            inl   807 rms  4.25 iou 0.313 (before 0.066 ctrl 0.064 ratio 4.91) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F12 pdf12 OK            inl  1218 rms  2.69 iou 0.316 (before 0.078 ctrl 0.067 ratio 4.70) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F13 pdf13 OK            inl   887 rms  3.06 iou 0.314 (before 0.091 ctrl 0.080 ratio 3.94) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F14 pdf14 OK            inl  1097 rms  3.07 iou 0.302 (before 0.093 ctrl 0.070 ratio 4.33) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F15 pdf15 OK            inl  1075 rms  3.18 iou 0.405 (before 0.058 ctrl 0.057 ratio 7.07) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F17 pdf17 OK            inl  1405 rms  2.75 iou 0.463 (before 0.063 ctrl 0.051 ratio 9.03) ctrl_inl 0 sift_ransac_affine+dis_mesh [9s]
+F16 pdf16 OK            inl  1025 rms  3.49 iou 0.441 (before 0.115 ctrl 0.069 ratio 6.39) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F18 pdf18 OK            inl  1268 rms  3.70 iou 0.261 (before 0.096 ctrl 0.072 ratio 3.61) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F19 pdf19 OK            inl  1134 rms  3.07 iou 0.283 (before 0.089 ctrl 0.062 ratio 4.54) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F20 pdf20 OK            inl  1054 rms  2.83 iou 0.332 (before 0.106 ctrl 0.065 ratio 5.07) ctrl_inl 0 sift_ransac_affine+dis_mesh [14s]
+F21 pdf21 OK            inl  1551 rms  2.43 iou 0.386 (before 0.078 ctrl 0.059 ratio 6.52) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F22 pdf22 OK            inl  2084 rms  2.19 iou 0.467 (before 0.084 ctrl 0.063 ratio 7.45) ctrl_inl 0 sift_ransac_affine+dis_mesh [14s]
+F23 pdf23 OK            inl   923 rms  2.66 iou 0.281 (before 0.082 ctrl 0.050 ratio 5.57) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F24 pdf24 WEAK          inl   365 rms  4.49 iou 0.191 (before 0.077 ctrl 0.070 ratio 2.74) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F26 pdf26 OK            inl  2017 rms  2.36 iou 0.436 (before 0.086 ctrl 0.083 ratio 5.25) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F25 pdf25 OK            inl  1632 rms  2.55 iou 0.360 (before 0.094 ctrl 0.095 ratio 3.77) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F27 pdf27 OK            inl  2079 rms  2.40 iou 0.469 (before 0.091 ctrl 0.066 ratio 7.10) ctrl_inl 0 sift_ransac_affine+dis_mesh [10s]
+F28 pdf28 OK            inl   544 rms  3.20 iou 0.231 (before 0.056 ctrl 0.049 ratio 4.74) ctrl_inl 0 sift_ransac_affine+dis_mesh [10s]
+F29 pdf32 OK            inl   685 rms  2.94 iou 0.262 (before 0.068 ctrl 0.062 ratio 4.20) ctrl_inl 0 sift_ransac_affine+dis_mesh [10s]
+F30 pdf33 OK            inl  1063 rms  2.80 iou 0.327 (before 0.081 ctrl 0.065 ratio 5.05) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F32 pdf35 OK            inl  1853 rms  2.37 iou 0.421 (before 0.072 ctrl 0.069 ratio 6.06) ctrl_inl 0 sift_ransac_affine+dis_mesh [10s]
+F31 pdf34 OK            inl  1847 rms  2.74 iou 0.396 (before 0.077 ctrl 0.066 ratio 6.00) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F33 pdf36 OK            inl  1231 rms  2.73 iou 0.304 (before 0.079 ctrl 0.061 ratio 4.99) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F35 pdf38 OK            inl  1521 rms  2.79 iou 0.317 (before 0.093 ctrl 0.056 ratio 5.65) ctrl_inl 0 sift_ransac_affine+dis_mesh [10s]
+F34 pdf37 WEAK          inl   438 rms  2.86 iou 0.151 (before 0.102 ctrl 0.071 ratio 2.12) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F36 pdf39 OK            inl   277 rms  3.71 iou 0.152 (before 0.077 ctrl 0.049 ratio 3.13) ctrl_inl 0 sift_ransac_affine [10s]
+F37 pdf40 WEAK          inl   493 rms  2.38 iou 0.129 (before 0.074 ctrl 0.065 ratio 1.98) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F38 pdf41 OK            inl  1860 rms  2.38 iou 0.395 (before 0.085 ctrl 0.065 ratio 6.08) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F39 pdf42 OK            inl  1314 rms  2.62 iou 0.355 (before 0.085 ctrl 0.062 ratio 5.68) ctrl_inl 0 sift_ransac_affine+dis_mesh [14s]
+F40 pdf43 OK            inl  1444 rms  2.74 iou 0.399 (before 0.064 ctrl 0.074 ratio 5.40) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F41 pdf44 OK            inl  1686 rms  2.77 iou 0.381 (before 0.092 ctrl 0.067 ratio 5.69) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F42 pdf45 OK            inl  1520 rms  2.72 iou 0.375 (before 0.097 ctrl 0.070 ratio 5.37) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F44 pdf47 OK            inl  1752 rms  2.73 iou 0.367 (before 0.090 ctrl 0.068 ratio 5.37) ctrl_inl 0 sift_ransac_affine+dis_mesh [10s]
+F43 pdf46 OK            inl  2134 rms  2.30 iou 0.441 (before 0.110 ctrl 0.068 ratio 6.50) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F45 pdf48 OK            inl  1527 rms  2.98 iou 0.266 (before 0.064 ctrl 0.058 ratio 4.60) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F47 pdf50 WEAK          inl  1000 rms  2.85 iou 0.278 (before 0.126 ctrl 0.125 ratio 2.22) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F46 pdf49 WEAK          inl   379 rms  2.91 iou 0.206 (before 0.091 ctrl 0.125 ratio 1.64) ctrl_inl 0 sift_ransac_affine+dis_mesh [14s]
+F48 pdf51 WEAK          inl  1081 rms  3.38 iou 0.296 (before 0.122 ctrl 0.132 ratio 2.24) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F49 pdf52 WEAK          inl   936 rms  3.76 iou 0.294 (before 0.141 ctrl 0.137 ratio 2.15) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F50 pdf53 OK            inl  1197 rms  3.03 iou 0.323 (before 0.130 ctrl 0.099 ratio 3.27) ctrl_inl 0 sift_ransac_affine+dis_mesh [14s]
+F51 pdf54 OK            inl  1231 rms  3.37 iou 0.339 (before 0.097 ctrl 0.091 ratio 3.73) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F52 pdf55 OK            inl  1690 rms  3.21 iou 0.356 (before 0.100 ctrl 0.084 ratio 4.26) ctrl_inl 1 sift_ransac_affine+dis_mesh [12s]
+F53 pdf56 OK            inl  2266 rms  2.51 iou 0.374 (before 0.105 ctrl 0.080 ratio 4.69) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F54 pdf57 OK            inl  2101 rms  2.67 iou 0.341 (before 0.081 ctrl 0.077 ratio 4.45) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F55 pdf58 OK            inl  1726 rms  2.86 iou 0.324 (before 0.081 ctrl 0.072 ratio 4.49) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F56 pdf59 OK            inl  2725 rms  2.30 iou 0.421 (before 0.094 ctrl 0.069 ratio 6.06) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F57 pdf60 OK            inl  1985 rms  2.73 iou 0.470 (before 0.136 ctrl 0.118 ratio 3.99) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F59 pdf62 OK            inl  1098 rms  3.74 iou 0.366 (before 0.099 ctrl 0.082 ratio 4.47) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F58 pdf61 OK            inl  1884 rms  2.80 iou 0.376 (before 0.130 ctrl 0.094 ratio 3.99) ctrl_inl 0 sift_ransac_affine+dis_mesh [14s]
+F60 pdf63 OK            inl  1357 rms  2.99 iou 0.329 (before 0.118 ctrl 0.080 ratio 4.13) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F61 pdf65 OK            inl   688 rms  3.40 iou 0.260 (before 0.087 ctrl 0.061 ratio 4.30) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F63 pdf67 OK            inl   661 rms  4.18 iou 0.280 (before 0.062 ctrl 0.053 ratio 5.29) ctrl_inl 0 sift_ransac_affine+dis_mesh [10s]
+F62 pdf66 OK            inl   946 rms  2.57 iou 0.295 (before 0.061 ctrl 0.057 ratio 5.22) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F64 pdf68 OK            inl   893 rms  3.39 iou 0.331 (before 0.067 ctrl 0.058 ratio 5.67) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F65 pdf69 OK            inl  2340 rms  2.31 iou 0.402 (before 0.072 ctrl 0.063 ratio 6.33) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F66 pdf70 OK            inl  2224 rms  2.02 iou 0.415 (before 0.073 ctrl 0.067 ratio 6.20) ctrl_inl 0 sift_ransac_affine+dis_mesh [12s]
+F68 pdf72 OK            inl  2073 rms  2.20 iou 0.434 (before 0.104 ctrl 0.088 ratio 4.91) ctrl_inl 0 sift_ransac_affine+dis_mesh [10s]
+F67 pdf71 OK            inl  1566 rms  2.50 iou 0.360 (before 0.080 ctrl 0.065 ratio 5.56) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F69 pdf73 OK            inl  1762 rms  2.67 iou 0.387 (before 0.119 ctrl 0.081 ratio 4.80) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F70 pdf74 OK            inl  2239 rms  2.84 iou 0.389 (before 0.067 ctrl 0.059 ratio 6.60) ctrl_inl 0 sift_ransac_affine+dis_mesh [11s]
+F71 pdf75 OK            inl   494 rms  3.49 iou 0.220 (before 0.110 ctrl 0.071 ratio 3.09) ctrl_inl 1 sift_ransac_affine+dis_mesh [10s]
+F72 pdf76 WEAK          inl   268 rms  3.76 iou 0.167 (before 0.091 ctrl 0.079 ratio 2.11) ctrl_inl 0 sift_ransac_affine [10s]
+F73 pdf77 OK            inl  2261 rms  2.53 iou 0.396 (before 0.091 ctrl 0.075 ratio 5.28) ctrl_inl 0 sift_ransac_affine+dis_mesh [13s]
+F74 pdf78 WEAK          inl   806 rms  4.07 iou 0.266 (before 0.161 ctrl 0.098 ratio 2.71) ctrl_inl 0 sift_ransac_affine+dis_mesh [15s]
+{
+ "affine_only_rms": {
+  "max": 8.982210577110317,
+  "median": 5.115439366199073,
+  "min": 2.875974215369497,
+  "p10": 3.723913644065294,
+  "p90": 7.04055177623114
+ },
+ "control_inliers": {
+  "max": 1.0,
+  "median": 0.0,
+  "min": 0.0,
+  "p10": 0.0,
+  "p90": 0.0
+ },
+ "control_pages": 74,
+ "control_reaches_OK_feature_gate": 0,
+ "fill_iou_after": {
+  "max": 0.8265226186940398,
+  "median": 0.6133718673658284,
+  "min": 0.11293612868416018,
+  "p10": 0.3321252685707395,
+  "p90": 0.758735554494792
+ },
+ "fill_iou_control": {
+  "max": 0.2573561712607563,
+  "median": 0.15086580360246687,
+  "min": 0.022207986518466206,
+  "p10": 0.11571425854085342,
+  "p90": 0.21354486178198223
+ },
+ "iou_after": {
+  "max": 0.469629707256319,
+  "median": 0.339700972720943,
+  "min": 0.06855380241801141,
+  "p10": 0.18459719276257544,
+  "p90": 0.4331859891342875
+ },
+ "iou_before": {
+  "max": 0.16068256478513787,
+  "median": 0.08950466073431892,
+  "min": 0.019753632343651295,
+  "p10": 0.06330499739155303,
+  "p90": 0.12224946894084858
+ },
+ "iou_control": {
+  "max": 0.13704828631697052,
+  "median": 0.06779440916097539,
+  "min": 0.014757298780299286,
+  "p10": 0.05380303653260719,
+  "p90": 0.0951135123061734
+ },
+ "mesh_pages": 69,
+ "ok_fraction": 0.8513513513513513,
+ "pages": 74,
+ "pages_ratio_ge_3": 63,
+ "ratio_after_over_control": {
+  "max": 11.473034509685915,
+  "median": 4.910211588359887,
+  "min": 1.6418267754811173,
+  "p10": 2.2903614358806945,
+  "p90": 6.5759915723131455
+ },
+ "rms": {
+  "max": 4.563348602157478,
+  "median": 2.8131691227467743,
+  "min": 2.019718793527579,
+  "p10": 2.369313703011042,
+  "p90": 3.7524749363264545
+ },
+ "status_counts": {
+  "OK": 63,
+  "WEAK": 11
+ },
+ "true_inliers": {
+  "max": 2725.0,
+  "median": 1335.5,
+  "min": 158.0,
+  "p10": 425.40000000000003,
+  "p90": 2095.9
+ }
+}
+done in 346 s

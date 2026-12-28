@@ -1,0 +1,794 @@
+[
+ {
+  "pdf": 1,
+  "label": "F1",
+  "edge": "L",
+  "bbox_slub": [
+   320,
+   344,
+   748,
+   7332
+  ],
+  "missing_px_quarter_scale": 26023,
+  "missing_area_per_mille": 18,
+  "notch_per_mille": 89,
+  "displaced_run_per_mille": 140,
+  "paint_near_boundary_per_mille": 15,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   608,
+   392,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p01_edge_mask.png (label 2 = missing, owner L)"
+ },
+ {
+  "pdf": 1,
+  "label": "F1",
+  "edge": "T",
+  "bbox_slub": [
+   340,
+   340,
+   3524,
+   1248
+  ],
+  "missing_px_quarter_scale": 73488,
+  "missing_area_per_mille": 53,
+  "notch_per_mille": 294,
+  "displaced_run_per_mille": 784,
+  "paint_near_boundary_per_mille": 0,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   922,
+   78,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p01_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 1,
+  "label": "F1",
+  "edge": "B",
+  "bbox_slub": [
+   320,
+   7076,
+   3436,
+   7336
+  ],
+  "missing_px_quarter_scale": 9650,
+  "missing_area_per_mille": 7,
+  "notch_per_mille": 62,
+  "displaced_run_per_mille": 111,
+  "paint_near_boundary_per_mille": 0,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   459,
+   541,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p01_edge_mask.png (label 5 = missing, owner B)"
+ },
+ {
+  "pdf": 3,
+  "label": "F3",
+  "edge": "B",
+  "bbox_slub": [
+   252,
+   7208,
+   3468,
+   7412
+  ],
+  "missing_px_quarter_scale": 7442,
+  "missing_area_per_mille": 5,
+  "notch_per_mille": 36,
+  "displaced_run_per_mille": 89,
+  "paint_near_boundary_per_mille": 11,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "unclear",
+  "missing_black_shadow_bright_per_mille": [
+   104,
+   896,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p03_edge_mask.png (label 5 = missing, owner B)"
+ },
+ {
+  "pdf": 7,
+  "label": "F7",
+  "edge": "T",
+  "bbox_slub": [
+   296,
+   120,
+   3516,
+   556
+  ],
+  "missing_px_quarter_scale": 7070,
+  "missing_area_per_mille": 4,
+  "notch_per_mille": 120,
+  "displaced_run_per_mille": 86,
+  "paint_near_boundary_per_mille": 41,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   308,
+   692,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p07_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 9,
+  "label": "F9",
+  "edge": "R",
+  "bbox_slub": [
+   3328,
+   200,
+   3540,
+   7420
+  ],
+  "missing_px_quarter_scale": 18583,
+  "missing_area_per_mille": 12,
+  "notch_per_mille": 62,
+  "displaced_run_per_mille": 97,
+  "paint_near_boundary_per_mille": 106,
+  "strokes_cut_auto": "unclear",
+  "strokes_cut": "yes",
+  "missing_black_shadow_bright_per_mille": [
+   9,
+   991,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p09_edge_mask.png (label 3 = missing, owner R)"
+ },
+ {
+  "pdf": 13,
+  "label": "F13",
+  "edge": "B",
+  "bbox_slub": [
+   300,
+   7292,
+   3436,
+   7476
+  ],
+  "missing_px_quarter_scale": 16495,
+  "missing_area_per_mille": 11,
+  "notch_per_mille": 39,
+  "displaced_run_per_mille": 144,
+  "paint_near_boundary_per_mille": 192,
+  "strokes_cut_auto": "yes",
+  "strokes_cut": "yes",
+  "missing_black_shadow_bright_per_mille": [
+   45,
+   955,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p13_edge_mask.png (label 5 = missing, owner B)"
+ },
+ {
+  "pdf": 16,
+  "label": "F16",
+  "edge": "L",
+  "bbox_slub": [
+   280,
+   172,
+   460,
+   7384
+  ],
+  "missing_px_quarter_scale": 5572,
+  "missing_area_per_mille": 3,
+  "notch_per_mille": 54,
+  "displaced_run_per_mille": 88,
+  "paint_near_boundary_per_mille": 99,
+  "strokes_cut_auto": "unclear",
+  "strokes_cut": "unclear",
+  "missing_black_shadow_bright_per_mille": [
+   6,
+   989,
+   5
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p16_edge_mask.png (label 2 = missing, owner L)"
+ },
+ {
+  "pdf": 18,
+  "label": "F18",
+  "edge": "T",
+  "bbox_slub": [
+   404,
+   160,
+   3588,
+   440
+  ],
+  "missing_px_quarter_scale": 11255,
+  "missing_area_per_mille": 7,
+  "notch_per_mille": 86,
+  "displaced_run_per_mille": 141,
+  "paint_near_boundary_per_mille": 9,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   389,
+   611,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p18_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 20,
+  "label": "F20",
+  "edge": "B",
+  "bbox_slub": [
+   304,
+   7380,
+   3480,
+   7596
+  ],
+  "missing_px_quarter_scale": 9818,
+  "missing_area_per_mille": 6,
+  "notch_per_mille": 29,
+  "displaced_run_per_mille": 204,
+  "paint_near_boundary_per_mille": 34,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   0,
+   767,
+   233
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p20_edge_mask.png (label 5 = missing, owner B)"
+ },
+ {
+  "pdf": 24,
+  "label": "F24",
+  "edge": "T",
+  "bbox_slub": [
+   424,
+   180,
+   3636,
+   464
+  ],
+  "missing_px_quarter_scale": 8343,
+  "missing_area_per_mille": 5,
+  "notch_per_mille": 36,
+  "displaced_run_per_mille": 125,
+  "paint_near_boundary_per_mille": 5,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   52,
+   948,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p24_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 25,
+  "label": "F25",
+  "edge": "T",
+  "bbox_slub": [
+   288,
+   192,
+   3484,
+   396
+  ],
+  "missing_px_quarter_scale": 9112,
+  "missing_area_per_mille": 6,
+  "notch_per_mille": 37,
+  "displaced_run_per_mille": 173,
+  "paint_near_boundary_per_mille": 5,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   58,
+   942,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p25_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 31,
+  "label": "pale-pdf31",
+  "edge": "T",
+  "bbox_slub": [
+   308,
+   136,
+   3532,
+   628
+  ],
+  "missing_px_quarter_scale": 19034,
+  "missing_area_per_mille": 12,
+  "notch_per_mille": 84,
+  "displaced_run_per_mille": 192,
+  "paint_near_boundary_per_mille": 5,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   261,
+   739,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p31_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 34,
+  "label": "F31",
+  "edge": "T",
+  "bbox_slub": [
+   364,
+   200,
+   3592,
+   448
+  ],
+  "missing_px_quarter_scale": 9069,
+  "missing_area_per_mille": 6,
+  "notch_per_mille": 34,
+  "displaced_run_per_mille": 80,
+  "paint_near_boundary_per_mille": 8,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   210,
+   790,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p34_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 46,
+  "label": "F43",
+  "edge": "B",
+  "bbox_slub": [
+   328,
+   7228,
+   3540,
+   7464
+  ],
+  "missing_px_quarter_scale": 8548,
+  "missing_area_per_mille": 5,
+  "notch_per_mille": 32,
+  "displaced_run_per_mille": 102,
+  "paint_near_boundary_per_mille": 62,
+  "strokes_cut_auto": "unclear",
+  "strokes_cut": "unclear",
+  "missing_black_shadow_bright_per_mille": [
+   220,
+   780,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p46_edge_mask.png (label 5 = missing, owner B)"
+ },
+ {
+  "pdf": 47,
+  "label": "F44",
+  "edge": "L",
+  "bbox_slub": [
+   332,
+   192,
+   520,
+   7444
+  ],
+  "missing_px_quarter_scale": 10933,
+  "missing_area_per_mille": 7,
+  "notch_per_mille": 72,
+  "displaced_run_per_mille": 131,
+  "paint_near_boundary_per_mille": 94,
+  "strokes_cut_auto": "unclear",
+  "strokes_cut": "unclear",
+  "missing_black_shadow_bright_per_mille": [
+   71,
+   929,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p47_edge_mask.png (label 2 = missing, owner L)"
+ },
+ {
+  "pdf": 47,
+  "label": "F44",
+  "edge": "T",
+  "bbox_slub": [
+   368,
+   160,
+   3556,
+   552
+  ],
+  "missing_px_quarter_scale": 7118,
+  "missing_area_per_mille": 4,
+  "notch_per_mille": 185,
+  "displaced_run_per_mille": 83,
+  "paint_near_boundary_per_mille": 0,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   225,
+   775,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p47_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 48,
+  "label": "F45",
+  "edge": "R",
+  "bbox_slub": [
+   3156,
+   484,
+   3548,
+   7348
+  ],
+  "missing_px_quarter_scale": 30029,
+  "missing_area_per_mille": 22,
+  "notch_per_mille": 70,
+  "displaced_run_per_mille": 94,
+  "paint_near_boundary_per_mille": 36,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "unclear",
+  "missing_black_shadow_bright_per_mille": [
+   533,
+   465,
+   2
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p48_edge_mask.png (label 3 = missing, owner R)"
+ },
+ {
+  "pdf": 48,
+  "label": "F45",
+  "edge": "T",
+  "bbox_slub": [
+   364,
+   484,
+   3544,
+   1320
+  ],
+  "missing_px_quarter_scale": 60210,
+  "missing_area_per_mille": 44,
+  "notch_per_mille": 184,
+  "displaced_run_per_mille": 646,
+  "paint_near_boundary_per_mille": 30,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "unclear",
+  "missing_black_shadow_bright_per_mille": [
+   916,
+   84,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p48_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 48,
+  "label": "F45",
+  "edge": "B",
+  "bbox_slub": [
+   356,
+   7092,
+   3468,
+   7388
+  ],
+  "missing_px_quarter_scale": 7007,
+  "missing_area_per_mille": 5,
+  "notch_per_mille": 83,
+  "displaced_run_per_mille": 99,
+  "paint_near_boundary_per_mille": 9,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "unclear",
+  "missing_black_shadow_bright_per_mille": [
+   568,
+   432,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p48_edge_mask.png (label 5 = missing, owner B)"
+ },
+ {
+  "pdf": 49,
+  "label": "F46",
+  "edge": "L",
+  "bbox_slub": [
+   260,
+   392,
+   532,
+   7464
+  ],
+  "missing_px_quarter_scale": 8246,
+  "missing_area_per_mille": 5,
+  "notch_per_mille": 64,
+  "displaced_run_per_mille": 82,
+  "paint_near_boundary_per_mille": 14,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   54,
+   946,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p49_edge_mask.png (label 2 = missing, owner L)"
+ },
+ {
+  "pdf": 49,
+  "label": "F46",
+  "edge": "T",
+  "bbox_slub": [
+   328,
+   388,
+   3512,
+   868
+  ],
+  "missing_px_quarter_scale": 14895,
+  "missing_area_per_mille": 10,
+  "notch_per_mille": 100,
+  "displaced_run_per_mille": 143,
+  "paint_near_boundary_per_mille": 8,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   114,
+   886,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p49_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 51,
+  "label": "F48",
+  "edge": "T",
+  "bbox_slub": [
+   328,
+   264,
+   3564,
+   560
+  ],
+  "missing_px_quarter_scale": 10108,
+  "missing_area_per_mille": 6,
+  "notch_per_mille": 34,
+  "displaced_run_per_mille": 88,
+  "paint_near_boundary_per_mille": 1,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   65,
+   935,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p51_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 61,
+  "label": "F58",
+  "edge": "T",
+  "bbox_slub": [
+   340,
+   328,
+   3472,
+   572
+  ],
+  "missing_px_quarter_scale": 8135,
+  "missing_area_per_mille": 5,
+  "notch_per_mille": 39,
+  "displaced_run_per_mille": 110,
+  "paint_near_boundary_per_mille": 0,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   265,
+   735,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p61_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 62,
+  "label": "F59",
+  "edge": "T",
+  "bbox_slub": [
+   296,
+   272,
+   3428,
+   632
+  ],
+  "missing_px_quarter_scale": 15002,
+  "missing_area_per_mille": 10,
+  "notch_per_mille": 47,
+  "displaced_run_per_mille": 151,
+  "paint_near_boundary_per_mille": 4,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   132,
+   868,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p62_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 63,
+  "label": "F60",
+  "edge": "L",
+  "bbox_slub": [
+   268,
+   308,
+   584,
+   7408
+  ],
+  "missing_px_quarter_scale": 19702,
+  "missing_area_per_mille": 13,
+  "notch_per_mille": 82,
+  "displaced_run_per_mille": 119,
+  "paint_near_boundary_per_mille": 1,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   267,
+   476,
+   257
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p63_edge_mask.png (label 2 = missing, owner L)"
+ },
+ {
+  "pdf": 64,
+  "label": "pale-pdf64",
+  "edge": "L",
+  "bbox_slub": [
+   276,
+   300,
+   424,
+   7364
+  ],
+  "missing_px_quarter_scale": 6254,
+  "missing_area_per_mille": 4,
+  "notch_per_mille": 51,
+  "displaced_run_per_mille": 81,
+  "paint_near_boundary_per_mille": 2,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   208,
+   792,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p64_edge_mask.png (label 2 = missing, owner L)"
+ },
+ {
+  "pdf": 64,
+  "label": "pale-pdf64",
+  "edge": "T",
+  "bbox_slub": [
+   276,
+   296,
+   3340,
+   732
+  ],
+  "missing_px_quarter_scale": 27368,
+  "missing_area_per_mille": 19,
+  "notch_per_mille": 119,
+  "displaced_run_per_mille": 220,
+  "paint_near_boundary_per_mille": 2,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   6,
+   994,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p64_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 65,
+  "label": "F61",
+  "edge": "T",
+  "bbox_slub": [
+   408,
+   152,
+   3536,
+   396
+  ],
+  "missing_px_quarter_scale": 11390,
+  "missing_area_per_mille": 7,
+  "notch_per_mille": 64,
+  "displaced_run_per_mille": 136,
+  "paint_near_boundary_per_mille": 4,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   480,
+   520,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p65_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 66,
+  "label": "F62",
+  "edge": "T",
+  "bbox_slub": [
+   368,
+   264,
+   3548,
+   644
+  ],
+  "missing_px_quarter_scale": 16958,
+  "missing_area_per_mille": 11,
+  "notch_per_mille": 53,
+  "displaced_run_per_mille": 228,
+  "paint_near_boundary_per_mille": 28,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   378,
+   622,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p66_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 72,
+  "label": "F68",
+  "edge": "T",
+  "bbox_slub": [
+   304,
+   260,
+   3560,
+   440
+  ],
+  "missing_px_quarter_scale": 10406,
+  "missing_area_per_mille": 7,
+  "notch_per_mille": 56,
+  "displaced_run_per_mille": 183,
+  "paint_near_boundary_per_mille": 28,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   214,
+   786,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p72_edge_mask.png (label 4 = missing, owner T)"
+ },
+ {
+  "pdf": 78,
+  "label": "F74",
+  "edge": "R",
+  "bbox_slub": [
+   3432,
+   348,
+   3600,
+   7468
+  ],
+  "missing_px_quarter_scale": 7930,
+  "missing_area_per_mille": 5,
+  "notch_per_mille": 53,
+  "displaced_run_per_mille": 82,
+  "paint_near_boundary_per_mille": 3,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   83,
+   917,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p78_edge_mask.png (label 3 = missing, owner R)"
+ },
+ {
+  "pdf": 78,
+  "label": "F74",
+  "edge": "T",
+  "bbox_slub": [
+   436,
+   344,
+   3600,
+   616
+  ],
+  "missing_px_quarter_scale": 13739,
+  "missing_area_per_mille": 9,
+  "notch_per_mille": 106,
+  "displaced_run_per_mille": 151,
+  "paint_near_boundary_per_mille": 6,
+  "strokes_cut_auto": "no",
+  "strokes_cut": "no",
+  "missing_black_shadow_bright_per_mille": [
+   128,
+   872,
+   0
+  ],
+  "mask_png": "/tmp/claude-0/s/781055622031/scratchpad/work/t2/masks/p78_edge_mask.png (label 4 = missing, owner T)"
+ }
+]

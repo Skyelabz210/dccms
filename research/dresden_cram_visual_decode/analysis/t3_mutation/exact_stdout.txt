@@ -1,0 +1,29 @@
+audit select: 30 candidate cells, 8 chosen (ids and ROIs only; do not open the page JSON before answering)
+  pdf 50  sign      c18  roi_slub [0, 18, 10, 28]
+  pdf 50  numeral   c15  roi_slub [0, 15, 10, 25]
+  pdf 50  numeral   c25  roi_slub [0, 25, 10, 35]
+  pdf 50  numeral   c17  roi_slub [0, 17, 10, 27]
+  pdf 50  numeral   c07  roi_slub [0, 7, 10, 17]
+  pdf 50  sign      c08  roi_slub [0, 8, 10, 18]
+  pdf 50  sign      c00  roi_slub [0, 0, 10, 10]
+  pdf 50  numeral   c11  roi_slub [0, 11, 10, 21]
+answer in /tmp/tmp_fnlnjqb/s9_test/audit/audit_chunk_2.json as {"<cell id>": {"value": N} or {"sign": "Name"}}
+audit select: 30 candidate cells, 8 chosen (ids and ROIs only; do not open the page JSON before answering)
+  pdf 50  sign      c18  roi_slub [0, 18, 10, 28]
+  pdf 50  numeral   c15  roi_slub [0, 15, 10, 25]
+  pdf 50  numeral   c25  roi_slub [0, 25, 10, 35]
+  pdf 50  numeral   c17  roi_slub [0, 17, 10, 27]
+  pdf 50  numeral   c07  roi_slub [0, 7, 10, 17]
+  pdf 50  sign      c08  roi_slub [0, 8, 10, 18]
+  pdf 50  sign      c00  roi_slub [0, 0, 10, 10]
+  pdf 50  numeral   c11  roi_slub [0, 11, 10, 21]
+answer in /tmp/tmp_fnlnjqb/s9_test/audit/audit_chunk_2.json as {"<cell id>": {"value": N} or {"sign": "Name"}}
+audit compare: asked 8, answered 8, agreed with the previous final reads 6
+  agree     c18   audit {'sign': 'Cauac'}   previous final {'sign': 'Cauac'}   previous blind {'sign': 'Cauac'}
+  agree     c15   audit {'value': 3}   previous final {'value': 3}   previous blind {'value': 3}
+  agree     c25   audit {'value': 13}   previous final {'value': 13}   previous blind {'value': 13}
+  agree     c17   audit {'value': 5}   previous final {'value': 5}   previous blind {'value': 5}
+  agree     c07   audit {'value': 8}   previous final {'value': 8}   previous blind {'value': 8}
+  agree     c08   audit {'sign': 'Muluc'}   previous final {'sign': 'Muluc'}   previous blind {'sign': 'Muluc'}
+  DISAGREE  c00   audit {'sign': '?'}   previous final {'sign': 'Imix'}   previous blind {'sign': 'Imix'}
+  DISAGREE  c11   audit {'value': 99}   previous final {'value': 12}   previous blind {'value': 12}

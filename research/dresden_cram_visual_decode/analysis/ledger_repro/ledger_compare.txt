@@ -1,0 +1,127 @@
+LEDGER COMPARE  (MEASURED; integers; TONE5_v1 copied from white_field.py, diff against the source lines empty)
+inputs: 78 WDL page images SPR/shared/wdl_raw/wdl_pdfNN.jpg, sizes found: 684 x 1350 (78 pages)
+reference: R/prior_session/white_field_ledger.csv (78 rows, 15 columns)
+decoder: Pillow 13.0.0, JPEG library libjpeg-turbo=True (version tag 6.2)
+
+RESULT  rows matching in every column: 78 of 78
+        recomputed values matching: 936 of 936  (12 recomputed columns x 78 pages); values differing: 0
+        carried columns (order, pdf_page, page) consistent with page_key.json: yes, 78 of 78
+GATE A: PASS
+file level: ledger_repro.csv sha256 173f6ec5c43a1e79a69063a2af1ae2f13ac7f632f31848efda77a88ac715a2d3 ; prior white_field_ledger.csv sha256 173f6ec5c43a1e79a69063a2af1ae2f13ac7f632f31848efda77a88ac715a2d3 ; byte-identical: yes
+
+per column (pages matching of 78):
+  order            carried    78 / 78
+  pdf_page         carried    78 / 78
+  page             carried    78 / 78
+  ink_per_mille    recomputed 78 / 78
+  blue_per_mille   recomputed 78 / 78
+  red_per_mille    recomputed 78 / 78
+  white_per_mille  recomputed 78 / 78
+  grey_per_mille   recomputed 78 / 78
+  beige_per_mille  recomputed 78 / 78
+  white_cx         recomputed 78 / 78
+  white_cy         recomputed 78 / 78
+  row_profile      recomputed 78 / 78
+  col_profile      recomputed 78 / 78
+  warmth_left      recomputed 78 / 78
+  warmth_right     recomputed 78 / 78
+
+mismatches: none (no page, no column).
+
+definitions that white_field.py does not contain (inferred, see ledger_repro.md section 2):
+  row_profile[r]  = min(9, sum of the 12 cell shares of row r // 1200)
+  col_profile[c]  = min(9, sum of the 24 cell shares of column c // 2400)
+  warmth_left/right = truncation toward zero of (sum of the per-cell warmth over the 24 x 6 cells of that half) / 144
+  the float form int(numpy.mean(...)) gives the same warmth values on all 78 pages (asserted)
+
+six pages hashed by the earlier session (dresden_page_images_source.txt): sha256 of my input files
+  pdf 24 F24 : identical
+  pdf 49 F46 : identical
+  pdf 50 F47 : identical
+  pdf 51 F48 : identical
+  pdf 52 F49 : identical
+  pdf 53 F50 : identical
+
+decoder cross-check (not part of the gate): OpenCV 5.1.0 decode vs Pillow decode of the same 78 files
+  pages whose decoded pixel arrays are identical: 78 of 78; largest pixel difference on any page: 0; pages with any differing pixel: none
+  ledger rows matching in all 12 recomputed columns with the OpenCV decode: 78 of 78
+
+per-page status (pdf, label, recomputed columns matching of 12):
+  pdf  1 F1                       12 / 12 MATCH
+  pdf  2 F2                       12 / 12 MATCH
+  pdf  3 F3                       12 / 12 MATCH
+  pdf  4 F4                       12 / 12 MATCH
+  pdf  5 F5                       12 / 12 MATCH
+  pdf  6 F6                       12 / 12 MATCH
+  pdf  7 F7                       12 / 12 MATCH
+  pdf  8 F8                       12 / 12 MATCH
+  pdf  9 F9                       12 / 12 MATCH
+  pdf 10 F10                      12 / 12 MATCH
+  pdf 11 F11                      12 / 12 MATCH
+  pdf 12 F12                      12 / 12 MATCH
+  pdf 13 F13                      12 / 12 MATCH
+  pdf 14 F14                      12 / 12 MATCH
+  pdf 15 F15                      12 / 12 MATCH
+  pdf 16 F16                      12 / 12 MATCH
+  pdf 17 F17                      12 / 12 MATCH
+  pdf 18 F18                      12 / 12 MATCH
+  pdf 19 F19                      12 / 12 MATCH
+  pdf 20 F20                      12 / 12 MATCH
+  pdf 21 F21                      12 / 12 MATCH
+  pdf 22 F22                      12 / 12 MATCH
+  pdf 23 F23                      12 / 12 MATCH
+  pdf 24 F24                      12 / 12 MATCH
+  pdf 49 F46                      12 / 12 MATCH
+  pdf 50 F47                      12 / 12 MATCH
+  pdf 51 F48                      12 / 12 MATCH
+  pdf 52 F49                      12 / 12 MATCH
+  pdf 53 F50                      12 / 12 MATCH
+  pdf 54 F51                      12 / 12 MATCH
+  pdf 55 F52                      12 / 12 MATCH
+  pdf 56 F53                      12 / 12 MATCH
+  pdf 57 F54                      12 / 12 MATCH
+  pdf 58 F55                      12 / 12 MATCH
+  pdf 59 F56                      12 / 12 MATCH
+  pdf 60 F57                      12 / 12 MATCH
+  pdf 61 F58                      12 / 12 MATCH
+  pdf 62 F59                      12 / 12 MATCH
+  pdf 63 F60                      12 / 12 MATCH
+  pdf 64 no F number (pale leaf)  12 / 12 MATCH
+  pdf 65 F61                      12 / 12 MATCH
+  pdf 66 F62                      12 / 12 MATCH
+  pdf 67 F63                      12 / 12 MATCH
+  pdf 68 F64                      12 / 12 MATCH
+  pdf 69 F65                      12 / 12 MATCH
+  pdf 70 F66                      12 / 12 MATCH
+  pdf 71 F67                      12 / 12 MATCH
+  pdf 72 F68                      12 / 12 MATCH
+  pdf 73 F69                      12 / 12 MATCH
+  pdf 74 F70                      12 / 12 MATCH
+  pdf 75 F71                      12 / 12 MATCH
+  pdf 76 F72                      12 / 12 MATCH
+  pdf 77 F73                      12 / 12 MATCH
+  pdf 78 F74                      12 / 12 MATCH
+  pdf 25 F25                      12 / 12 MATCH
+  pdf 26 F26                      12 / 12 MATCH
+  pdf 27 F27                      12 / 12 MATCH
+  pdf 28 F28                      12 / 12 MATCH
+  pdf 29 no F number (pale leaf)  12 / 12 MATCH
+  pdf 30 no F number (pale leaf)  12 / 12 MATCH
+  pdf 31 no F number (pale leaf)  12 / 12 MATCH
+  pdf 32 F29                      12 / 12 MATCH
+  pdf 33 F30                      12 / 12 MATCH
+  pdf 34 F31                      12 / 12 MATCH
+  pdf 35 F32                      12 / 12 MATCH
+  pdf 36 F33                      12 / 12 MATCH
+  pdf 37 F34                      12 / 12 MATCH
+  pdf 38 F35                      12 / 12 MATCH
+  pdf 39 F36                      12 / 12 MATCH
+  pdf 40 F37                      12 / 12 MATCH
+  pdf 41 F38                      12 / 12 MATCH
+  pdf 42 F39                      12 / 12 MATCH
+  pdf 43 F40                      12 / 12 MATCH
+  pdf 44 F41                      12 / 12 MATCH
+  pdf 45 F42                      12 / 12 MATCH
+  pdf 46 F43                      12 / 12 MATCH
+  pdf 47 F44                      12 / 12 MATCH
+  pdf 48 F45                      12 / 12 MATCH

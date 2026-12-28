@@ -1,0 +1,25 @@
+{
+ "status": "done",
+ "provenance": "kit and tests written by the T3 builder agent (test first), which was interrupted by the platform usage limit before it wrote this file; the main session re-ran the tests and the gate and wrote this record",
+ "kit_tests": "Ran 98 tests in 1.474s",
+ "kit_tests_all_pass": true,
+ "mutation_battery": {
+  "file": "/tmp/claude-0/s/781055622031/scratchpad/t3/mutate_final2.txt",
+  "mutants": 65,
+  "killed": 64,
+  "survivor": "slip_20_equiv (equivalent mutant: a single slip of exactly 20 has r = 0, so it is caught by the earlier test)"
+ },
+ "gate": {
+  "distinct primary tuples": 30030,
+  "T05 incompatible pair refused": true,
+  "T08b single-tray step refused": true,
+  "O8 foreign splice refused": true,
+  "T03f off-by-one caught": "8486/8486",
+  "oracle (transduction, boundary read)": "agree"
+ },
+ "sha256": {
+  "dresden_kit.py": "a0eb1534d627f41f1bb111894b7e4051b8b6a7ec59fc7ec2362d226d23a65d19",
+  "test_dresden_kit.py": "0e59c3014a802c6849d2a3475de646c010350eb511a215285eced5e6ee95d2a1"
+ },
+ "readme": "R/tools/README_kit.md"
+}
