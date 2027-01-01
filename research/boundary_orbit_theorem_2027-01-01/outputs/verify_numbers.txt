@@ -1,0 +1,101 @@
+PREREG sha256 dbb1acfedaefece64961d69f0d310afe5761a38046175a2902a872337a73ef4e
+
+V1 star homomorphism
+  GATE 1 + (x*y) = (1+x)(1+y) on x, y in [-300, 300]: ok | got True | want True
+  GATE B_(a+b) = B_a * B_b for a, b in 0..40 (exact integers, up to 360 digits): ok | got True | want True
+  GATE the same law read mod L = 873,080 for a, b in 0..200: ok | got True | want True
+  GATE B_0 is the identity of the star (x * 0 = x): ok | got True | want True
+  GATE B_1 = 30,029 = M - 1 (lower flank of the shell M): ok | got 30029 | want 30029
+  GATE B_2 = M^2 - 1 = 30,029 x 30,031 (Dec 29 paper: lower flank of shell M^2): ok | got (901800899, 901800899) | want (901800899, 901800899)
+  GATE B_k = M * B_(k-1) + (M - 1) = B_(k-1) * B_1 for k in 1..60: ok | got True | want True
+
+V2, V3 the two projection moduli
+      260 = 2^2 x 5 x 13
+      365 = 5 x 73
+      584 = 2^3 x 73
+    11960 = 2^3 x 5 x 13 x 23
+    30030 = 2 x 3 x 5 x 7 x 11 x 13
+  GATE L = lcm(260, 365, 584, 11960): ok | got 873080 | want 873080
+  GATE L factored: ok | got 2^3 x 5 x 13 x 23 x 73 | want 2^3 x 5 x 13 x 23 x 73
+  GATE gcd(L, M): ok | got 130 | want 130
+  GATE split(L) = (R_M, R_M'): ok | got (520, 1679) | want (520, 1679)
+  GATE 1,679 = 23 x 73: ok | got 23 x 73 | want 23 x 73
+  GATE P = lcm(L, M): ok | got 201681480 | want 201681480
+  GATE P = L x 231 (231 = 3 x 7 x 11, the lanes L lacks): ok | got (231, '3 x 7 x 11') | want (231, '3 x 7 x 11')
+  GATE P factored: ok | got 2^3 x 3 x 5 x 7 x 11 x 13 x 23 x 73 | want 2^3 x 3 x 5 x 7 x 11 x 13 x 23 x 73
+  GATE split(P): ok | got (120120, 1679) | want (120120, 1679)
+  GATE 120,120 = 4 x 30,030 = 2^3 x 3 x 5 x 7 x 11 x 13: ok | got (4, '2^3 x 3 x 5 x 7 x 11 x 13') | want (4, '2^3 x 3 x 5 x 7 x 11 x 13')
+
+V4 transient and period
+  GATE M mod 8: ok | got 6 | want 6
+  GATE tau(L), tau(P) by gcd stabilization: ok | got (3, 3) | want (3, 3)
+  GATE tau(L), tau(P) by max ceil(e / v_p(M)): ok | got (3, 3) | want (3, 3)
+  GATE M mod 23, M mod 73: ok | got (15, 27) | want (15, 27)
+  GATE ord_23(M): ok | got 22 | want 22
+  GATE ord_73(M): ok | got 4 | want 4
+  GATE M^2 mod 73 (the quarter turn: M^2 = -1 mod 73): ok | got 72 | want 72
+  GATE T = ord_1679(M) = lcm(22, 4): ok | got (44, 44) | want (44, 44)
+  GATE M^44 mod 1,679: ok | got 1 | want 1
+  GATE M^44 mod 8 (zero, not 1): ok | got 0 | want 0
+  GATE M^44 mod 520 and mod 120,120 (shared part fixed at 0): ok | got (0, 0) | want (0, 0)
+  GATE M^44 mod L is not 1: ok | got True | want True
+  GATE M^3 mod 520, M^2 mod 520 (index 3 is the first where the shared part reads 0): ok | got (0, True) | want (0, True)
+
+V5 the beginning of the orbit mod 8
+  GATE B_k mod 8, k = 0..5: ok | got [0, 5, 3, 7, 7, 7] | want [0, 5, 3, 7, 7, 7]
+  B_k mod 520, k = 0..5: [0, 389, 259, 519, 519, 519]   (519 = -1 from k = 3 on)
+
+V6 the 47-state orbits
+  GATE L: distinct states, first repeat (i, j): ok | got (47, 3, 47) | want (47, 3, 47)
+  GATE L: B_0..B_46 pairwise distinct: ok | got 47 | want 47
+  GATE L: B_(k+44) = B_k for every k in 3..500: ok | got True | want True
+  GATE L: B_(k+44) != B_k for k in 0..2: ok | got [False, False, False] | want [False, False, False]
+  GATE L: no shorter period d | 44 from k = 3 on: ok | got [] | want []
+  L orbit, k = 0..6: [0, 30029, 782339, 833559, 603199, 305239, 763359]
+  GATE P: distinct states, first repeat (i, j): ok | got (47, 3, 47) | want (47, 3, 47)
+  GATE P: B_0..B_46 pairwise distinct: ok | got 47 | want 47
+  GATE P: B_(k+44) = B_k for every k in 3..500: ok | got True | want True
+  GATE P: B_(k+44) != B_k for k in 0..2: ok | got [False, False, False] | want [False, False, False]
+  GATE P: no shorter period d | 44 from k = 3 on: ok | got [] | want []
+  P orbit, k = 0..6: [0, 30029, 95074979, 98618519, 23303279, 164444279, 90690599]
+
+V7 the standard seven sisters (Acid's Dec 29 record: 34, 57, 115, 203, 341, 481, 584)
+    34 = 2 x 17    gcd with M =  2  reduced 17
+    57 = 3 x 19    gcd with M =  3  reduced 19
+   115 = 5 x 23    gcd with M =  5  reduced 23
+   203 = 7 x 29    gcd with M =  7  reduced 29
+   341 = 11 x 31   gcd with M = 11  reduced 31
+   481 = 13 x 37   gcd with M = 13  reduced 37
+   584 = 2^3 x 73  gcd with M =  2  reduced 292
+  GATE R7 = lcm(seven sisters) = 120,120 x 17 x 19 x 23 x 29 x 31 x 37 x 73: ok | got (2166855535364520, True) | want (2166855535364520, True)
+  R7 = 2166855535364520 = 2^3 x 3 x 5 x 7 x 11 x 13 x 17 x 19 x 23 x 29 x 31 x 37 x 73
+  GATE split(R7): ok | got (120120, 18039090371) | want (120120, 18039090371)
+  GATE R_M'(R7) = 17 x 19 x 23 x 29 x 31 x 37 x 73: ok | got 18039090371 | want 18039090371
+  R_M'(R7) = 18039090371
+  GATE lcm(P, seven sisters) = R7 (P sits inside R7): ok | got 2166855535364520 | want 2166855535364520
+  GATE orders of M at 17, 19, 23, 29, 31, 37, 73: ok | got {17: 8, 19: 18, 23: 22, 29: 28, 31: 30, 37: 12, 73: 4} | want {17: 8, 19: 18, 23: 22, 29: 28, 31: 30, 37: 12, 73: 4}
+  M mod q: {17: 8, 19: 10, 23: 15, 29: 15, 31: 22, 37: 23, 73: 27}
+  GATE T = lcm of the orders: ok | got 27720 | want 27720
+  GATE T = 27,720 = 2^3 x 3^2 x 5 x 7 x 11: ok | got 2^3 x 3^2 x 5 x 7 x 11 | want 2^3 x 3^2 x 5 x 7 x 11
+  GATE ord_(R_M'(R7))(M) read directly: ok | got 27720 | want 27720
+  GATE tau(R7): ok | got (3, 3) | want (3, 3)
+  GATE R7: distinct states, first repeat (i, j): ok | got (27723, 3, 27723) | want (27723, 3, 27723)
+  GATE M^27720 mod R_M'(R7): ok | got 1 | want 1
+
+V8 the additive fixture X_K = r + 65K mod 584
+  GATE gcd(65, 584): ok | got 1 | want 1
+  GATE period of K -> r + 65K mod 584 (least t with 65t = 0 mod 584): ok | got {0: 584, 1: 584, 583: 584} | want {0: 584, 1: 584, 583: 584}
+  GATE 584 / gcd(65, 584): ok | got 584 | want 584
+  GATE additive orbit has no transient: every state recurs (K = 0 returns at K = 584): ok | got True | want True
+
+V9 the Codex closures
+  GATE lcm(260, 365, 584): ok | got 37960 | want 37960
+  GATE lcm(260, 365, 584, 11960): ok | got 873080 | want 873080
+  GATE 873,080 = 23 x 37,960: ok | got 873080 | want 873080
+  GATE 873,080 = 73 x 11,960 (73 eclipse tables, 23 Venus tables): ok | got 873080 | want 873080
+  GATE 11,960 = 520 x 23 and 37,960 = 520 x 73: ok | got (11960, 37960) | want (11960, 37960)
+  GATE 44 = 4 x 11; 22 = 2 x 11: ok | got (44, 22) | want (44, 22)
+  GATE R_M'(37,960) = 73, T = 4; tau = 3: B_k mod 37,960 has 3 + 4 = 7 states: ok | got (73, (7, 3, 7)) | want (73, (7, 3, 7))
+  GATE B_k mod 11,960: R_M' = 23, T = 22, states 3 + 22 = 25: ok | got (23, (25, 3, 25)) | want (23, (25, 3, 25))
+
+SUMMARY: all gates ok

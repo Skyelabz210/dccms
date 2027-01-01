@@ -1,6 +1,6 @@
 # `research/`: the reading and the investigation materials
 
-Updated 31 December 2026. Nothing here is part of the Rust workspace build.
+Updated 1 January 2027. Nothing here is part of the Rust workspace build.
 
 ## Layout
 
@@ -13,6 +13,11 @@ research/
     checks/                          exact-integer scripts and their printed output
     data/                            eclipse stations from his half-cycle audit; Lean declaration catalog
     scripts/                         table writers
+  boundary_orbit_theorem_2027-01-01/ the boundary orbit B_k = M^k - 1 projected onto a sister, 1 Jan 2027
+    THEOREM.md                       star homomorphism, projection theorem with proof, 47 / 47 / 27,723 states, Codex tests
+    PREREG.md                        predictions written before the scripts, hashed
+    scripts/, outputs/               exact-integer checks, the contract run, the Codex tests and their printed output
+    lean/                            Lean 4 statement (not compiled)
   starlift_venus_2026-12-31/         the Venus correction on the star lift, 31 Dec 2026
     PAPER.pdf, PAPER.md              the discovery, proofs, page readings, frictions with their tests
     SOURCES.md, CORRECTIONS.md       what each source says; fixes to earlier texts; matches in quarantine

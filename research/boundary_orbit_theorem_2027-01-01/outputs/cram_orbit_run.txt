@@ -1,0 +1,60 @@
+PREREG sha256 dbb1acfedaefece64961d69f0d310afe5761a38046175a2902a872337a73ef4e
+=== CRAM setup: boundary orbit B_k = M^k - 1: the standard seven sisters, the four rings, L, P, 1,679 and one sister per target ===
+contract module: /home/claude/work/AGENTS.md sha256 8d52b69b92443a948afd5fb85cccf6250daf65c563c605571a22273a9cd8f1ea
+primary tray S6 = [2, 3, 5, 7, 11, 13], M = 30030 (closed; only internal split 2730 x 11)
+  sister 34     d = gcd(M, a) = 2     guards lanes [2]                reduced modulus a/d = 17
+  sister 57     d = gcd(M, a) = 3     guards lanes [3]                reduced modulus a/d = 19
+  sister 115    d = gcd(M, a) = 5     guards lanes [5]                reduced modulus a/d = 23
+  sister 203    d = gcd(M, a) = 7     guards lanes [7]                reduced modulus a/d = 29
+  sister 341    d = gcd(M, a) = 11    guards lanes [11]               reduced modulus a/d = 31
+  sister 481    d = gcd(M, a) = 13    guards lanes [13]               reduced modulus a/d = 37
+  sister 584    d = gcd(M, a) = 2     guards lanes [2]                reduced modulus a/d = 292
+  sister 260    d = gcd(M, a) = 130   guards lanes [2, 5, 13]         reduced modulus a/d = 2
+  sister 365    d = gcd(M, a) = 5     guards lanes [5]                reduced modulus a/d = 73
+  sister 11960  d = gcd(M, a) = 130   guards lanes [2, 5, 13]         reduced modulus a/d = 92
+  sister 873080 d = gcd(M, a) = 130   guards lanes [2, 5, 13]         reduced modulus a/d = 6716
+  sister 201681480 d = gcd(M, a) = 30030 guards lanes [2, 3, 5, 7, 11, 13] reduced modulus a/d = 6716
+  sister 1679   d = gcd(M, a) = 1     guards lanes []                 reduced modulus a/d = 1679
+  sister 13432  d = gcd(M, a) = 2     guards lanes [2]                reduced modulus a/d = 6716
+  sister 144312722968 d = gcd(M, a) = 2     guards lanes [2]                reduced modulus a/d = 72156361484
+  sister 8      d = gcd(M, a) = 2     guards lanes [2]                reduced modulus a/d = 4
+  sister 184    d = gcd(M, a) = 2     guards lanes [2]                reduced modulus a/d = 92
+  extension lane 17 (rides on S6, gcd(M,17) = 1)
+  extension lane 19 (rides on S6, gcd(M,19) = 1)
+  coverage: union of guarded primes = [2, 3, 5, 7, 11, 13] (lane 2 and lane 11 hooked: True)
+  readability: R = lcm(A_i/d_i) = 65070671654840174116
+  starting offset: the written state of each source row (x as written); no lane starts at 0 by choice
+  declared carried registers: [23, 73]
+  K reads / transductions this script runs: ['transduce(b) for the 10 targets', 'K_overlap on sisters 873,080 and 1,679 (the winding over the Safe Basis)']
+  control/check: distinct primary tuples                  30030
+  control/check: T05 incompatible pair refused            True
+  control/check: T08b single-tray step refused            True
+  control/check: O8 foreign splice refused                True
+  control/check: T03f off-by-one caught                   10582/10582
+  control/check: oracle (transduction, boundary read)     agree
+  all four controls ran and passed: ['T05', 'T08b', 'O8', 'T03f']
+  the coprime registers 23 and 73 are declared (contract section 1); together they are R_M'(L) = R_M'(P) = 1,679
+
+G3 transductions: 640 (state, target) pairs over 64 states (k = 0..60, 100, 500, 1000; B_1000 has 4478 digits)
+  GATE transduce(b) equals the oracle pow(M, k, b) - 1 mod b: ok | got 0 | want 0
+
+G2 the orbit as read on the Safe Basis
+  GATE for k >= 1 every lane reads p - 1 and the shell reads M - 1 (seat -1): ok | got 63 | want 63
+  GATE the winding of B_k over 30,030, read by K_overlap on sisters 873,080 and 1,679, is B_(k-1): ok | got (126, 126) | want (126, 126)
+  L = 873,080          read through the contract, k = 0..60: distinct 47, first repeat (3, 47)
+  P = 201,681,480      read through the contract, k = 0..60: distinct 47, first repeat (3, 47)
+  R7 (seven sisters)   read through the contract, k = 0..60: distinct 61, first repeat None
+  1,679                read through the contract, k = 0..60: distinct 44, first repeat (0, 44)
+  520                  read through the contract, k = 0..60: distinct  4, first repeat (3, 4)
+  120,120              read through the contract, k = 0..60: distinct  4, first repeat (3, 4)
+  11,960               read through the contract, k = 0..60: distinct 25, first repeat (3, 25)
+  37,960               read through the contract, k = 0..60: distinct  7, first repeat (3, 7)
+  584                  read through the contract, k = 0..60: distinct  7, first repeat (3, 7)
+  8                    read through the contract, k = 0..60: distinct  4, first repeat (3, 4)
+  GATE L and P through the contract: first repeat (3, 47): ok | got [(3, 47), (3, 47)] | want [(3, 47), (3, 47)]
+  GATE mutant: L sister +1 refused: ok | got refused | want refused
+    refusal: gate 4 (T05): sister 873080 out of lock mod 130
+  GATE mutant: foreign splice of B_3's 1,679 reading onto B_47 refused (B_3 = B_47 mod 1,679, so only the source tag can refuse it): ok | got refused | want refused
+    refusal: gate 4 (O8): SameSource / event binding failed
+
+SUMMARY: all gates ok

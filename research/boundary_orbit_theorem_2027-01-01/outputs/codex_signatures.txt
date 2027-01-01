@@ -1,0 +1,58 @@
+PREREG sha256 dbb1acfedaefece64961d69f0d310afe5761a38046175a2902a872337a73ef4e
+
+S1  a three-state entry before a recurring configuration (projected sequence, page order kept)
+    minimum length to confirm (mu, lam) = (3, 44): 3 + 2 x 44 = 91 terms; to see the first repeat: 48 terms
+  GATE S1 on B_0..B_119 mod L: confirmed (mu, lam): ok | got (3, 44) | want (3, 44)
+  GATE S1 on B_0..B_119 mod P: confirmed (mu, lam): ok | got (3, 44) | want (3, 44)
+  GATE S1 negative: additive fixture mod 584 has no transient: ok | got (0, 584) | want (0, 584)
+  GATE S1 negative: orbit with positions 10 and 70 exchanged is not (3, 44): ok | got True | want True
+  GATE S1 on B_0..B_46 only (47 terms): no repeat seen yet: ok | got None | want None
+
+S2  a 44-step relationship between repeated observations
+  GATE S2 on the orbit mod L: positions i with y_i = y_(i+44): ok | got True | want True
+  GATE S2 negative: additive fixture mod 584, lag 44: ok | got [] | want []
+    S2 at lag 22 on the orbit mod 11,960 (the 23-part alone): [3, 4, 5, 6, 7] ...
+
+S3  47 states with the first repeat between positions 3 and 47
+  GATE S3 on the orbit mod L: ok | got (47, (3, 47)) | want (47, (3, 47))
+  GATE S3 on the orbit mod P: ok | got (47, (3, 47)) | want (47, (3, 47))
+  GATE S3 negative: additive fixture mod 584 (584 states, first repeat (0, 584)): ok | got (584, (0, 584)) | want (584, (0, 584))
+
+S4  the factor-23 extension of a closed 37,960-day system
+  GATE lcm(260, 365, 584) = 37,960 and adding 11,960 multiplies it by exactly 23: ok | got (37960, 23) | want (37960, 23)
+  GATE in orbit terms: 37,960 gives 3 + 4 = 7 states, 873,080 gives 3 + 44 = 47: the 23 multiplies the cycle by 11 and keeps the transient: ok | got ((7, (3, 7)), (47, (3, 47)), 11) | want ((7, (3, 7)), (47, (3, 47)), 11)
+    the 34 source-checked values that carry 23: [11960, 873080, 1364360, 5482096, 7857720, 12381728] ['2^3 x 5 x 13 x 23', '2^3 x 5 x 13 x 23 x 73', '2^3 x 5 x 23 x 1483', '2^4 x 23 x 14897', '2^3 x 3^2 x 5 x 13 x 23 x 73', '2^5 x 23 x 16823']
+    of them, v = 23 x (a divisor of 37,960): [11960, 873080]
+  GATE S4 control: 11,960 = 23 x 520 and 520 | 37,960; 873,080 = 23 x 37,960: ok | got (520, 0, 37960) | want (520, 0, 37960)
+
+S5  additive against multiplicative progression
+  GATE S5 on the additive fixture mod 584: ok | got ('additive', 65) | want ('additive', 65)
+  GATE S5 on the orbit mod 584: affine x -> M x + (M - 1) (the star with B_1): ok | got ('affine', True) | want ('affine', True)
+  GATE S5 on the orbit mod 11,960: ok | got ('affine', True) | want ('affine', True)
+  GATE S5 negative: a splice of the two kinds is neither: ok | got neither | want neither
+
+S6  the transient survives added sister observations while the cycle lengthens
+    37,960                         R_M =     520  R_M' =           73  tau = 3  T =      4  states = 7
+    L                              R_M =     520  R_M' =         1679  tau = 3  T =     44  states = 47
+    P                              R_M =  120120  R_M' =         1679  tau = 3  T =     44  states = 47
+    R7 (standard seven sisters)    R_M =  120120  R_M' =  18039090371  tau = 3  T =  27720  states = 27723
+  GATE S6: tau stays 3 from 37,960 to R7 while T goes 4, 44, 44, 27,720: ok | got [(3, 4), (3, 44), (3, 44), (3, 27720)] | want [(3, 4), (3, 44), (3, 44), (3, 27720)]
+  GATE S6 negative: a sister that raises the 2-part (16 on top of L) moves the transient to 4: ok | got 4 | want 4
+  GATE S6: a sister adding 9 leaves tau at 3 (lane 2 at depth 3 in L is already the deepest): ok | got 3 | want 3
+  GATE S6: 27, 16 and 32 on top of L give tau 3, 4, 5 (the deepest lane decides): ok | got (3, 4, 5) | want (3, 4, 5)
+
+S7 (added by Claude)  which multiplier makes the 47: the same projection read with the Codex's own counts as the base
+    the theorem applies to any base m; (tau, T) on L = 873,080 for m = M and for Codex counts (each orbit also enumerated):
+    base  30030: R_m =    520  R_m' =   1679  tau = 3  T =    44  states =    47 (enumerated: equal)
+    base     20: R_m =     40  R_m' =  21827  tau = 2  T =   792  states =   794 (enumerated: equal)
+    base     13: R_m =     13  R_m' =  67160  tau = 1  T =   792  states =   793 (enumerated: equal)
+    base     52: R_m =    104  R_m' =   8395  tau = 2  T =   264  states =   266 (enumerated: equal)
+    base    260: R_m =    520  R_m' =   1679  tau = 2  T =   198  states =   200 (enumerated: equal)
+    base    360: R_m =     40  R_m' =  21827  tau = 1  T =   792  states =   793 (enumerated: equal)
+    base    364: R_m =    104  R_m' =   8395  tau = 2  T =    22  states =    24 (enumerated: equal)
+    base    819: R_m =     13  R_m' =  67160  tau = 1  T =   198  states =   199 (enumerated: equal)
+    base   1820: R_m =    520  R_m' =   1679  tau = 2  T =   792  states =   794 (enumerated: equal)
+    base   2340: R_m =    520  R_m' =   1679  tau = 2  T =   198  states =   200 (enumerated: equal)
+  GATE S7: (3, 44) on L belongs to the base M = 30,030; none of the Codex counts tried gives it: ok | got [30030] | want [30030]
+
+SUMMARY: all gates ok
