@@ -1,0 +1,45 @@
+stations file sha256 b8953c3cd3856178b7101a09b6247c234efb174baba35648590b301e0a1d0182
+stations: 69  first 53a col 0  last 58b col 1
+
+corrected_upper (running total, corrected): 69 numbers (0 blank or unread, left out)
+  mod L = 873,080  distinct before first repeat  69  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind n/a (R too large for the exhaustive a-search)
+  mod P            distinct before first repeat  69  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind n/a (R too large for the exhaustive a-search)
+  mod 1,679        distinct before first repeat  69  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind neither
+  mod 37,960       distinct before first repeat  69  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind n/a (R too large for the exhaustive a-search)
+  mod 11,960       distinct before first repeat  69  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind neither
+  mod 584          distinct before first repeat  69  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind neither
+  mod 260          distinct before first repeat  54  first repeat (0, 54)     confirmed (mu, lam) None  lag-44 pairs 0  kind neither
+  mod 13           distinct before first repeat   2  first repeat (0, 2)      confirmed (mu, lam) None  lag-44 pairs 16  kind neither
+
+transcribed_upper (running total as written): 68 numbers (1 blank or unread, left out)
+  mod L = 873,080  distinct before first repeat  68  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind n/a (R too large for the exhaustive a-search)
+  mod P            distinct before first repeat  68  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind n/a (R too large for the exhaustive a-search)
+  mod 1,679        distinct before first repeat  29  first repeat (11, 29)    confirmed (mu, lam) None  lag-44 pairs 0  kind neither
+  mod 37,960       distinct before first repeat  68  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind n/a (R too large for the exhaustive a-search)
+  mod 11,960       distinct before first repeat  68  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind neither
+  mod 584          distinct before first repeat  68  first repeat None        confirmed (mu, lam) None  lag-44 pairs 0  kind neither
+  mod 260          distinct before first repeat  16  first repeat (1, 16)     confirmed (mu, lam) None  lag-44 pairs 1  kind neither
+  mod 13           distinct before first repeat   4  first repeat (3, 4)      confirmed (mu, lam) None  lag-44 pairs 1  kind neither
+
+corrected_advance (177 / 148 / 178): 69 numbers (0 blank or unread, left out)
+  mod L = 873,080  distinct before first repeat   1  first repeat (0, 1)      confirmed (mu, lam) (65, 1)  lag-44 pairs 16  kind n/a (R too large for the exhaustive a-search)
+  mod P            distinct before first repeat   1  first repeat (0, 1)      confirmed (mu, lam) (65, 1)  lag-44 pairs 16  kind n/a (R too large for the exhaustive a-search)
+  mod 1,679        distinct before first repeat   1  first repeat (0, 1)      confirmed (mu, lam) (65, 1)  lag-44 pairs 16  kind neither
+  mod 37,960       distinct before first repeat   1  first repeat (0, 1)      confirmed (mu, lam) (65, 1)  lag-44 pairs 16  kind n/a (R too large for the exhaustive a-search)
+  mod 11,960       distinct before first repeat   1  first repeat (0, 1)      confirmed (mu, lam) (65, 1)  lag-44 pairs 16  kind neither
+  mod 584          distinct before first repeat   1  first repeat (0, 1)      confirmed (mu, lam) (65, 1)  lag-44 pairs 16  kind neither
+  mod 260          distinct before first repeat   1  first repeat (0, 1)      confirmed (mu, lam) (65, 1)  lag-44 pairs 16  kind neither
+  mod 13           distinct before first repeat   1  first repeat (0, 1)      confirmed (mu, lam) (65, 1)  lag-44 pairs 16  kind neither
+
+transcribed_coefficient (day number): 68 numbers (1 blank or unread, left out)
+  mod L = 873,080  distinct before first repeat   2  first repeat (0, 2)      confirmed (mu, lam) None  lag-44 pairs 3  kind n/a (R too large for the exhaustive a-search)
+  mod P            distinct before first repeat   2  first repeat (0, 2)      confirmed (mu, lam) None  lag-44 pairs 3  kind n/a (R too large for the exhaustive a-search)
+  mod 1,679        distinct before first repeat   2  first repeat (0, 2)      confirmed (mu, lam) None  lag-44 pairs 3  kind neither
+  mod 37,960       distinct before first repeat   2  first repeat (0, 2)      confirmed (mu, lam) None  lag-44 pairs 3  kind n/a (R too large for the exhaustive a-search)
+  mod 11,960       distinct before first repeat   2  first repeat (0, 2)      confirmed (mu, lam) None  lag-44 pairs 3  kind neither
+  mod 584          distinct before first repeat   2  first repeat (0, 2)      confirmed (mu, lam) None  lag-44 pairs 3  kind neither
+  mod 260          distinct before first repeat   2  first repeat (0, 2)      confirmed (mu, lam) None  lag-44 pairs 3  kind neither
+  mod 13           distinct before first repeat   2  first repeat (0, 2)      confirmed (mu, lam) None  lag-44 pairs 3  kind neither
+
+control: the boundary orbit cut to the same length, 69 terms, mod L: (47, (3, 47), None)  lag-44 pairs 22
+minimum lengths: S1 confirmation of (3, 44) needs 91 terms; S2 and S3 need 48

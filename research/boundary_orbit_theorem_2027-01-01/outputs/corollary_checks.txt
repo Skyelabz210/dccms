@@ -1,0 +1,3 @@
+PREREG sha256 dbb1acfedaefece64961d69f0d310afe5761a38046175a2902a872337a73ef4e
+GATE Corollary 2 (tau and T of lcm(R, R')) on 435600 triples (m <= 60, R <= R' <= 120): ok | failures 0
+GATE Corollary 4 (upper flank M^k + 1: tau + T states, first repeat (tau, tau + T)) on 7200 pairs: ok | failures 0

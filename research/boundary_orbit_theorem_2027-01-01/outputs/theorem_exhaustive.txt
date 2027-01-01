@@ -1,0 +1,9 @@
+PREREG sha256 dbb1acfedaefece64961d69f0d310afe5761a38046175a2902a872337a73ef4e
+pairs (M, R) with 1 <= M <= 120, 1 <= R <= 400: 48000
+cases by component: {'R_M = 1 (tau = 0)': 29105, "R_M' = 1 (T = 1)": 1753, 'both > 1': 17022, 'R = 1': 120}
+GATE count = tau + T, first repeat B_tau = B_(tau+T), tau by gcd = tau by valuation, R = R_M R_M': ok | failures 0
+mutants (number of pairs where the mutant disagrees with the enumeration; each must be > 0):
+  GATE mutant caught: T taken as ord of M mod R (undefined or wrong when R_M > 1): ok | disagrees on 18775 pairs
+  GATE mutant caught: tau taken as max e (valuation of R only, v_p(M) ignored): ok | disagrees on 3516 pairs
+  GATE mutant caught: count taken as T alone (transient dropped): ok | disagrees on 18775 pairs
+  GATE mutant caught: count taken as lcm over prime powers of per-part state counts: ok | disagrees on 18369 pairs
