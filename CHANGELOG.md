@@ -12,6 +12,9 @@ hold from v0.1 forward. Every entry below preserves them.
 
 ## Repository record after v0.9.5 (no version change to the crates)
 
+### 2026-12-31 — The Venus correction on the star lift
+- `research/starlift_venus_2026-12-31/`: the 2,340-day Venus correction as four steps of 585 on the shell 584, and the Calendar Round as 52 steps of 365 on the shell 364, by one law; the numbers of F24 and the month row of F50 read on the page images; sources read, corrections, preregistered runs and eight next tests. No code changed.
+
 ### 2026-12-16 — Documentation brought in line with the current reading
 - `README.md` rewritten: what the repository is now, his 16 December framing in his words, the current reading with a status per finding, the page key (WDL PDF ↔ Förstemann), the Rust workspace described as the earlier testing apparatus with measured test counts (676 pass), open code repairs, and the rules in force.
 - `HISTORY.md` added: every earlier direction, dated, with its status (checked / open / superseded) and what replaced it.
