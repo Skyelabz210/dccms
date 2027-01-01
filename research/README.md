@@ -1,6 +1,6 @@
 # `research/`: the reading and the investigation materials
 
-Updated 16 December 2026. Nothing here is part of the Rust workspace build.
+Updated 31 December 2026. Nothing here is part of the Rust workspace build.
 
 ## Layout
 
@@ -13,6 +13,12 @@ research/
     checks/                          exact-integer scripts and their printed output
     data/                            eclipse stations from his half-cycle audit; Lean declaration catalog
     scripts/                         table writers
+  starlift_venus_2026-12-31/         the Venus correction on the star lift, 31 Dec 2026
+    PAPER.pdf, PAPER.md              the discovery, proofs, page readings, frictions with their tests
+    SOURCES.md, CORRECTIONS.md       what each source says; fixes to earlier texts; matches in quarantine
+    OUTPUTS.md, scripts/, logs/      exact-integer scripts and their printed output
+    PREREGISTRATION*.md              predictions written before each run, hashed
+    images/, inputs/                 unaltered WDL page images; the white paper and its verifier
   dresden_codex_pieces/              16 Dec 2026
     CODEX_PIECES.md                  the codex parts of his monograph, as registers, with status
     CHAIN_BOUNDARIES.md              chain items and the F27-F28 sled tested at register boundaries
