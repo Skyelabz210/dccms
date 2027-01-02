@@ -97,3 +97,7 @@ before any of its output is used. See [`hcrm_app/README.md`](hcrm_app/README.md)
 - A1: no floating point in any load-bearing path.
 - A2: no Garner or mixed radix in residue space; K is derived where it is read.
 - Safe Basis {2, 3, 5, 7, 11, 13} stays whole.
+
+## Independent StarLift continuation (31 December 2026)
+
+[`starlift_session_2026-12-31/`](starlift_session_2026-12-31/) preserves the three-cycle session's manuscript-side findings, exact replay, source crops, alternate schedule and unresolved page-52 data discrepancy. The [domain handoff](starlift_session_2026-12-31/DOMAIN_HANDOFF.md) links to the full CRAM-side experiments and law ledger in Theory-of-the-One. No production code is changed.
